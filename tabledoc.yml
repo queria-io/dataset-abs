@@ -1,0 +1,64 @@
+$schema: https://tabledoc.queria.io/schemas/dataset/v1.json
+name: abs
+title:
+  en: ABS statistical areas and 2021 Census
+  ja: オーストラリア統計局の統計地域と 2021 年国勢調査
+description:
+  en: |-
+    Statistical areas of Australia and the 2021 Census, from the Australian Bureau of Statistics (ABS). The asgs schema has the boundaries of ASGS Edition 3, from Mesh Blocks up to states. The census_2021 schema has the 2021 Census General Community Profile for every Statistical Area Level 1 (SA1), one table per profile table.
+
+    - Join census tables to boundaries by sa1_code to map them, and to addresses in the gnaf dataset by sa1_code to put people next to places
+    - Census column names are the DataPack's short headers. census_2021.cells explains each
+    - All codes are of ASGS Edition 3 (July 2021 to June 2026)
+
+    Source: Australian Bureau of Statistics, ASGS Edition 3 and 2021 Census of Population and Housing General Community Profile DataPack, CC BY 4.0. Processed by Queria.
+  ja: |-
+    オーストラリア統計局（ABS）の統計地域と 2021 年国勢調査です。asgs スキーマには ASGS 第 3 版の境界（メッシュブロックから州まで）を、census_2021 スキーマには 2021 年国勢調査の General Community Profile を SA1（統計区の最小単位）ごとに、集計表 1 つにつき 1 テーブルで入れています。
+
+    - 国勢調査の表は sa1_code で境界とつないで地図にでき、gnaf データセットの住所とつないで場所と人をあわせて見られます
+    - 国勢調査の列名は DataPack の短い見出しのままです。census_2021.cells に各列の説明があります
+    - コードはすべて ASGS 第 3 版（2021 年 7 月〜2026 年 6 月）のものです
+
+    出典：オーストラリア統計局（ABS）ASGS 第 3 版、2021 年国勢調査 General Community Profile DataPack、CC BY 4.0。Queria が加工したものです。
+language: en
+topics:
+  - Australia
+  - census
+  - population
+  - statistical areas
+  - boundaries
+  - SA1
+synonyms:
+  - Australian Bureau of Statistics
+  - ABS
+  - ASGS
+  - Australian Statistical Geography Standard
+  - General Community Profile
+update_frequency: irregular
+spatial_coverage: [AU]
+temporal_coverage:
+  start: "2021-08-10"
+  end: "2021-08-10"
+licenses:
+  - CC-BY-4.0
+sources:
+  - id: asgs
+    title: ASGS Edition 3 digital boundary files, Australian Bureau of Statistics
+    url: https://www.abs.gov.au/statistics/standards/australian-statistical-geography-standard-asgs/edition-3-july-2021-june-2026/access-and-downloads/digital-boundary-files
+  - id: census
+    title: 2021 Census DataPacks, Australian Bureau of Statistics
+    url: https://www.abs.gov.au/census/find-census-data/datapacks
+contributors:
+  - id: abs
+    title: Australian Bureau of Statistics
+    url: https://www.abs.gov.au/
+    roles: [originator, publisher]
+schemas:
+  - name: asgs
+    title:
+      en: Statistical areas (ASGS Edition 3)
+      ja: 統計地域（ASGS 第 3 版）
+  - name: census_2021
+    title:
+      en: 2021 Census
+      ja: 2021 年国勢調査

@@ -1,0 +1,17 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: Census tables
+description: |-
+  The tables of the 2021 Census General Community Profile (GCP) in this dataset. One row is one table, such as G01 Selected Person Characteristics by Sex.
+
+  - Each table is census_2021.<table_id in lower case>, such as census_2021.g01, with one row per SA1
+  - population says whom the table counts (persons, families, dwellings and so on)
+primary_key: [table_id]
+sources: [census]
+columns:
+  - name: table_id
+    title: Table ID
+  - name: table_name
+    title: Table name
+  - name: population
+    title: Population
+    description: Whom the table counts, as the DataPack metadata says it

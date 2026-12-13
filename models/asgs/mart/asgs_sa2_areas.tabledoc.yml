@@ -1,0 +1,50 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: Statistical Areas Level 2 (SA2)
+description: |-
+  Statistical Areas Level 2, which stand for a suburb or a community, with about 3,000 to 25,000 people each. One row is one area, with the codes and names of the areas it sits in, its area and its boundary (GDA2020).
+
+  - The codes are of ASGS Edition 3 (July 2021 to June 2026), which the 2021 Census uses. Edition 4 codes are different, so join within one edition
+  - Some codes stand for no place (people with no usual address, migratory and offshore areas) and have no boundary
+primary_key: [sa2_code]
+sources: [asgs]
+columns:
+  - name: sa2_code
+    title: SA2 code
+    entity: au.sa2
+  - name: sa2_name
+    title: SA2 name
+  - name: sa3_code
+    title: SA3 code
+    entity: au.sa3
+  - name: sa3_name
+    title: SA3 name
+  - name: sa4_code
+    title: SA4 code
+    entity: au.sa4
+  - name: sa4_name
+    title: SA4 name
+  - name: gccsa_code
+    title: Greater Capital City Statistical Area code
+    description: Such as 1GSYD for Greater Sydney and 1RNSW for the rest of New South Wales
+  - name: gccsa_name
+    title: Greater Capital City Statistical Area name
+  - name: state_code
+    title: State code
+    entity: au.state
+  - name: state_name
+    title: State name
+  - name: change_flag
+    title: Change flag
+    description: Whether and how the area changed since Edition 2 (2016). change_label says it in words
+    dimension: categorical
+  - name: change_label
+    title: Change label
+  - name: area_km2
+    title: Area (km²)
+    description: Calculated by the ABS on the Australian Albers projection
+  - name: uri
+    title: URI
+    description: The area's persistent identifier on the ABS Linked Data (LOCI)
+  - name: geometry
+    title: Boundary
+    description: GDA2020

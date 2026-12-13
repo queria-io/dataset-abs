@@ -1,0 +1,23 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: Census table columns
+description: |-
+  The columns (cells) of the 2021 Census GCP tables. One row is one column of one table, with the short name used as the column name and the long name that says what it counts.
+
+  - Look up a column here before you use it: short names such as Tot_P_M are terse
+  - long_name says the same in full, such as Total_Persons_Males
+primary_key: [table_id, short_name]
+sources: [census]
+columns:
+  - name: table_id
+    title: Table ID
+  - name: short_name
+    title: Short name
+    description: The column name in the census_2021 table
+  - name: long_name
+    title: Long name
+  - name: profile_table
+    title: Profile table
+    description: The part of the table in the printed profile (G04A, G04B and so on)
+  - name: column_heading
+    title: Column heading
+    description: The heading of the column in the printed profile

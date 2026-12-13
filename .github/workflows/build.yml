@@ -1,0 +1,49 @@
+name: Build
+
+# 公開せずに取得と dbt build だけを回す。ASGS の GeoPackage（約 500MB）と国勢調査の DataPack（約 365MB）を全部取る。
+# 国勢調査の表のモデルは tools/generate_census.py で作り直し、コミットされたものと違えば成果物に残す
+on:
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v5
+      # 共通のスクリプト (dataset-shared) を main で取得する
+      - run: git clone --depth=1 https://github.com/queria-io/dataset-shared.git shared
+      - uses: astral-sh/setup-uv@v7
+      - run: uv sync
+      - run: uv run --group dev pytest
+      - run: uv run python -c "import main; main.fetch()"
+      - run: du -sh data/abs/* && df -h .
+      - run: uv run python tools/generate_census.py
+      - run: git status --short models/census_2021 | head -20
+      - uses: actions/upload-artifact@v4
+        with:
+          name: census-models
+          path: models/census_2021
+      - run: uv run dbt build --profiles-dir ci
+      # 出来たテーブルの形を確かめる
+      - run: |
+          uv run python - <<'PY'
+          import duckdb
+          con = duckdb.connect("target/abs.duckdb", read_only=True)
+          con.execute("LOAD spatial")
+          for sql in [
+              "SELECT table_schema, table_name, estimated_size, column_count FROM duckdb_tables() ORDER BY 1, 2",
+              "SELECT * FROM census_2021.tables LIMIT 70",
+              "SELECT count(*) AS cells, count(DISTINCT table_id) AS tables FROM census_2021.cells",
+              "SELECT * FROM census_2021.cells LIMIT 5",
+              "SELECT sa1_code, sa2_name, gccsa_name, state_name, area_km2, st_geometrytype(geometry) FROM asgs.sa1_areas USING SAMPLE 3 ROWS",
+              "SELECT count(*) AS sa1, count(g.sa1_code) AS with_census FROM asgs.sa1_areas a LEFT JOIN census_2021.g01 g USING (sa1_code)",
+              "SELECT * FROM census_2021.source_files UNION ALL SELECT * FROM asgs.source_files",
+          ]:
+              print(con.sql(sql))
+          PY

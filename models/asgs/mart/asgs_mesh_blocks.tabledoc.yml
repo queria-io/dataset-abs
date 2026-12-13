@@ -1,0 +1,61 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: Mesh Blocks
+description: |-
+  Mesh Blocks, the smallest areas of ASGS Edition 3, with 30 to 60 dwellings each in built-up areas. One row is one area, with the codes and names of the areas it sits in, its area and its boundary (GDA2020).
+
+  - The codes are of ASGS Edition 3 (July 2021 to June 2026), which the 2021 Census uses. Edition 4 codes are different, so join within one edition
+  - Some codes stand for no place (people with no usual address, migratory and offshore areas) and have no boundary
+  - Join sa1_code to the 2021 Census tables (census_2021.*) for the people who live there
+primary_key: [mesh_block_code]
+sources: [asgs]
+columns:
+  - name: mesh_block_code
+    title: Mesh Block code
+    entity: au.mb
+  - name: sa1_code
+    title: SA1 code
+    entity: au.sa1
+  - name: sa2_code
+    title: SA2 code
+    entity: au.sa2
+  - name: sa2_name
+    title: SA2 name
+  - name: sa3_code
+    title: SA3 code
+    entity: au.sa3
+  - name: sa3_name
+    title: SA3 name
+  - name: sa4_code
+    title: SA4 code
+    entity: au.sa4
+  - name: sa4_name
+    title: SA4 name
+  - name: gccsa_code
+    title: Greater Capital City Statistical Area code
+    description: Such as 1GSYD for Greater Sydney and 1RNSW for the rest of New South Wales
+  - name: gccsa_name
+    title: Greater Capital City Statistical Area name
+  - name: state_code
+    title: State code
+    entity: au.state
+  - name: state_name
+    title: State name
+  - name: mesh_block_category
+    title: Mesh Block category
+    description: The main land use, such as Residential, Commercial, Parkland or Industrial
+    dimension: categorical
+  - name: change_flag
+    title: Change flag
+    description: Whether and how the area changed since Edition 2 (2016). change_label says it in words
+    dimension: categorical
+  - name: change_label
+    title: Change label
+  - name: area_km2
+    title: Area (km²)
+    description: Calculated by the ABS on the Australian Albers projection
+  - name: uri
+    title: URI
+    description: The area's persistent identifier on the ABS Linked Data (LOCI)
+  - name: geometry
+    title: Boundary
+    description: GDA2020
