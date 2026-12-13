@@ -1,0 +1,30 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: States and territories
+description: |-
+  The states and territories of Australia, and Other Territories. One row is one area, with the codes and names of the areas it sits in, its area and its boundary (GDA2020).
+
+  - The codes are of ASGS Edition 3 (July 2021 to June 2026), which the 2021 Census uses. Edition 4 codes are different, so join within one edition
+  - Some codes stand for no place (people with no usual address, migratory and offshore areas) and have no boundary
+primary_key: [state_code]
+sources: [asgs]
+columns:
+  - name: state_code
+    title: State code
+    entity: au.state
+  - name: state_name
+    title: State name
+  - name: change_flag
+    title: Change flag
+    description: Whether and how the area changed since Edition 2 (2016). change_label says it in words
+    dimension: categorical
+  - name: change_label
+    title: Change label
+  - name: area_km2
+    title: Area (km²)
+    description: Calculated by the ABS on the Australian Albers projection
+  - name: uri
+    title: URI
+    description: The area's persistent identifier on the ABS Linked Data (LOCI)
+  - name: geometry
+    title: Boundary
+    description: GDA2020

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: census_2021_tables
+    columns:
+      - name: table_id
+        data_tests: [unique, not_null]
+  - name: census_2021_source_files
+    columns:
+      - name: file
+        data_tests: [unique, not_null]

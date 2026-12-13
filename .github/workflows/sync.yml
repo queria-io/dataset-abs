@@ -1,0 +1,26 @@
+name: Apply
+
+# 2021 年国勢調査と ASGS 第 3 版はもう変わらないので、定期実行はしない
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    # Queria への書き込みは GitHub Actions の OIDC で 1 時間のトークンを取って行う
+    permissions:
+      contents: read
+      id-token: write
+    uses: queria-io/dataset-shared/.github/workflows/sync.yml@main
+    with:
+      dataset_name: abs
+      timeout_minutes: 120
+      # GeoPackage（展開後 1GB 超）と国勢調査の CSV・Parquet を同時に置くので、ランナーのディスクを空ける
+      free_disk: true
+    secrets:
+      DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}

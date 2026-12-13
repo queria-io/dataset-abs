@@ -1,0 +1,34 @@
+name: "abs"
+version: "1.0.0"
+
+vars:
+  # 公開するテーブル名から層・スキーマ名・データセット名を外す（shared/macros/generate_alias_name.sql）
+  public_names: true
+  # 国勢調査の表は DataPack の列名（short header、Tot_P_M など）のままにする。
+  # ABS の資料・他のツールの SQL と同じ名前で引けるように
+  standard_tables: ["census_2021.*"]
+
+profile: "abs"
+
+model-paths: ["models"]
+macro-paths: ["macros", "shared/macros"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  abs:
+    +database: abs
+    +materialized: table
+    # raw は取得したまま、stg は型付けと列名の付け替え。どちらも mart の SQL に展開し、テーブルは作らない
+    asgs:
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral
+    census_2021:
+      raw:
+        +materialized: ephemeral
+      stg:
+        +materialized: ephemeral

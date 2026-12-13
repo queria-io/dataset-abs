@@ -1,0 +1,36 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: Imported files
+description: |-
+  The file the asgs tables were built from: the ASGS Edition 3 Main Structure GeoPackage. One row is one file, with where and when it was retrieved and its SHA-256.
+
+  - Cite the title and page_url when you use the data
+  - The file is not stored. Download it from source_url
+primary_key: [file]
+sources: [asgs]
+columns:
+  - name: file
+    title: File
+  - name: title
+    title: Title
+  - name: page_url
+    title: Page URL
+    description: The page to cite as the source
+  - name: source_url
+    title: File URL
+  - name: sha256
+    title: SHA-256
+  - name: bytes
+    title: Size (bytes)
+  - name: media_type
+    title: Media type
+  - name: retrieved_at
+    title: Retrieved at
+    description: UTC
+    dimension: time
+    granularity: second
+  - name: etag
+    title: ETag
+    description: The ETag header of the response, or NULL
+  - name: last_modified
+    title: Last-Modified
+    description: The Last-Modified header of the response, or NULL

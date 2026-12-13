@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: asgs_mesh_blocks
+    columns:
+      - name: mesh_block_code
+        data_tests: [unique, not_null]
+  - name: asgs_sa1_areas
+    columns:
+      - name: sa1_code
+        data_tests: [unique, not_null]
+  - name: asgs_sa2_areas
+    columns:
+      - name: sa2_code
+        data_tests: [unique, not_null]
+  - name: asgs_sa3_areas
+    columns:
+      - name: sa3_code
+        data_tests: [unique, not_null]
+  - name: asgs_sa4_areas
+    columns:
+      - name: sa4_code
+        data_tests: [unique, not_null]
+  - name: asgs_greater_capital_city_areas
+    columns:
+      - name: gccsa_code
+        data_tests: [unique, not_null]
+  - name: asgs_states
+    columns:
+      - name: state_code
+        data_tests: [unique, not_null]
+  - name: asgs_source_files
+    columns:
+      - name: file
+        data_tests: [unique, not_null]
