@@ -147,7 +147,7 @@ def download_census() -> dict:
     with zipfile.ZipFile(zip_path) as archive:
         names = archive.namelist()
         groups = group_parts(names)
-        metadata = [n for n in names if n.lower().endswith(".xlsx") and "metadata" in n.lower()]
+        metadata = [n for n in names if re.match(r"metadata_.*\.xlsx$", Path(n).name, re.I)]
         logger.info(f"zip の中: {len(names)} 個、表 {len(groups)} 個、Metadata {metadata}")
         if not groups:
             raise RuntimeError(f"zip に SA1 の CSV が無い: {names[:20]}")

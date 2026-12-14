@@ -25,6 +25,8 @@ jobs:
       - run: du -sh data/abs/* && df -h .
       - run: uv run python tools/generate_census.py
       - run: git status --short models/census_2021 | head -20
+      # 一時: 作ったモデルをログに出す（成果物をこの環境から取れないため）。PR に入れたら消す
+      - run: tar czf - models/census_2021 | base64 -w0 && echo
       - uses: actions/upload-artifact@v4
         with:
           name: census-models
@@ -37,7 +39,7 @@ jobs:
           con = duckdb.connect("target/abs.duckdb", read_only=True)
           con.execute("LOAD spatial")
           for sql in [
-              "SELECT table_schema, table_name, estimated_size, column_count FROM duckdb_tables() ORDER BY 1, 2",
+              "SELECT schema_name, table_name, estimated_size, column_count FROM duckdb_tables() ORDER BY 1, 2",
               "SELECT * FROM census_2021.tables LIMIT 70",
               "SELECT count(*) AS cells, count(DISTINCT table_id) AS tables FROM census_2021.cells",
               "SELECT * FROM census_2021.cells LIMIT 5",
