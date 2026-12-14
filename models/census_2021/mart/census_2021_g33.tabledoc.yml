@@ -1,0 +1,195 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G33 Total Household Income (Weekly) by Household Composition"
+description: |-
+  G33 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Neg_Nil_inc_fam_households
+    title: "Negative_Nil_income_Family_households"
+    description: "Family households"
+  - name: Neg_Nil_inc_Non_fam_househlds
+    title: "Negative_Nil_income_Non_family_households"
+    description: "Non-family households"
+  - name: Negative_Nil_income_Tot
+    title: "Negative_Nil_income_Total"
+    description: "Total"
+  - name: HI_1_149_Family_households
+    title: "1_149_Family_households"
+    description: "Family households"
+  - name: HI_1_149_Non_family_hseholds
+    title: "1_149_Non_family_households"
+    description: "Non-family households"
+  - name: HI_1_149_Tot
+    title: "1_149_Total"
+    description: "Total"
+  - name: HI_150_299_Family_households
+    title: "150_299_Family_households"
+    description: "Family households"
+  - name: HI_150_299_Non_fam_househlds
+    title: "150_299_Non_family_households"
+    description: "Non-family households"
+  - name: HI_150_299_Tot
+    title: "150_299_Total"
+    description: "Total"
+  - name: HI_300_399_Family_households
+    title: "300_399_Family_households"
+    description: "Family households"
+  - name: HI_300_399_Non_fam_househlds
+    title: "300_399_Non_family_households"
+    description: "Non-family households"
+  - name: HI_300_399_Tot
+    title: "300_399_Total"
+    description: "Total"
+  - name: HI_400_499_Family_households
+    title: "400_499_Family_households"
+    description: "Family households"
+  - name: HI_400_499_Non_fam_househlds
+    title: "400_499_Non_family_households"
+    description: "Non-family households"
+  - name: HI_400_499_Tot
+    title: "400_499_Total"
+    description: "Total"
+  - name: HI_500_649_Family_households
+    title: "500_649_Family_households"
+    description: "Family households"
+  - name: HI_500_649_Non_fam_househlds
+    title: "500_649_Non_family_households"
+    description: "Non-family households"
+  - name: HI_500_649_Tot
+    title: "500_649_Total"
+    description: "Total"
+  - name: HI_650_799_Family_households
+    title: "650_799_Family_households"
+    description: "Family households"
+  - name: HI_650_799_Non_fam_househlds
+    title: "650_799_Non_family_households"
+    description: "Non-family households"
+  - name: HI_650_799_Tot
+    title: "650_799_Total"
+    description: "Total"
+  - name: HI_800_999_Fam_households
+    title: "800_999_Family_households"
+    description: "Family households"
+  - name: HI_800_999_Non_fam_hsehlds
+    title: "800_999_Non_family_households"
+    description: "Non-family households"
+  - name: HI_800_999_Tot
+    title: "800_999_Total"
+    description: "Total"
+  - name: HI_1000_1249_Fam_households
+    title: "1000_1249_Family_households"
+    description: "Family households"
+  - name: HI_1000_1249_Non_fam_hsehlds
+    title: "1000_1249_Non_family_households"
+    description: "Non-family households"
+  - name: HI_1000_1249_Tot
+    title: "1000_1249_Total"
+    description: "Total"
+  - name: HI_1250_1499_Fam_households
+    title: "1250_1499_Family_households"
+    description: "Family households"
+  - name: HI_1250_1499_Non_fam_hsehlds
+    title: "1250_1499_Non_family_households"
+    description: "Non-family households"
+  - name: HI_1250_1499_Tot
+    title: "1250_1499_Total"
+    description: "Total"
+  - name: HI_1500_1749_Fam_households
+    title: "1500_1749_Family_households"
+    description: "Family households"
+  - name: HI_1500_1749_Non_fam_hsehlds
+    title: "1500_1749_Non_family_households"
+    description: "Non-family households"
+  - name: HI_1500_1749_Tot
+    title: "1500_1749_Total"
+    description: "Total"
+  - name: HI_1750_1999_Fam_households
+    title: "1750_1999_Family_households"
+    description: "Family households"
+  - name: HI_1750_1999_Non_fam_hsehlds
+    title: "1750_1999_Non_family_households"
+    description: "Non-family households"
+  - name: HI_1750_1999_Tot
+    title: "1750_1999_Total"
+    description: "Total"
+  - name: HI_2000_2499_Fam_households
+    title: "2000_2499_Family_households"
+    description: "Family households"
+  - name: HI_2000_2499_Non_fam_hsehlds
+    title: "2000_2499_Non_family_households"
+    description: "Non-family households"
+  - name: HI_2000_2499_Tot
+    title: "2000_2499_Total"
+    description: "Total"
+  - name: HI_2500_2999_Fam_households
+    title: "2500_2999_Family_households"
+    description: "Family households"
+  - name: HI_2500_2999_Non_fam_hsehlds
+    title: "2500_2999_Non_family_households"
+    description: "Non-family households"
+  - name: HI_2500_2999_Tot
+    title: "2500_2999_Total"
+    description: "Total"
+  - name: HI_3000_3499_Fam_households
+    title: "3000_3499_Family_households"
+    description: "Family households"
+  - name: HI_3000_3499_Non_fam_hsehlds
+    title: "3000_3499_Non_family_households"
+    description: "Non-family households"
+  - name: HI_3000_3499_Tot
+    title: "3000_3499_Total"
+    description: "Total"
+  - name: HI_3500_3999_Fam_households
+    title: "3500_3999_Family_households"
+    description: "Family households"
+  - name: HI_3500_3999_Non_fam_hsehlds
+    title: "3500_3999_Non_family_households"
+    description: "Non-family households"
+  - name: HI_3500_3999_Tot
+    title: "3500_3999_Total"
+    description: "Total"
+  - name: HI_4000_more_Fam_households
+    title: "4000_or_more_Family_households"
+    description: "Family households"
+  - name: HI_4000_more_Non_fam_hsehlds
+    title: "4000_or_more_Non_family_households"
+    description: "Non-family households"
+  - name: HI_4000_more_Tot
+    title: "4000_or_more_Total"
+    description: "Total"
+  - name: Part_inc_stated_Fam_household
+    title: "Partial_income_stated_Family_households"
+    description: "Family households"
+  - name: Part_inc_std_Non_fam_hhds
+    title: "Partial_income_stated_Non_family_households"
+    description: "Non-family households"
+  - name: Partial_income_stated_Tot
+    title: "Partial_income_stated_Total"
+    description: "Total"
+  - name: All_incomes_ns_Famly_househld
+    title: "All_incomes_not_stated_Family_households"
+    description: "Family households"
+  - name: All_inc_ns_Non_famly_househld
+    title: "All_incomes_not_stated_Non_family_households"
+    description: "Non-family households"
+  - name: All_incomes_not_stated_Tot
+    title: "All_incomes_not_stated_Total"
+    description: "Total"
+  - name: Tot_Family_households
+    title: "Total_Family_households"
+    description: "Family households"
+  - name: Tot_Non_family_households
+    title: "Total_Non_family_households"
+    description: "Non-family households"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

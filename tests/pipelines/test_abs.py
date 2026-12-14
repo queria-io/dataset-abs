@@ -84,3 +84,19 @@ def test_write_metadata_finds_the_header_rows(tmp_path, monkeypatch):
             "column_heading": "Males",
         }
     ]
+
+
+def test_write_metadata_reads_headers_without_spaces(tmp_path, monkeypatch):
+    monkeypatch.setattr(pipeline, "CENSUS_DIR", tmp_path)
+    book = openpyxl.Workbook()
+    cells = book.active
+    cells.title = "Cell Descriptors Information"
+    cells.append(["Sequential", "Short", "Long", "DataPackfile", "Profiletable", "Columnheadingdescriptioninprofile"])
+    cells.append(["G1", "Tot_P_M", "Total_Persons_Males", "G01", "G01", "Males"])
+    other = book.create_sheet("Table Number, Name, Population")
+    other.append(["something else"])
+    book.save(tmp_path / "Metadata.xlsx")
+    pipeline.write_metadata([tmp_path / "Metadata.xlsx"])
+    rows = [json.loads(l) for l in (tmp_path / "cells.ndjson").read_text().splitlines()]
+    assert rows[0]["table_id"] == "G01" and rows[0]["column_heading"] == "Males"
+    assert (tmp_path / "tables.ndjson").read_text() == ""

@@ -1,0 +1,231 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G37 Tenure and Landlord Type by Dwelling Structure"
+description: |-
+  G37 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: O_OR_DS_Sep_house
+    title: "Owned_outright_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: O_OR_DS_SemiD_ro_or_tce_h_th
+    title: "Owned_outright_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: O_OR_DS_Flat_apart
+    title: "Owned_outright_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: O_OR_DS_Oth_dwell
+    title: "Owned_outright_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: O_OR_DS_not_stated
+    title: "Owned_outright_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: O_OR_Total
+    title: "Owned_outright_Total"
+    description: "Total"
+  - name: O_MTG_DS_Sep_house
+    title: "Owned_with_a_mortgage_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: O_MTG_DS_SemiD_ro_or_tce_h_th
+    title: "Owned_with_a_mortgage_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: O_MTG_DS_Flat_apart
+    title: "Owned_with_a_mortgage_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: O_MTG_DS_Oth_dwell
+    title: "Owned_with_a_mortgage_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: O_MTG_DS_not_stated
+    title: "Owned_with_a_mortgage_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: O_MTG_Total
+    title: "Owned_with_a_mortgage_Total"
+    description: "Total"
+  - name: R_RE_Agt_DS_Sep_house
+    title: "Rented_Real_estate_agent_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_RE_Ag_DS_SemD_ro_or_tc_h_th
+    title: "Rented_Real_estate_agent_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_RE_Agt_DS_Flat_apart
+    title: "Rented_Real_estate_agent_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_RE_Agt_DS_Oth_dwell
+    title: "Rented_Real_estate_agent_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_RE_Agt_DS_not_stated
+    title: "Rented_Real_estate_agent_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_RE_Agt_Total
+    title: "Rented_Real_estate_agent_Total"
+    description: "Total"
+  - name: R_ST_h_auth_DS_Sep_house
+    title: "Rented_State_or_territory_housing_authority_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_ST_h_au_DS_SD_ro_or_tc_h_th
+    title: "Rented_State_or_territory_housing_authority_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_ST_h_auth_DS_Flat_apart
+    title: "Rented_State_or_territory_housing_authority_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_ST_h_auth_DS_Oth_dwell
+    title: "Rented_State_or_territory_housing_authority_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_ST_h_auth_DS_not_stated
+    title: "Rented_State_or_territory_housing_authority_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_ST_h_auth_Total
+    title: "Rented_State_or_territory_housing_authority_Total"
+    description: "Total"
+  - name: R_Com_Hp_DS_Sp_ho
+    title: "Rented_Community_housing_provider_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_Com_Hp_DS_SD_ro_t_h_t
+    title: "Rented_Community_housing_provider_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_Com_Hp_DS_Flt_apt
+    title: "Rented_Community_housing_provider_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_Com_Hp_DS_Ot_dwel
+    title: "Rented_Community_housing_provider_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_Com_Hp_DS_NS
+    title: "Rented_Community_housing_provider_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_Com_Hp_Total
+    title: "Rented_Community_housing_provider_Total"
+    description: "Total"
+  - name: R_Psn_not_in_s_hh_DS_Sep_hous
+    title: "Rented_Person_not_in_same_household_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_P_not_in_s_h_DS_SD_ro_t_h_t
+    title: "Rented_Person_not_in_same_household_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_P_not_in_s_hh_DS_Flat_apart
+    title: "Rented_Person_not_in_same_household_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_Psn_not_in_s_hh_DS_Oth_dwel
+    title: "Rented_Person_not_in_same_household_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_Psn_not_in_s_hh_DS_NS
+    title: "Rented_Person_not_in_same_household_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_Psn_not_in_s_hh_Total
+    title: "Rented_Person_not_in_same_household_Total"
+    description: "Total"
+  - name: R_Ot_landld_typ_DS_Sep_house
+    title: "Rented_Other_landlord_type_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_O_LLd_typ_DS_SD_ro_tc_h_th
+    title: "Rented_Other_landlord_type_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_Ot_LLd_typ_DS_Flat_apart
+    title: "Rented_Other_landlord_type_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_Ot_landld_typ_DS_Oth_dwell
+    title: "Rented_Other_landlord_type_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_Ot_landld_typ_DS_not_stated
+    title: "Rented_Other_landlord_type_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_Ot_landld_typ_Total
+    title: "Rented_Other_landlord_type_Total"
+    description: "Total"
+  - name: R_Landld_typ_NS_DS_Sep_house
+    title: "Rented_Landlord_type_not_stated_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_Ld_typ_NS_DS_SD_ro_tce_h_th
+    title: "Rented_Landlord_type_not_stated_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_LLd_typ_NS_DS_Flat_apart
+    title: "Rented_Landlord_type_not_stated_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_Landld_typ_NS_DS_Oth_dwell
+    title: "Rented_Landlord_type_not_stated_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_Landld_typ_NS_DS_not_stated
+    title: "Rented_Landlord_type_not_stated_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_Landld_typ_NS_Total
+    title: "Rented_Landlord_type_not_stated_Total"
+    description: "Total"
+  - name: R_Tot_DS_Sep_house
+    title: "Rented_Total_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: R_Tot_DS_SemiD_ro_or_tce_h_th
+    title: "Rented_Total_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: R_Tot_DS_Flat_apart
+    title: "Rented_Total_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: R_Tot_DS_Oth_dwell
+    title: "Rented_Total_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: R_Tot_DS_not_stated
+    title: "Rented_Total_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: R_Tot_Total
+    title: "Rented_Total_Total"
+    description: "Total"
+  - name: Oth_ten_type_DS_Sep_house
+    title: "Other_tenure_type_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: Oth_ten_ty_DS_SD_ro_tce_h_th
+    title: "Other_tenure_type_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: Oth_ten_type_DS_Flat_apart
+    title: "Other_tenure_type_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: Oth_ten_type_DS_Oth_dwell
+    title: "Other_tenure_type_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: Oth_ten_type_DS_not_stated
+    title: "Other_tenure_type_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: Oth_ten_type_Total
+    title: "Other_tenure_type_Total"
+    description: "Total"
+  - name: Ten_type_NS_DS_Sep_house
+    title: "Tenure_type_not_stated_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: Ten_ty_NS_DS_SD_ro_tce_h_t
+    title: "Tenure_type_not_stated_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: Ten_ty_NS_DS_Flat_apart
+    title: "Tenure_type_not_stated_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: Ten_type_NS_DS_Oth_dwell
+    title: "Tenure_type_not_stated_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: Ten_type_NS_DS_not_stated
+    title: "Tenure_type_not_stated_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: Ten_type_NS_Total
+    title: "Tenure_type_not_stated_Total"
+    description: "Total"
+  - name: Total_DS_Sep_house
+    title: "Total_Dwelling_structure_Separate_house"
+    description: "Dwelling structure: Separate house"
+  - name: Total_DS_SemiD_ro_or_tce_h_th
+    title: "Total_Dwelling_structure_Semi_detached_row_or_terrace_house_townhouse_etc"
+    description: "Dwelling structure: Semi-detached\\ row or terrace house\\ townhouse etc."
+  - name: Total_DS_Flat_apart
+    title: "Total_Dwelling_structure_Flat_or_apartment"
+    description: "Dwelling structure: Flat or apartment"
+  - name: Total_DS_Oth_dwell
+    title: "Total_Dwelling_structure_Other_dwelling"
+    description: "Dwelling structure: Other dwelling"
+  - name: Total_DS_not_stated
+    title: "Total_Dwelling_structure_not_stated"
+    description: "Dwelling structure: not stated"
+  - name: Total_Total
+    title: "Total_Total"
+    description: "Total"

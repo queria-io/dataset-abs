@@ -147,7 +147,7 @@ def download_census() -> dict:
     with zipfile.ZipFile(zip_path) as archive:
         names = archive.namelist()
         groups = group_parts(names)
-        metadata = [n for n in names if n.lower().endswith(".xlsx") and "metadata" in n.lower()]
+        metadata = [n for n in names if re.match(r"metadata_.*\.xlsx$", Path(n).name, re.I)]
         logger.info(f"zip の中: {len(names)} 個、表 {len(groups)} 個、Metadata {metadata}")
         if not groups:
             raise RuntimeError(f"zip に SA1 の CSV が無い: {names[:20]}")
@@ -182,18 +182,26 @@ def merge_parts(table: str, parts: list[Path]) -> None:
 # Metadata
 
 
-def header_row(rows: list[tuple], wanted: list[str]) -> int:
-    """wanted の語をすべて含む最初の行の位置。"""
+def squash(text) -> str:
+    """見出しを比べるための形。2021 年の Metadata は「DataPackfile」のように空白を詰めた見出しがある。"""
+    return "".join(str(text).split()).lower()
+
+
+def header_row(rows: list[tuple], wanted: list[str]) -> int | None:
+    """wanted の語をすべて含む最初の行の位置。無ければ None。"""
     for i, row in enumerate(rows):
-        cells = [str(c).strip().lower() for c in row if c is not None]
-        if all(any(w in c for c in cells) for w in wanted):
+        cells = [squash(c) for c in row if c is not None]
+        if all(any(squash(w) in c for c in cells) for w in wanted):
             return i
-    raise RuntimeError(f"{wanted} の見出しの行が無い")
+    return None
 
 
 def sheet_records(sheet, wanted: list[str]) -> list[dict]:
     rows = list(sheet.iter_rows(values_only=True))
     start = header_row(rows, wanted)
+    if start is None:
+        logger.info(f"    {wanted} の見出しの行が無い。先頭の行: {rows[:6]}")
+        return []
     names = [str(c).strip() if c is not None else "" for c in rows[start]]
     return [
         {name: (str(value).strip() if value is not None else None) for name, value in zip(names, row) if name}
@@ -205,7 +213,7 @@ def sheet_records(sheet, wanted: list[str]) -> list[dict]:
 def pick(record: dict, *words: str) -> str | None:
     """見出しに words をすべて含む列の値。"""
     for name, value in record.items():
-        if all(w in name.lower() for w in words):
+        if all(squash(w) in squash(name) for w in words):
             return value
     return None
 
@@ -237,8 +245,11 @@ def write_metadata(paths: list[Path]) -> None:
                             "population": pick(r, "population"),
                         }
                     )
-    if cells:
-        logger.info(f"  セルの説明の見出し例: {cells[0]}")
+    if not cells:
+        raise RuntimeError(f"Metadata からセルの説明を読めなかった: {[p.name for p in paths]}")
+    logger.info(f"  セルの説明の例: {cells[0]}")
+    if tables:
+        logger.info(f"  表の例: {tables[0]}")
     write_ndjson(CENSUS_DIR / "tables.ndjson", [t for t in tables if t["table_id"]])
     write_ndjson(CENSUS_DIR / "cells.ndjson", [c for c in cells if c["short_name"]])
 

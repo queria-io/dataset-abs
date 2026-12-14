@@ -1,0 +1,339 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G62 Method of Travel to Work by Sex"
+description: |-
+  G62 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: One_method_Train_M
+    title: "One_method_Train_Males"
+    description: "Males"
+  - name: One_method_Train_F
+    title: "One_method_Train_Females"
+    description: "Females"
+  - name: One_method_Train_P
+    title: "One_method_Train_Persons"
+    description: "Persons"
+  - name: One_method_Bus_M
+    title: "One_method_Bus_Males"
+    description: "Males"
+  - name: One_method_Bus_F
+    title: "One_method_Bus_Females"
+    description: "Females"
+  - name: One_method_Bus_P
+    title: "One_method_Bus_Persons"
+    description: "Persons"
+  - name: One_method_Ferry_M
+    title: "One_method_Ferry_Males"
+    description: "Males"
+  - name: One_method_Ferry_F
+    title: "One_method_Ferry_Females"
+    description: "Females"
+  - name: One_method_Ferry_P
+    title: "One_method_Ferry_Persons"
+    description: "Persons"
+  - name: One_met_Tram_or_lt_rail_M
+    title: "One_method_Tram_light_rail_Males"
+    description: "Males"
+  - name: One_met_Tram_or_lt_rail_F
+    title: "One_method_Tram_light_rail_Females"
+    description: "Females"
+  - name: One_met_Tram_or_lt_rail_P
+    title: "One_method_Tram_light_rail_Persons"
+    description: "Persons"
+  - name: One_met_Taxi_or_Rideshare_M
+    title: "One_method_Taxi_ride_share_service_Males"
+    description: "Males"
+  - name: One_met_Taxi_or_Rideshare_F
+    title: "One_method_Taxi_ride_share_service_Females"
+    description: "Females"
+  - name: One_met_Taxi_or_Rideshare_P
+    title: "One_method_Taxi_ride_share_service_Persons"
+    description: "Persons"
+  - name: One_method_Car_as_driver_M
+    title: "One_method_Car_as_driver_Males"
+    description: "Males"
+  - name: One_method_Car_as_driver_F
+    title: "One_method_Car_as_driver_Females"
+    description: "Females"
+  - name: One_method_Car_as_driver_P
+    title: "One_method_Car_as_driver_Persons"
+    description: "Persons"
+  - name: One_method_Car_as_passenger_M
+    title: "One_method_Car_as_passenger_Males"
+    description: "Males"
+  - name: One_method_Car_as_passenger_F
+    title: "One_method_Car_as_passenger_Females"
+    description: "Females"
+  - name: One_method_Car_as_passenger_P
+    title: "One_method_Car_as_passenger_Persons"
+    description: "Persons"
+  - name: One_method_Truck_M
+    title: "One_method_Truck_Males"
+    description: "Males"
+  - name: One_method_Truck_F
+    title: "One_method_Truck_Females"
+    description: "Females"
+  - name: One_method_Truck_P
+    title: "One_method_Truck_Persons"
+    description: "Persons"
+  - name: One_method_Motorbike_scootr_M
+    title: "One_method_Motorbike_scooter_Males"
+    description: "Males"
+  - name: One_method_Motorbike_scootr_F
+    title: "One_method_Motorbike_scooter_Females"
+    description: "Females"
+  - name: One_method_Motorbike_scootr_P
+    title: "One_method_Motorbike_scooter_Persons"
+    description: "Persons"
+  - name: One_method_Bicycle_M
+    title: "One_method_Bicycle_Males"
+    description: "Males"
+  - name: One_method_Bicycle_F
+    title: "One_method_Bicycle_Females"
+    description: "Females"
+  - name: One_method_Bicycle_P
+    title: "One_method_Bicycle_Persons"
+    description: "Persons"
+  - name: One_method_Other_M
+    title: "One_method_Other_Males"
+    description: "Males"
+  - name: One_method_Other_F
+    title: "One_method_Other_Females"
+    description: "Females"
+  - name: One_method_Other_P
+    title: "One_method_Other_Persons"
+    description: "Persons"
+  - name: One_method_Walked_only_M
+    title: "One_method_Walked_only_Males"
+    description: "Males"
+  - name: One_method_Walked_only_F
+    title: "One_method_Walked_only_Females"
+    description: "Females"
+  - name: One_method_Walked_only_P
+    title: "One_method_Walked_only_Persons"
+    description: "Persons"
+  - name: One_method_Tot_one_method_M
+    title: "One_method_Total_one_method_Males"
+    description: "Males"
+  - name: One_method_Tot_one_method_F
+    title: "One_method_Total_one_method_Females"
+    description: "Females"
+  - name: One_method_Tot_one_method_P
+    title: "One_method_Total_one_method_Persons"
+    description: "Persons"
+  - name: Two_methods_Train_Bus_M
+    title: "Two_methods_Train_and_Bus_Males"
+    description: "Males"
+  - name: Two_methods_Train_Bus_F
+    title: "Two_methods_Train_and_Bus_Females"
+    description: "Females"
+  - name: Two_methods_Train_Bus_P
+    title: "Two_methods_Train_and_Bus_Persons"
+    description: "Persons"
+  - name: Two_methods_Train_Ferry_M
+    title: "Two_methods_Train_and_Ferry_Males"
+    description: "Males"
+  - name: Two_methods_Train_Ferry_F
+    title: "Two_methods_Train_and_Ferry_Females"
+    description: "Females"
+  - name: Two_methods_Train_Ferry_P
+    title: "Two_methods_Train_and_Ferry_Persons"
+    description: "Persons"
+  - name: Two_mt_trn_Trm_or_lt_rail_M
+    title: "Two_methods_Train_and_Tram_light_rail_Males"
+    description: "Males"
+  - name: Two_mt_trn_Trm_or_lt_rail_F
+    title: "Two_methods_Train_and_Tram_light_rail_Females"
+    description: "Females"
+  - name: Two_mt_trn_Trm_or_lt_rail_P
+    title: "Two_methods_Train_and_Tram_light_rail_Persons"
+    description: "Persons"
+  - name: Two_methods_Trn_Car_as_drvr_M
+    title: "Two_methods_Train_and_Car_as_driver_Males"
+    description: "Males"
+  - name: Two_methods_Trn_Car_as_drvr_F
+    title: "Two_methods_Train_and_Car_as_driver_Females"
+    description: "Females"
+  - name: Two_methods_Trn_Car_as_drvr_P
+    title: "Two_methods_Train_and_Car_as_driver_Persons"
+    description: "Persons"
+  - name: Two_methods_Trn_Car_as_pass_M
+    title: "Two_methods_Train_and_Car_as_passenger_Males"
+    description: "Males"
+  - name: Two_methods_Trn_Car_as_pass_F
+    title: "Two_methods_Train_and_Car_as_passenger_Females"
+    description: "Females"
+  - name: Two_methods_Trn_Car_as_pass_P
+    title: "Two_methods_Train_and_Car_as_passenger_Persons"
+    description: "Persons"
+  - name: Two_methods_Train_Other_M
+    title: "Two_methods_Train_and_Other_Males"
+    description: "Males"
+  - name: Two_methods_Train_Other_F
+    title: "Two_methods_Train_and_Other_Females"
+    description: "Females"
+  - name: Two_methods_Train_Other_P
+    title: "Two_methods_Train_and_Other_Persons"
+    description: "Persons"
+  - name: Two_methods_Train_Tot_M
+    title: "Two_methods_Train_and_Total_Males"
+    description: "Males"
+  - name: Two_methods_Train_Tot_F
+    title: "Two_methods_Train_and_Total_Females"
+    description: "Females"
+  - name: Two_methods_Train_Tot_P
+    title: "Two_methods_Train_and_Total_Persons"
+    description: "Persons"
+  - name: Two_methods_Bus_Ferry_M
+    title: "Two_methods_Bus_and_Ferry_Males"
+    description: "Males"
+  - name: Two_methods_Bus_Ferry_F
+    title: "Two_methods_Bus_and_Ferry_Females"
+    description: "Females"
+  - name: Two_methods_Bus_Ferry_P
+    title: "Two_methods_Bus_and_Ferry_Persons"
+    description: "Persons"
+  - name: Two_mth_Bu_Trm_or_lt_rail_M
+    title: "Two_methods_Bus_and_Tram_light_rail_Males"
+    description: "Males"
+  - name: Two_mth_Bu_Trm_or_lt_rail_F
+    title: "Two_methods_Bus_and_Tram_light_rail_Females"
+    description: "Females"
+  - name: Two_mth_Bu_Trm_or_lt_rail_P
+    title: "Two_methods_Bus_and_Tram_light_rail_Persons"
+    description: "Persons"
+  - name: Two_methods_Bus_Car_as_drvr_M
+    title: "Two_methods_Bus_and_Car_as_driver_Males"
+    description: "Males"
+  - name: Two_methods_Bus_Car_as_drvr_F
+    title: "Two_methods_Bus_and_Car_as_driver_Females"
+    description: "Females"
+  - name: Two_methods_Bus_Car_as_drvr_P
+    title: "Two_methods_Bus_and_Car_as_driver_Persons"
+    description: "Persons"
+  - name: Two_methods_Bus_Car_as_pass_M
+    title: "Two_methods_Bus_and_Car_as_passenger_Males"
+    description: "Males"
+  - name: Two_methods_Bus_Car_as_pass_F
+    title: "Two_methods_Bus_and_Car_as_passenger_Females"
+    description: "Females"
+  - name: Two_methods_Bus_Car_as_pass_P
+    title: "Two_methods_Bus_and_Car_as_passenger_Persons"
+    description: "Persons"
+  - name: Two_methods_Bus_Other_M
+    title: "Two_methods_Bus_and_Other_Males"
+    description: "Males"
+  - name: Two_methods_Bus_Other_F
+    title: "Two_methods_Bus_and_Other_Females"
+    description: "Females"
+  - name: Two_methods_Bus_Other_P
+    title: "Two_methods_Bus_and_Other_Persons"
+    description: "Persons"
+  - name: Two_methods_Bus_Tot_M
+    title: "Two_methods_Bus_and_Total_Males"
+    description: "Males"
+  - name: Two_methods_Bus_Tot_F
+    title: "Two_methods_Bus_and_Total_Females"
+    description: "Females"
+  - name: Two_methods_Bus_Tot_P
+    title: "Two_methods_Bus_and_Total_Persons"
+    description: "Persons"
+  - name: Two_methds_Othr_two_methds_M
+    title: "Two_methods_Other_two_methods_Males"
+    description: "Males"
+  - name: Two_methds_Othr_two_methds_F
+    title: "Two_methods_Other_two_methods_Females"
+    description: "Females"
+  - name: Two_methds_Othr_two_methds_P
+    title: "Two_methods_Other_two_methods_Persons"
+    description: "Persons"
+  - name: Two_methods_Tot_two_methods_M
+    title: "Two_methods_Total_two_methods_Males"
+    description: "Males"
+  - name: Two_methods_Tot_two_methods_F
+    title: "Two_methods_Total_two_methods_Females"
+    description: "Females"
+  - name: Two_methods_Tot_two_methods_P
+    title: "Two_methods_Total_two_methods_Persons"
+    description: "Persons"
+  - name: Three_meth_Tr_2_oth_meth_M
+    title: "Three_methods_Train_and_two_other_methods_Males"
+    description: "Males"
+  - name: Three_meth_Tr_2_oth_meth_F
+    title: "Three_methods_Train_and_two_other_methods_Females"
+    description: "Females"
+  - name: Three_meth_Tr_2_oth_meth_P
+    title: "Three_methods_Train_and_two_other_methods_Persons"
+    description: "Persons"
+  - name: Three_met_Bs_2_ot_met_ex_tr_M
+    title: "Three_methods_Bus_and_two_other_methods_excludes_trains_Males"
+    description: "Males"
+  - name: Three_met_Bs_2_ot_met_ex_tr_F
+    title: "Three_methods_Bus_and_two_other_methods_excludes_trains_Females"
+    description: "Females"
+  - name: Three_met_Bs_2_ot_met_ex_tr_P
+    title: "Three_methods_Bus_and_two_other_methods_excludes_trains_Persons"
+    description: "Persons"
+  - name: Three_meth_Othr_three_meth_M
+    title: "Three_methods_Other_three_methods_Males"
+    description: "Males"
+  - name: Three_meth_Othr_three_meth_F
+    title: "Three_methods_Other_three_methods_Females"
+    description: "Females"
+  - name: Three_meth_Othr_three_meth_P
+    title: "Three_methods_Other_three_methods_Persons"
+    description: "Persons"
+  - name: Three_meth_Tot_three_meth_M
+    title: "Three_methods_Total_three_methods_Males"
+    description: "Males"
+  - name: Three_meth_Tot_three_meth_F
+    title: "Three_methods_Total_three_methods_Females"
+    description: "Females"
+  - name: Three_meth_Tot_three_meth_P
+    title: "Three_methods_Total_three_methods_Persons"
+    description: "Persons"
+  - name: Worked_home_M
+    title: "Worked_at_home_Males"
+    description: "Males"
+  - name: Worked_home_F
+    title: "Worked_at_home_Females"
+    description: "Females"
+  - name: Worked_home_P
+    title: "Worked_at_home_Persons"
+    description: "Persons"
+  - name: Did_not_go_to_work_M
+    title: "Did_not_go_to_work_Males"
+    description: "Males"
+  - name: Did_not_go_to_work_F
+    title: "Did_not_go_to_work_Females"
+    description: "Females"
+  - name: Did_not_go_to_work_P
+    title: "Did_not_go_to_work_Persons"
+    description: "Persons"
+  - name: Method_travel_to_work_ns_M
+    title: "Method_of_travel_to_work_not_stated_Males"
+    description: "Males"
+  - name: Method_travel_to_work_ns_F
+    title: "Method_of_travel_to_work_not_stated_Females"
+    description: "Females"
+  - name: Method_travel_to_work_ns_P
+    title: "Method_of_travel_to_work_not_stated_Persons"
+    description: "Persons"
+  - name: Tot_M
+    title: "Total_Males"
+    description: "Males"
+  - name: Tot_F
+    title: "Total_Females"
+    description: "Females"
+  - name: Tot_P
+    title: "Total_Persons"
+    description: "Persons"

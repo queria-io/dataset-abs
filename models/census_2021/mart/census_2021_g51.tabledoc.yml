@@ -1,0 +1,1365 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G51 Highest Non-School Qualification: Field of Study by Occupation by Sex"
+description: |-
+  G51 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over with a non-school qualification.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_NatPhySci_Occ_Mng
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_NatPhySci_Occ_Pro
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_NatPhySci_Occ_TTW
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_NatPhySci_Occ_CPS
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_NatPhySci_Occ_CA
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_NatPhySci_Occ_Sal
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_NatPhySci_Occ_MOD
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_NatPhySci_Occ_Lab
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_NatPhySci_Occ_IDNS
+    title: "MALES_Natural_and_Physical_Sciences_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_NatPhySci_Total
+    title: "MALES_Natural_and_Physical_Sciences_Total"
+    description: "Total|MALES"
+  - name: M_InfoTechn_Occ_Mng
+    title: "MALES_Information_Technology_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_InfoTechn_Occ_Pro
+    title: "MALES_Information_Technology_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_InfoTechn_Occ_TTW
+    title: "MALES_Information_Technology_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_InfoTechn_Occ_CPS
+    title: "MALES_Information_Technology_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_InfoTechn_Occ_CA
+    title: "MALES_Information_Technology_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_InfoTechn_Occ_Sal
+    title: "MALES_Information_Technology_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_InfoTechn_Occ_MOD
+    title: "MALES_Information_Technology_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_InfoTechn_Occ_Lab
+    title: "MALES_Information_Technology_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_InfoTechn_Occ_IDNS
+    title: "MALES_Information_Technology_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_InfoTechn_Total
+    title: "MALES_Information_Technology_Total"
+    description: "Total|MALES"
+  - name: M_EngRelTech_Occ_Mng
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_EngRelTech_Occ_Pro
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_EngRelTech_Occ_TTW
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_EngRelTech_Occ_CPS
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_EngRelTech_Occ_CA
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_EngRelTech_Occ_Sal
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_EngRelTech_Occ_MOD
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_EngRelTech_Occ_Lab
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_EngRelTech_Occ_IDNS
+    title: "MALES_Engineering_and_Related_Technologies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_EngRelTech_Total
+    title: "MALES_Engineering_and_Related_Technologies_Total"
+    description: "Total|MALES"
+  - name: M_ArchitBuild_Occ_Mng
+    title: "MALES_Architecture_and_Building_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_ArchitBuild_Occ_Pro
+    title: "MALES_Architecture_and_Building_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_ArchitBuild_Occ_TTW
+    title: "MALES_Architecture_and_Building_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_ArchitBuild_Occ_CPS
+    title: "MALES_Architecture_and_Building_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_ArchitBuild_Occ_CA
+    title: "MALES_Architecture_and_Building_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_ArchitBuild_Occ_Sal
+    title: "MALES_Architecture_and_Building_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_ArchitBuild_Occ_MOD
+    title: "MALES_Architecture_and_Building_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_ArchitBuild_Occ_Lab
+    title: "MALES_Architecture_and_Building_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_ArchitBuild_Occ_IDNS
+    title: "MALES_Architecture_and_Building_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_ArchitBuild_Total
+    title: "MALES_Architecture_and_Building_Total"
+    description: "Total|MALES"
+  - name: M_AgriEnviRelStu_Occ_Mng
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_AgriEnviRelStu_Occ_Pro
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_AgriEnviRelStu_Occ_TTW
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_AgriEnviRelStu_Occ_CPS
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_AgriEnviRelStu_Occ_CA
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_AgriEnviRelStu_Occ_Sal
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_AgriEnviRelStu_Occ_MOD
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_AgriEnviRelStu_Occ_Lab
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_AgriEnviRelStu_Occ_IDNS
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_AgriEnviRelStu_Total
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|MALES"
+  - name: M_Health_Occ_Mng
+    title: "MALES_Health_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Health_Occ_Pro
+    title: "MALES_Health_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Health_Occ_TTW
+    title: "MALES_Health_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Health_Occ_CPS
+    title: "MALES_Health_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Health_Occ_CA
+    title: "MALES_Health_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Health_Occ_Sal
+    title: "MALES_Health_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Health_Occ_MOD
+    title: "MALES_Health_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Health_Occ_Lab
+    title: "MALES_Health_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Health_Occ_IDNS
+    title: "MALES_Health_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Health_Total
+    title: "MALES_Health_Total"
+    description: "Total|MALES"
+  - name: M_Educat_Occ_Mng
+    title: "MALES_Education_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Educat_Occ_Pro
+    title: "MALES_Education_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Educat_Occ_TTW
+    title: "MALES_Education_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Educat_Occ_CPS
+    title: "MALES_Education_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Educat_Occ_CA
+    title: "MALES_Education_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Educat_Occ_Sal
+    title: "MALES_Education_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Educat_Occ_MOD
+    title: "MALES_Education_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Educat_Occ_Lab
+    title: "MALES_Education_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Educat_Occ_IDNS
+    title: "MALES_Education_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Educat_Total
+    title: "MALES_Education_Total"
+    description: "Total|MALES"
+  - name: M_ManagCom_Occ_Mng
+    title: "MALES_Management_and_Commerce_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_ManagCom_Occ_Pro
+    title: "MALES_Management_and_Commerce_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_ManagCom_Occ_TTW
+    title: "MALES_Management_and_Commerce_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_ManagCom_Occ_CPS
+    title: "MALES_Management_and_Commerce_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_ManagCom_Occ_CA
+    title: "MALES_Management_and_Commerce_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_ManagCom_Occ_Sal
+    title: "MALES_Management_and_Commerce_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_ManagCom_Occ_MOD
+    title: "MALES_Management_and_Commerce_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_ManagCom_Occ_Lab
+    title: "MALES_Management_and_Commerce_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_ManagCom_Occ_IDNS
+    title: "MALES_Management_and_Commerce_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_ManagCom_Total
+    title: "MALES_Management_and_Commerce_Total"
+    description: "Total|MALES"
+  - name: M_SocietCultu_Occ_Mng
+    title: "MALES_Society_and_Culture_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_SocietCultu_Occ_Pro
+    title: "MALES_Society_and_Culture_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_SocietCultu_Occ_TTW
+    title: "MALES_Society_and_Culture_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_SocietCultu_Occ_CPS
+    title: "MALES_Society_and_Culture_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_SocietCultu_Occ_CA
+    title: "MALES_Society_and_Culture_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_SocietCultu_Occ_Sal
+    title: "MALES_Society_and_Culture_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_SocietCultu_Occ_MOD
+    title: "MALES_Society_and_Culture_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_SocietCultu_Occ_Lab
+    title: "MALES_Society_and_Culture_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_SocietCultu_Occ_IDNS
+    title: "MALES_Society_and_Culture_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_SocietCultu_Total
+    title: "MALES_Society_and_Culture_Total"
+    description: "Total|MALES"
+  - name: M_CreatArt_Occ_Mng
+    title: "MALES_Creative_Arts_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_CreatArt_Occ_Pro
+    title: "MALES_Creative_Arts_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_CreatArt_Occ_TTW
+    title: "MALES_Creative_Arts_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_CreatArt_Occ_CPS
+    title: "MALES_Creative_Arts_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_CreatArt_Occ_CA
+    title: "MALES_Creative_Arts_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_CreatArt_Occ_Sal
+    title: "MALES_Creative_Arts_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_CreatArt_Occ_MOD
+    title: "MALES_Creative_Arts_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_CreatArt_Occ_Lab
+    title: "MALES_Creative_Arts_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_CreatArt_Occ_IDNS
+    title: "MALES_Creative_Arts_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_CreatArt_Total
+    title: "MALES_Creative_Arts_Total"
+    description: "Total|MALES"
+  - name: M_FoodHospPersServ_Occ_Mng
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_FoodHospPersServ_Occ_Pro
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_FoodHospPersServ_Occ_TTW
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_FoodHospPersServ_Occ_CPS
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_FoodHospPersServ_Occ_CA
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_FoodHospPersServ_Occ_Sal
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_FoodHospPersServ_Occ_MOD
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_FoodHospPersServ_Occ_Lab
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_FoodHospPersServ_Occ_IDNS
+    title: "MALES_Food_Hospitality_and_Personal_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_FoodHospPersServ_Total
+    title: "MALES_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|MALES"
+  - name: M_MixFieldProg_Occ_Mng
+    title: "MALES_Mixed_Field_Programmes_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_MixFieldProg_Occ_Pro
+    title: "MALES_Mixed_Field_Programmes_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_MixFieldProg_Occ_TTW
+    title: "MALES_Mixed_Field_Programmes_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_MixFieldProg_Occ_CPS
+    title: "MALES_Mixed_Field_Programmes_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_MixFieldProg_Occ_CA
+    title: "MALES_Mixed_Field_Programmes_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_MixFieldProg_Occ_Sal
+    title: "MALES_Mixed_Field_Programmes_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_MixFieldProg_Occ_MOD
+    title: "MALES_Mixed_Field_Programmes_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_MixFieldProg_Occ_Lab
+    title: "MALES_Mixed_Field_Programmes_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_MixFieldProg_Occ_IDNS
+    title: "MALES_Mixed_Field_Programmes_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_MixFieldProg_Total
+    title: "MALES_Mixed_Field_Programmes_Total"
+    description: "Total|MALES"
+  - name: M_FS_ID_Occ_Mng
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_FS_ID_Occ_Pro
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_FS_ID_Occ_TTW
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_FS_ID_Occ_CPS
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_FS_ID_Occ_CA
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_FS_ID_Occ_Sal
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_FS_ID_Occ_MOD
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_FS_ID_Occ_Lab
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_FS_ID_Occ_IDNS
+    title: "MALES_Field_of_study_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_FS_ID_Total
+    title: "MALES_Field_of_study_inadequately_described_Total"
+    description: "Total|MALES"
+  - name: M_FS_NS_Occ_Mng
+    title: "MALES_Field_of_study_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_FS_NS_Occ_Pro
+    title: "MALES_Field_of_study_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_FS_NS_Occ_TTW
+    title: "MALES_Field_of_study_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_FS_NS_Occ_CPS
+    title: "MALES_Field_of_study_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_FS_NS_Occ_CA
+    title: "MALES_Field_of_study_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_FS_NS_Occ_Sal
+    title: "MALES_Field_of_study_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_FS_NS_Occ_MOD
+    title: "MALES_Field_of_study_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_FS_NS_Occ_Lab
+    title: "MALES_Field_of_study_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_FS_NS_Occ_IDNS
+    title: "MALES_Field_of_study_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_FS_NS_Total
+    title: "MALES_Field_of_study_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Occ_Mng
+    title: "MALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Tot_Occ_Pro
+    title: "MALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Tot_Occ_TTW
+    title: "MALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Tot_Occ_CPS
+    title: "MALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Tot_Occ_CA
+    title: "MALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Tot_Occ_Sal
+    title: "MALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Tot_Occ_MOD
+    title: "MALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Tot_Occ_Lab
+    title: "MALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Tot_Occ_IDNS
+    title: "MALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Total_Total
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_NatPhySci_Occ_Mng
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_NatPhySci_Occ_Pro
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_NatPhySci_Occ_TTW
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_NatPhySci_Occ_CPS
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_NatPhySci_Occ_CA
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_NatPhySci_Occ_Sal
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_NatPhySci_Occ_MOD
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_NatPhySci_Occ_Lab
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_NatPhySci_Occ_IDNS
+    title: "FEMALES_Natural_and_Physical_Sciences_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_NatPhySci_Total
+    title: "FEMALES_Natural_and_Physical_Sciences_Total"
+    description: "Total|FEMALES"
+  - name: F_InfoTechn_Occ_Mng
+    title: "FEMALES_Information_Technology_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_InfoTechn_Occ_Pro
+    title: "FEMALES_Information_Technology_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_InfoTechn_Occ_TTW
+    title: "FEMALES_Information_Technology_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_InfoTechn_Occ_CPS
+    title: "FEMALES_Information_Technology_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_InfoTechn_Occ_CA
+    title: "FEMALES_Information_Technology_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_InfoTechn_Occ_Sal
+    title: "FEMALES_Information_Technology_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_InfoTechn_Occ_MOD
+    title: "FEMALES_Information_Technology_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_InfoTechn_Occ_Lab
+    title: "FEMALES_Information_Technology_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_InfoTechn_Occ_IDNS
+    title: "FEMALES_Information_Technology_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_InfoTechn_Total
+    title: "FEMALES_Information_Technology_Total"
+    description: "Total|FEMALES"
+  - name: F_EngRelTech_Occ_Mng
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_EngRelTech_Occ_Pro
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_EngRelTech_Occ_TTW
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_EngRelTech_Occ_CPS
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_EngRelTech_Occ_CA
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_EngRelTech_Occ_Sal
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_EngRelTech_Occ_MOD
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_EngRelTech_Occ_Lab
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_EngRelTech_Occ_IDNS
+    title: "FEMALES_Engineering_and_Related_Technologies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_EngRelTech_Total
+    title: "FEMALES_Engineering_and_Related_Technologies_Total"
+    description: "Total|FEMALES"
+  - name: F_ArchitBuild_Occ_Mng
+    title: "FEMALES_Architecture_and_Building_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_ArchitBuild_Occ_Pro
+    title: "FEMALES_Architecture_and_Building_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_ArchitBuild_Occ_TTW
+    title: "FEMALES_Architecture_and_Building_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_ArchitBuild_Occ_CPS
+    title: "FEMALES_Architecture_and_Building_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_ArchitBuild_Occ_CA
+    title: "FEMALES_Architecture_and_Building_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_ArchitBuild_Occ_Sal
+    title: "FEMALES_Architecture_and_Building_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_ArchitBuild_Occ_MOD
+    title: "FEMALES_Architecture_and_Building_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_ArchitBuild_Occ_Lab
+    title: "FEMALES_Architecture_and_Building_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_ArchitBuild_Occ_IDNS
+    title: "FEMALES_Architecture_and_Building_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_ArchitBuild_Total
+    title: "FEMALES_Architecture_and_Building_Total"
+    description: "Total|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_Mng
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_Pro
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_TTW
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_CPS
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_CA
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_Sal
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_MOD
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_Lab
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_AgriEnviRelStu_Occ_IDNS
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_AgriEnviRelStu_Total
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|FEMALES"
+  - name: F_Health_Occ_Mng
+    title: "FEMALES_Health_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Health_Occ_Pro
+    title: "FEMALES_Health_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Health_Occ_TTW
+    title: "FEMALES_Health_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Health_Occ_CPS
+    title: "FEMALES_Health_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Health_Occ_CA
+    title: "FEMALES_Health_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Health_Occ_Sal
+    title: "FEMALES_Health_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Health_Occ_MOD
+    title: "FEMALES_Health_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Health_Occ_Lab
+    title: "FEMALES_Health_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Health_Occ_IDNS
+    title: "FEMALES_Health_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Health_Total
+    title: "FEMALES_Health_Total"
+    description: "Total|FEMALES"
+  - name: F_Educat_Occ_Mng
+    title: "FEMALES_Education_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Educat_Occ_Pro
+    title: "FEMALES_Education_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Educat_Occ_TTW
+    title: "FEMALES_Education_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Educat_Occ_CPS
+    title: "FEMALES_Education_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Educat_Occ_CA
+    title: "FEMALES_Education_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Educat_Occ_Sal
+    title: "FEMALES_Education_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Educat_Occ_MOD
+    title: "FEMALES_Education_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Educat_Occ_Lab
+    title: "FEMALES_Education_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Educat_Occ_IDNS
+    title: "FEMALES_Education_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Educat_Total
+    title: "FEMALES_Education_Total"
+    description: "Total|FEMALES"
+  - name: F_ManagCom_Occ_Mng
+    title: "FEMALES_Management_and_Commerce_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_ManagCom_Occ_Pro
+    title: "FEMALES_Management_and_Commerce_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_ManagCom_Occ_TTW
+    title: "FEMALES_Management_and_Commerce_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_ManagCom_Occ_CPS
+    title: "FEMALES_Management_and_Commerce_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_ManagCom_Occ_CA
+    title: "FEMALES_Management_and_Commerce_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_ManagCom_Occ_Sal
+    title: "FEMALES_Management_and_Commerce_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_ManagCom_Occ_MOD
+    title: "FEMALES_Management_and_Commerce_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_ManagCom_Occ_Lab
+    title: "FEMALES_Management_and_Commerce_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_ManagCom_Occ_IDNS
+    title: "FEMALES_Management_and_Commerce_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_ManagCom_Total
+    title: "FEMALES_Management_and_Commerce_Total"
+    description: "Total|FEMALES"
+  - name: F_SocietCultu_Occ_Mng
+    title: "FEMALES_Society_and_Culture_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_SocietCultu_Occ_Pro
+    title: "FEMALES_Society_and_Culture_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_SocietCultu_Occ_TTW
+    title: "FEMALES_Society_and_Culture_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_SocietCultu_Occ_CPS
+    title: "FEMALES_Society_and_Culture_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_SocietCultu_Occ_CA
+    title: "FEMALES_Society_and_Culture_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_SocietCultu_Occ_Sal
+    title: "FEMALES_Society_and_Culture_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_SocietCultu_Occ_MOD
+    title: "FEMALES_Society_and_Culture_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_SocietCultu_Occ_Lab
+    title: "FEMALES_Society_and_Culture_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_SocietCultu_Occ_IDNS
+    title: "FEMALES_Society_and_Culture_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_SocietCultu_Total
+    title: "FEMALES_Society_and_Culture_Total"
+    description: "Total|FEMALES"
+  - name: F_CreatArt_Occ_Mng
+    title: "FEMALES_Creative_Arts_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_CreatArt_Occ_Pro
+    title: "FEMALES_Creative_Arts_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_CreatArt_Occ_TTW
+    title: "FEMALES_Creative_Arts_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_CreatArt_Occ_CPS
+    title: "FEMALES_Creative_Arts_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_CreatArt_Occ_CA
+    title: "FEMALES_Creative_Arts_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_CreatArt_Occ_Sal
+    title: "FEMALES_Creative_Arts_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_CreatArt_Occ_MOD
+    title: "FEMALES_Creative_Arts_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_CreatArt_Occ_Lab
+    title: "FEMALES_Creative_Arts_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_CreatArt_Occ_IDNS
+    title: "FEMALES_Creative_Arts_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_CreatArt_Total
+    title: "FEMALES_Creative_Arts_Total"
+    description: "Total|FEMALES"
+  - name: F_FoodHospPersServ_Occ_Mng
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_Pro
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_FoodHospPersServ_Occ_TTW
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_CPS
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_CA
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_Sal
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_MOD
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_Lab
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_FoodHospPersServ_Occ_IDNS
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_FoodHospPersServ_Total
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_MixFieldProg_Occ_Mng
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_MixFieldProg_Occ_Pro
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_MixFieldProg_Occ_TTW
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_MixFieldProg_Occ_CPS
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_MixFieldProg_Occ_CA
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_MixFieldProg_Occ_Sal
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_MixFieldProg_Occ_MOD
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_MixFieldProg_Occ_Lab
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_MixFieldProg_Occ_IDNS
+    title: "FEMALES_Mixed_Field_Programmes_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_MixFieldProg_Total
+    title: "FEMALES_Mixed_Field_Programmes_Total"
+    description: "Total|FEMALES"
+  - name: F_FS_ID_Occ_Mng
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_FS_ID_Occ_Pro
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_FS_ID_Occ_TTW
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_FS_ID_Occ_CPS
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_FS_ID_Occ_CA
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_FS_ID_Occ_Sal
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_FS_ID_Occ_MOD
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_FS_ID_Occ_Lab
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_FS_ID_Occ_IDNS
+    title: "FEMALES_Field_of_study_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_FS_ID_Total
+    title: "FEMALES_Field_of_study_inadequately_described_Total"
+    description: "Total|FEMALES"
+  - name: F_FS_NS_Occ_Mng
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_FS_NS_Occ_Pro
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_FS_NS_Occ_TTW
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_FS_NS_Occ_CPS
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_FS_NS_Occ_CA
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_FS_NS_Occ_Sal
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_FS_NS_Occ_MOD
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_FS_NS_Occ_Lab
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_FS_NS_Occ_IDNS
+    title: "FEMALES_Field_of_study_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_FS_NS_Total
+    title: "FEMALES_Field_of_study_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Occ_Mng
+    title: "FEMALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Tot_Occ_Pro
+    title: "FEMALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Tot_Occ_TTW
+    title: "FEMALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Tot_Occ_CPS
+    title: "FEMALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Tot_Occ_CA
+    title: "FEMALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Tot_Occ_Sal
+    title: "FEMALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Tot_Occ_MOD
+    title: "FEMALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Tot_Occ_Lab
+    title: "FEMALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Tot_Occ_IDNS
+    title: "FEMALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Total_Total
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_NatPhySci_Occ_Mng
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_NatPhySci_Occ_Pro
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_NatPhySci_Occ_TTW
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_NatPhySci_Occ_CPS
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_NatPhySci_Occ_CA
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_NatPhySci_Occ_Sal
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_NatPhySci_Occ_MOD
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_NatPhySci_Occ_Lab
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_NatPhySci_Occ_IDNS
+    title: "PERSONS_Natural_and_Physical_Sciences_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_NatPhySci_Total
+    title: "PERSONS_Natural_and_Physical_Sciences_Total"
+    description: "Total|PERSONS"
+  - name: P_InfoTechn_Occ_Mng
+    title: "PERSONS_Information_Technology_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_InfoTechn_Occ_Pro
+    title: "PERSONS_Information_Technology_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_InfoTechn_Occ_TTW
+    title: "PERSONS_Information_Technology_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_InfoTechn_Occ_CPS
+    title: "PERSONS_Information_Technology_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_InfoTechn_Occ_CA
+    title: "PERSONS_Information_Technology_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_InfoTechn_Occ_Sal
+    title: "PERSONS_Information_Technology_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_InfoTechn_Occ_MOD
+    title: "PERSONS_Information_Technology_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_InfoTechn_Occ_Lab
+    title: "PERSONS_Information_Technology_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_InfoTechn_Occ_IDNS
+    title: "PERSONS_Information_Technology_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_InfoTechn_Total
+    title: "PERSONS_Information_Technology_Total"
+    description: "Total|PERSONS"
+  - name: P_EngRelTech_Occ_Mng
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_EngRelTech_Occ_Pro
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_EngRelTech_Occ_TTW
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_EngRelTech_Occ_CPS
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_EngRelTech_Occ_CA
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_EngRelTech_Occ_Sal
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_EngRelTech_Occ_MOD
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_EngRelTech_Occ_Lab
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_EngRelTech_Occ_IDNS
+    title: "PERSONS_Engineering_and_Related_Technologies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_EngRelTech_Total
+    title: "PERSONS_Engineering_and_Related_Technologies_Total"
+    description: "Total|PERSONS"
+  - name: P_ArchitBuild_Occ_Mng
+    title: "PERSONS_Architecture_and_Building_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_ArchitBuild_Occ_Pro
+    title: "PERSONS_Architecture_and_Building_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_ArchitBuild_Occ_TTW
+    title: "PERSONS_Architecture_and_Building_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_ArchitBuild_Occ_CPS
+    title: "PERSONS_Architecture_and_Building_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_ArchitBuild_Occ_CA
+    title: "PERSONS_Architecture_and_Building_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_ArchitBuild_Occ_Sal
+    title: "PERSONS_Architecture_and_Building_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_ArchitBuild_Occ_MOD
+    title: "PERSONS_Architecture_and_Building_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_ArchitBuild_Occ_Lab
+    title: "PERSONS_Architecture_and_Building_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_ArchitBuild_Occ_IDNS
+    title: "PERSONS_Architecture_and_Building_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_ArchitBuild_Total
+    title: "PERSONS_Architecture_and_Building_Total"
+    description: "Total|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_Mng
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_Pro
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_TTW
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_CPS
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_CA
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_Sal
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_MOD
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_Lab
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_AgriEnviRelStu_Occ_IDNS
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_AgriEnviRelStu_Total
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|PERSONS"
+  - name: P_Health_Occ_Mng
+    title: "PERSONS_Health_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Health_Occ_Pro
+    title: "PERSONS_Health_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Health_Occ_TTW
+    title: "PERSONS_Health_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Health_Occ_CPS
+    title: "PERSONS_Health_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Health_Occ_CA
+    title: "PERSONS_Health_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Health_Occ_Sal
+    title: "PERSONS_Health_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Health_Occ_MOD
+    title: "PERSONS_Health_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Health_Occ_Lab
+    title: "PERSONS_Health_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Health_Occ_IDNS
+    title: "PERSONS_Health_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Health_Total
+    title: "PERSONS_Health_Total"
+    description: "Total|PERSONS"
+  - name: P_Educat_Occ_Mng
+    title: "PERSONS_Education_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Educat_Occ_Pro
+    title: "PERSONS_Education_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Educat_Occ_TTW
+    title: "PERSONS_Education_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Educat_Occ_CPS
+    title: "PERSONS_Education_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Educat_Occ_CA
+    title: "PERSONS_Education_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Educat_Occ_Sal
+    title: "PERSONS_Education_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Educat_Occ_MOD
+    title: "PERSONS_Education_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Educat_Occ_Lab
+    title: "PERSONS_Education_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Educat_Occ_IDNS
+    title: "PERSONS_Education_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Educat_Total
+    title: "PERSONS_Education_Total"
+    description: "Total|PERSONS"
+  - name: P_ManagCom_Occ_Mng
+    title: "PERSONS_Management_and_Commerce_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_ManagCom_Occ_Pro
+    title: "PERSONS_Management_and_Commerce_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_ManagCom_Occ_TTW
+    title: "PERSONS_Management_and_Commerce_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_ManagCom_Occ_CPS
+    title: "PERSONS_Management_and_Commerce_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_ManagCom_Occ_CA
+    title: "PERSONS_Management_and_Commerce_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_ManagCom_Occ_Sal
+    title: "PERSONS_Management_and_Commerce_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_ManagCom_Occ_MOD
+    title: "PERSONS_Management_and_Commerce_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_ManagCom_Occ_Lab
+    title: "PERSONS_Management_and_Commerce_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_ManagCom_Occ_IDNS
+    title: "PERSONS_Management_and_Commerce_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_ManagCom_Total
+    title: "PERSONS_Management_and_Commerce_Total"
+    description: "Total|PERSONS"
+  - name: P_SocietCultu_Occ_Mng
+    title: "PERSONS_Society_and_Culture_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_SocietCultu_Occ_Pro
+    title: "PERSONS_Society_and_Culture_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_SocietCultu_Occ_TTW
+    title: "PERSONS_Society_and_Culture_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_SocietCultu_Occ_CPS
+    title: "PERSONS_Society_and_Culture_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_SocietCultu_Occ_CA
+    title: "PERSONS_Society_and_Culture_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_SocietCultu_Occ_Sal
+    title: "PERSONS_Society_and_Culture_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_SocietCultu_Occ_MOD
+    title: "PERSONS_Society_and_Culture_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_SocietCultu_Occ_Lab
+    title: "PERSONS_Society_and_Culture_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_SocietCultu_Occ_IDNS
+    title: "PERSONS_Society_and_Culture_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_SocietCultu_Total
+    title: "PERSONS_Society_and_Culture_Total"
+    description: "Total|PERSONS"
+  - name: P_CreatArt_Occ_Mng
+    title: "PERSONS_Creative_Arts_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_CreatArt_Occ_Pro
+    title: "PERSONS_Creative_Arts_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_CreatArt_Occ_TTW
+    title: "PERSONS_Creative_Arts_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_CreatArt_Occ_CPS
+    title: "PERSONS_Creative_Arts_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_CreatArt_Occ_CA
+    title: "PERSONS_Creative_Arts_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_CreatArt_Occ_Sal
+    title: "PERSONS_Creative_Arts_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_CreatArt_Occ_MOD
+    title: "PERSONS_Creative_Arts_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_CreatArt_Occ_Lab
+    title: "PERSONS_Creative_Arts_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_CreatArt_Occ_IDNS
+    title: "PERSONS_Creative_Arts_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_CreatArt_Total
+    title: "PERSONS_Creative_Arts_Total"
+    description: "Total|PERSONS"
+  - name: P_FoodHospPersServ_Occ_Mng
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_Pro
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_FoodHospPersServ_Occ_TTW
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_CPS
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_CA
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_Sal
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_MOD
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_Lab
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_FoodHospPersServ_Occ_IDNS
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_FoodHospPersServ_Total
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_MixFieldProg_Occ_Mng
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_MixFieldProg_Occ_Pro
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_MixFieldProg_Occ_TTW
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_MixFieldProg_Occ_CPS
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_MixFieldProg_Occ_CA
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_MixFieldProg_Occ_Sal
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_MixFieldProg_Occ_MOD
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_MixFieldProg_Occ_Lab
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_MixFieldProg_Occ_IDNS
+    title: "PERSONS_Mixed_Field_Programmes_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_MixFieldProg_Total
+    title: "PERSONS_Mixed_Field_Programmes_Total"
+    description: "Total|PERSONS"
+  - name: P_FS_ID_Occ_Mng
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_FS_ID_Occ_Pro
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_FS_ID_Occ_TTW
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_FS_ID_Occ_CPS
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_FS_ID_Occ_CA
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_FS_ID_Occ_Sal
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_FS_ID_Occ_MOD
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_FS_ID_Occ_Lab
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_FS_ID_Occ_IDNS
+    title: "PERSONS_Field_of_study_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_FS_ID_Total
+    title: "PERSONS_Field_of_study_inadequately_described_Total"
+    description: "Total|PERSONS"
+  - name: P_FS_NS_Occ_Mng
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_FS_NS_Occ_Pro
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_FS_NS_Occ_TTW
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_FS_NS_Occ_CPS
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_FS_NS_Occ_CA
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_FS_NS_Occ_Sal
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_FS_NS_Occ_MOD
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_FS_NS_Occ_Lab
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_FS_NS_Occ_IDNS
+    title: "PERSONS_Field_of_study_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_FS_NS_Total
+    title: "PERSONS_Field_of_study_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Occ_Mng
+    title: "PERSONS_Total_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Tot_Occ_Pro
+    title: "PERSONS_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Tot_Occ_TTW
+    title: "PERSONS_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Tot_Occ_CPS
+    title: "PERSONS_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Tot_Occ_CA
+    title: "PERSONS_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Tot_Occ_Sal
+    title: "PERSONS_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Tot_Occ_MOD
+    title: "PERSONS_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Tot_Occ_Lab
+    title: "PERSONS_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Tot_Occ_IDNS
+    title: "PERSONS_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Total_Total
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

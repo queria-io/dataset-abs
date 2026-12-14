@@ -10,7 +10,8 @@ from dbt.cli.main import dbtRunner
 
 from pipelines import abs as abs_pipeline
 
-logging.basicConfig(level=logging.INFO, format="%(message)s")
+# dbt を import するとログの設定が先にされるので、force で上書きする
+logging.basicConfig(level=logging.INFO, format="%(message)s", force=True)
 
 
 def dbt_build():

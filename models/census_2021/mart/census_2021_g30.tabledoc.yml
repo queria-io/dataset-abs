@@ -1,0 +1,327 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G30 Family Composition and Country of Birth of Parents by Age of Dependent Children"
+description: |-
+  G30 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Dependent children.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: CF_C_BPBO_DC_0_4
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_BPBO_DC_5_9
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_BPBO_DC_10_12
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_BPBO_DC_13_14
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_BPBO_DC_15_17
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_BPBO_DC_18_20
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_BPBO_DC_21_24
+    title: "Couple_family_with_children_Both_parents_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_BPBO_Tot
+    title: "Couple_family_with_children_Both_parents_born_overseas_Total"
+    description: "Total"
+  - name: CF_C_FBO_DC_0_4
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_FBO_DC_5_9
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_FBO_DC_10_12
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_FBO_DC_13_14
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_FBO_DC_15_17
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_FBO_DC_18_20
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_FBO_DC_21_24
+    title: "Couple_family_with_children_Father_only_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_FBO_Tot
+    title: "Couple_family_with_children_Father_only_born_overseas_Total"
+    description: "Total"
+  - name: CF_C_MBO_DC_0_4
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_MBO_DC_5_9
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_MBO_DC_10_12
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_MBO_DC_13_14
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_MBO_DC_15_17
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_MBO_DC_18_20
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_MBO_DC_21_24
+    title: "Couple_family_with_children_Mother_only_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_MBO_Tot
+    title: "Couple_family_with_children_Mother_only_born_overseas_Total"
+    description: "Total"
+  - name: CF_C_BPBAu_DC_0_4
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_BPBAu_DC_5_9
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_BPBAu_DC_10_12
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_BPBAu_DC_13_14
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_BPBAu_DC_15_17
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_BPBAu_DC_18_20
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_BPBAu_DC_21_24
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_BPBAu_Tot
+    title: "Couple_family_with_children_Both_parents_born_in_Australia_Total"
+    description: "Total"
+  - name: CF_C_BP_NS_DC_0_4
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_BP_NS_DC_5_9
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_BP_NS_DC_10_12
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_BP_NS_DC_13_14
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_BP_NS_DC_15_17
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_BP_NS_DC_18_20
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_BP_NS_DC_21_24
+    title: "Couple_family_with_children_Birthplace_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_BP_NS_Tot
+    title: "Couple_family_with_children_Birthplace_not_stated_Total"
+    description: "Total"
+  - name: CF_C_Tot_DC_0_4
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: CF_C_Tot_DC_5_9
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: CF_C_Tot_DC_10_12
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: CF_C_Tot_DC_13_14
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: CF_C_Tot_DC_15_17
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: CF_C_Tot_DC_18_20
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: CF_C_Tot_DC_21_24
+    title: "Couple_family_with_children_Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: CF_C_Tot_Tot
+    title: "Couple_family_with_children_Total_Total"
+    description: "Total"
+  - name: One_PF_BPBO_DC_0_4
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_BPBO_DC_5_9
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_BPBO_DC_10_12
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_BPBO_DC_13_14
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_BPBO_DC_15_17
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_BPBO_DC_18_20
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_BPBO_DC_21_24
+    title: "One_parent_family_Both_parents_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_BPBO_Tot
+    title: "One_parent_family_Both_parents_born_overseas_Total"
+    description: "Total"
+  - name: One_PF_FBO_DC_0_4
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_FBO_DC_5_9
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_FBO_DC_10_12
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_FBO_DC_13_14
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_FBO_DC_15_17
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_FBO_DC_18_20
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_FBO_DC_21_24
+    title: "One_parent_family_Father_only_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_FBO_Tot
+    title: "One_parent_family_Father_only_born_overseas_Total"
+    description: "Total"
+  - name: One_PF_MBO_DC_0_4
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_MBO_DC_5_9
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_MBO_DC_10_12
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_MBO_DC_13_14
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_MBO_DC_15_17
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_MBO_DC_18_20
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_MBO_DC_21_24
+    title: "One_parent_family_Mother_only_born_overseas_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_MBO_Tot
+    title: "One_parent_family_Mother_only_born_overseas_Total"
+    description: "Total"
+  - name: One_PF_BPBAu_DC_0_4
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_BPBAu_DC_5_9
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_BPBAu_DC_10_12
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_BPBAu_DC_13_14
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_BPBAu_DC_15_17
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_BPBAu_DC_18_20
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_BPBAu_DC_21_24
+    title: "One_parent_family_Both_parents_born_in_Australia_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_BPBAu_Tot
+    title: "One_parent_family_Both_parents_born_in_Australia_Total"
+    description: "Total"
+  - name: One_PF_BP_NS_DC_0_4
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_BP_NS_DC_5_9
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_BP_NS_DC_10_12
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_BP_NS_DC_13_14
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_BP_NS_DC_15_17
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_BP_NS_DC_18_20
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_BP_NS_DC_21_24
+    title: "One_parent_family_Birthplace_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_BP_NS_Tot
+    title: "One_parent_family_Birthplace_not_stated_Total"
+    description: "Total"
+  - name: One_PF_Tot_DC_0_4
+    title: "One_parent_family_Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: One_PF_Tot_DC_5_9
+    title: "One_parent_family_Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: One_PF_Tot_DC_10_12
+    title: "One_parent_family_Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: One_PF_Tot_DC_13_14
+    title: "One_parent_family_Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: One_PF_Tot_DC_15_17
+    title: "One_parent_family_Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: One_PF_Tot_DC_18_20
+    title: "One_parent_family_Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: One_PF_Tot_DC_21_24
+    title: "One_parent_family_Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: One_PF_Tot_Tot
+    title: "One_parent_family_Total_Total"
+    description: "Total"
+  - name: Tot_DC_0_4
+    title: "Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: Tot_DC_5_9
+    title: "Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: Tot_DC_10_12
+    title: "Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: Tot_DC_13_14
+    title: "Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: Tot_DC_15_17
+    title: "Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: Tot_DC_18_20
+    title: "Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: Tot_DC_21_24
+    title: "Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

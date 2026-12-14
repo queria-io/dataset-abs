@@ -1,0 +1,555 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G05 Registered Marital Status by Age by Sex"
+description: |-
+  G05 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19_yr_Married
+    title: "MALES_15_19_years_Married"
+    description: "Married|MALES"
+  - name: M_15_19_yr_Separated
+    title: "MALES_15_19_years_Separated"
+    description: "Separated|MALES"
+  - name: M_15_19_yr_Divorced
+    title: "MALES_15_19_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_15_19_yr_Widowed
+    title: "MALES_15_19_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_15_19_yr_Never_married
+    title: "MALES_15_19_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_15_19_yr_Tot
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_yr_Married
+    title: "MALES_20_24_years_Married"
+    description: "Married|MALES"
+  - name: M_20_24_yr_Separated
+    title: "MALES_20_24_years_Separated"
+    description: "Separated|MALES"
+  - name: M_20_24_yr_Divorced
+    title: "MALES_20_24_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_20_24_yr_Widowed
+    title: "MALES_20_24_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_20_24_yr_Never_married
+    title: "MALES_20_24_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_20_24_yr_Tot
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_yr_Married
+    title: "MALES_25_34_years_Married"
+    description: "Married|MALES"
+  - name: M_25_34_yr_Separated
+    title: "MALES_25_34_years_Separated"
+    description: "Separated|MALES"
+  - name: M_25_34_yr_Divorced
+    title: "MALES_25_34_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_25_34_yr_Widowed
+    title: "MALES_25_34_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_25_34_yr_Never_married
+    title: "MALES_25_34_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_25_34_yr_Tot
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_yr_Married
+    title: "MALES_35_44_years_Married"
+    description: "Married|MALES"
+  - name: M_35_44_yr_Separated
+    title: "MALES_35_44_years_Separated"
+    description: "Separated|MALES"
+  - name: M_35_44_yr_Divorced
+    title: "MALES_35_44_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_35_44_yr_Widowed
+    title: "MALES_35_44_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_35_44_yr_Never_married
+    title: "MALES_35_44_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_35_44_yr_Tot
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_yr_Married
+    title: "MALES_45_54_years_Married"
+    description: "Married|MALES"
+  - name: M_45_54_yr_Separated
+    title: "MALES_45_54_years_Separated"
+    description: "Separated|MALES"
+  - name: M_45_54_yr_Divorced
+    title: "MALES_45_54_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_45_54_yr_Widowed
+    title: "MALES_45_54_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_45_54_yr_Never_married
+    title: "MALES_45_54_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_45_54_yr_Tot
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_yr_Married
+    title: "MALES_55_64_years_Married"
+    description: "Married|MALES"
+  - name: M_55_64_yr_Separated
+    title: "MALES_55_64_years_Separated"
+    description: "Separated|MALES"
+  - name: M_55_64_yr_Divorced
+    title: "MALES_55_64_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_55_64_yr_Widowed
+    title: "MALES_55_64_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_55_64_yr_Never_married
+    title: "MALES_55_64_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_55_64_yr_Tot
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_yr_Married
+    title: "MALES_65_74_years_Married"
+    description: "Married|MALES"
+  - name: M_65_74_yr_Separated
+    title: "MALES_65_74_years_Separated"
+    description: "Separated|MALES"
+  - name: M_65_74_yr_Divorced
+    title: "MALES_65_74_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_65_74_yr_Widowed
+    title: "MALES_65_74_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_65_74_yr_Never_married
+    title: "MALES_65_74_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_65_74_yr_Tot
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_yr_Married
+    title: "MALES_75_84_years_Married"
+    description: "Married|MALES"
+  - name: M_75_84_yr_Separated
+    title: "MALES_75_84_years_Separated"
+    description: "Separated|MALES"
+  - name: M_75_84_yr_Divorced
+    title: "MALES_75_84_years_Divorced"
+    description: "Divorced|MALES"
+  - name: M_75_84_yr_Widowed
+    title: "MALES_75_84_years_Widowed"
+    description: "Widowed|MALES"
+  - name: M_75_84_yr_Never_married
+    title: "MALES_75_84_years_Never_married"
+    description: "Never married|MALES"
+  - name: M_75_84_yr_Tot
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85ov_Married
+    title: "MALES_85_years_and_over_Married"
+    description: "Married|MALES"
+  - name: M_85ov_Separated
+    title: "MALES_85_years_and_over_Separated"
+    description: "Separated|MALES"
+  - name: M_85ov_Divorced
+    title: "MALES_85_years_and_over_Divorced"
+    description: "Divorced|MALES"
+  - name: M_85ov_Widowed
+    title: "MALES_85_years_and_over_Widowed"
+    description: "Widowed|MALES"
+  - name: M_85ov_Never_married
+    title: "MALES_85_years_and_over_Never_married"
+    description: "Never married|MALES"
+  - name: M_85ov_Tot
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Married
+    title: "MALES_Total_Married"
+    description: "Married|MALES"
+  - name: M_Tot_Separated
+    title: "MALES_Total_Separated"
+    description: "Separated|MALES"
+  - name: M_Tot_Divorced
+    title: "MALES_Total_Divorced"
+    description: "Divorced|MALES"
+  - name: M_Tot_Widowed
+    title: "MALES_Total_Widowed"
+    description: "Widowed|MALES"
+  - name: M_Tot_Never_married
+    title: "MALES_Total_Never_married"
+    description: "Never married|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19_yr_Married
+    title: "FEMALES_15_19_years_Married"
+    description: "Married|FEMALES"
+  - name: F_15_19_yr_Separated
+    title: "FEMALES_15_19_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_15_19_yr_Divorced
+    title: "FEMALES_15_19_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_15_19_yr_Widowed
+    title: "FEMALES_15_19_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_15_19_yr_Never_married
+    title: "FEMALES_15_19_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_15_19_yr_Tot
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_yr_Married
+    title: "FEMALES_20_24_years_Married"
+    description: "Married|FEMALES"
+  - name: F_20_24_yr_Separated
+    title: "FEMALES_20_24_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_20_24_yr_Divorced
+    title: "FEMALES_20_24_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_20_24_yr_Widowed
+    title: "FEMALES_20_24_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_20_24_yr_Never_married
+    title: "FEMALES_20_24_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_20_24_yr_Tot
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_yr_Married
+    title: "FEMALES_25_34_years_Married"
+    description: "Married|FEMALES"
+  - name: F_25_34_yr_Separated
+    title: "FEMALES_25_34_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_25_34_yr_Divorced
+    title: "FEMALES_25_34_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_25_34_yr_Widowed
+    title: "FEMALES_25_34_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_25_34_yr_Never_married
+    title: "FEMALES_25_34_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_25_34_yr_Tot
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_yr_Married
+    title: "FEMALES_35_44_years_Married"
+    description: "Married|FEMALES"
+  - name: F_35_44_yr_Separated
+    title: "FEMALES_35_44_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_35_44_yr_Divorced
+    title: "FEMALES_35_44_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_35_44_yr_Widowed
+    title: "FEMALES_35_44_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_35_44_yr_Never_married
+    title: "FEMALES_35_44_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_35_44_yr_Tot
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_yr_Married
+    title: "FEMALES_45_54_years_Married"
+    description: "Married|FEMALES"
+  - name: F_45_54_yr_Separated
+    title: "FEMALES_45_54_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_45_54_yr_Divorced
+    title: "FEMALES_45_54_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_45_54_yr_Widowed
+    title: "FEMALES_45_54_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_45_54_yr_Never_married
+    title: "FEMALES_45_54_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_45_54_yr_Tot
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_yr_Married
+    title: "FEMALES_55_64_years_Married"
+    description: "Married|FEMALES"
+  - name: F_55_64_yr_Separated
+    title: "FEMALES_55_64_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_55_64_yr_Divorced
+    title: "FEMALES_55_64_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_55_64_yr_Widowed
+    title: "FEMALES_55_64_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_55_64_yr_Never_married
+    title: "FEMALES_55_64_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_55_64_yr_Tot
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_yr_Married
+    title: "FEMALES_65_74_years_Married"
+    description: "Married|FEMALES"
+  - name: F_65_74_yr_Separated
+    title: "FEMALES_65_74_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_65_74_yr_Divorced
+    title: "FEMALES_65_74_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_65_74_yr_Widowed
+    title: "FEMALES_65_74_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_65_74_yr_Never_married
+    title: "FEMALES_65_74_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_65_74_yr_Tot
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_yr_Married
+    title: "FEMALES_75_84_years_Married"
+    description: "Married|FEMALES"
+  - name: F_75_84_yr_Separated
+    title: "FEMALES_75_84_years_Separated"
+    description: "Separated|FEMALES"
+  - name: F_75_84_yr_Divorced
+    title: "FEMALES_75_84_years_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_75_84_yr_Widowed
+    title: "FEMALES_75_84_years_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_75_84_yr_Never_married
+    title: "FEMALES_75_84_years_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_75_84_yr_Tot
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85ov_Married
+    title: "FEMALES_85_years_and_over_Married"
+    description: "Married|FEMALES"
+  - name: F_85ov_Separated
+    title: "FEMALES_85_years_and_over_Separated"
+    description: "Separated|FEMALES"
+  - name: F_85ov_Divorced
+    title: "FEMALES_85_years_and_over_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_85ov_Widowed
+    title: "FEMALES_85_years_and_over_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_85ov_Never_married
+    title: "FEMALES_85_years_and_over_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_85ov_Tot
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Married
+    title: "FEMALES_Total_Married"
+    description: "Married|FEMALES"
+  - name: F_Tot_Separated
+    title: "FEMALES_Total_Separated"
+    description: "Separated|FEMALES"
+  - name: F_Tot_Divorced
+    title: "FEMALES_Total_Divorced"
+    description: "Divorced|FEMALES"
+  - name: F_Tot_Widowed
+    title: "FEMALES_Total_Widowed"
+    description: "Widowed|FEMALES"
+  - name: F_Tot_Never_married
+    title: "FEMALES_Total_Never_married"
+    description: "Never married|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19_yr_Married
+    title: "PERSONS_15_19_years_Married"
+    description: "Married|PERSONS"
+  - name: P_15_19_yr_Separated
+    title: "PERSONS_15_19_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_15_19_yr_Divorced
+    title: "PERSONS_15_19_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_15_19_yr_Widowed
+    title: "PERSONS_15_19_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_15_19_yr_Never_married
+    title: "PERSONS_15_19_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_15_19_yr_Tot
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_yr_Married
+    title: "PERSONS_20_24_years_Married"
+    description: "Married|PERSONS"
+  - name: P_20_24_yr_Separated
+    title: "PERSONS_20_24_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_20_24_yr_Divorced
+    title: "PERSONS_20_24_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_20_24_yr_Widowed
+    title: "PERSONS_20_24_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_20_24_yr_Never_married
+    title: "PERSONS_20_24_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_20_24_yr_Tot
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_yr_Married
+    title: "PERSONS_25_34_years_Married"
+    description: "Married|PERSONS"
+  - name: P_25_34_yr_Separated
+    title: "PERSONS_25_34_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_25_34_yr_Divorced
+    title: "PERSONS_25_34_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_25_34_yr_Widowed
+    title: "PERSONS_25_34_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_25_34_yr_Never_married
+    title: "PERSONS_25_34_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_25_34_yr_Tot
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_yr_Married
+    title: "PERSONS_35_44_years_Married"
+    description: "Married|PERSONS"
+  - name: P_35_44_yr_Separated
+    title: "PERSONS_35_44_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_35_44_yr_Divorced
+    title: "PERSONS_35_44_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_35_44_yr_Widowed
+    title: "PERSONS_35_44_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_35_44_yr_Never_married
+    title: "PERSONS_35_44_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_35_44_yr_Tot
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_yr_Married
+    title: "PERSONS_45_54_years_Married"
+    description: "Married|PERSONS"
+  - name: P_45_54_yr_Separated
+    title: "PERSONS_45_54_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_45_54_yr_Divorced
+    title: "PERSONS_45_54_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_45_54_yr_Widowed
+    title: "PERSONS_45_54_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_45_54_yr_Never_married
+    title: "PERSONS_45_54_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_45_54_yr_Tot
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_yr_Married
+    title: "PERSONS_55_64_years_Married"
+    description: "Married|PERSONS"
+  - name: P_55_64_yr_Separated
+    title: "PERSONS_55_64_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_55_64_yr_Divorced
+    title: "PERSONS_55_64_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_55_64_yr_Widowed
+    title: "PERSONS_55_64_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_55_64_yr_Never_married
+    title: "PERSONS_55_64_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_55_64_yr_Tot
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_yr_Married
+    title: "PERSONS_65_74_years_Married"
+    description: "Married|PERSONS"
+  - name: P_65_74_yr_Separated
+    title: "PERSONS_65_74_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_65_74_yr_Divorced
+    title: "PERSONS_65_74_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_65_74_yr_Widowed
+    title: "PERSONS_65_74_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_65_74_yr_Never_married
+    title: "PERSONS_65_74_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_65_74_yr_Tot
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_yr_Married
+    title: "PERSONS_75_84_years_Married"
+    description: "Married|PERSONS"
+  - name: P_75_84_yr_Separated
+    title: "PERSONS_75_84_years_Separated"
+    description: "Separated|PERSONS"
+  - name: P_75_84_yr_Divorced
+    title: "PERSONS_75_84_years_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_75_84_yr_Widowed
+    title: "PERSONS_75_84_years_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_75_84_yr_Never_married
+    title: "PERSONS_75_84_years_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_75_84_yr_Tot
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85ov_Married
+    title: "PERSONS_85_years_and_over_Married"
+    description: "Married|PERSONS"
+  - name: P_85ov_Separated
+    title: "PERSONS_85_years_and_over_Separated"
+    description: "Separated|PERSONS"
+  - name: P_85ov_Divorced
+    title: "PERSONS_85_years_and_over_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_85ov_Widowed
+    title: "PERSONS_85_years_and_over_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_85ov_Never_married
+    title: "PERSONS_85_years_and_over_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_85ov_Tot
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Married
+    title: "PERSONS_Total_Married"
+    description: "Married|PERSONS"
+  - name: P_Tot_Separated
+    title: "PERSONS_Total_Separated"
+    description: "Separated|PERSONS"
+  - name: P_Tot_Divorced
+    title: "PERSONS_Total_Divorced"
+    description: "Divorced|PERSONS"
+  - name: P_Tot_Widowed
+    title: "PERSONS_Total_Widowed"
+    description: "Widowed|PERSONS"
+  - name: P_Tot_Never_married
+    title: "PERSONS_Total_Never_married"
+    description: "Never married|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

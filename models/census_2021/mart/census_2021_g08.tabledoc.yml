@@ -1,0 +1,609 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G08 Ancestry by Country of Birth of Parents"
+description: |-
+  G08 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Responses and persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Aust_BP_B_OS
+    title: "Australian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Aust_FO_B_OS
+    title: "Australian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Aust_MO_B_OS
+    title: "Australian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Aust_Both_parents_born_Aust
+    title: "Australian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Aust_Birthplace_not_stated
+    title: "Australian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Aust_Tot_resp
+    title: "Australian_Total_responses"
+    description: "Total responses"
+  - name: Aust_Abor_BP_B_OS
+    title: "Australian_Aboriginal_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Aust_Abor_FO_B_OS
+    title: "Australian_Aboriginal_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Aust_Abor_MO_B_OS
+    title: "Australian_Aboriginal_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Aust_Abor_BP_B_Aus
+    title: "Australian_Aboriginal_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Aust_Abor_BP_NS
+    title: "Australian_Aboriginal_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Aust_Abor_Tot_resp
+    title: "Australian_Aboriginal_Total_responses"
+    description: "Total responses"
+  - name: Chinese_BP_B_OS
+    title: "Chinese_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Chinese_FO_B_OS
+    title: "Chinese_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Chinese_MO_B_OS
+    title: "Chinese_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Chinese_BP_B_Aus
+    title: "Chinese_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Chinese_BP_NS
+    title: "Chinese_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Chinese_Tot_resp
+    title: "Chinese_Total_responses"
+    description: "Total responses"
+  - name: Croatian_BP_B_OS
+    title: "Croatian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Croatian_FO_B_OS
+    title: "Croatian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Croatian_MO_B_OS
+    title: "Croatian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Croatian_BP_B_Aus
+    title: "Croatian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Croatian_BP_NS
+    title: "Croatian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Croatian_Tot_resp
+    title: "Croatian_Total_responses"
+    description: "Total responses"
+  - name: Dutch_BP_B_OS
+    title: "Dutch_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Dutch_FO_B_OS
+    title: "Dutch_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Dutch_MO_B_OS
+    title: "Dutch_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Dutch_BP_B_Aus
+    title: "Dutch_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Dutch_BP_NS
+    title: "Dutch_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Dutch_Tot_resp
+    title: "Dutch_Total_responses"
+    description: "Total responses"
+  - name: English_BP_B_OS
+    title: "English_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: English_FO_B_OS
+    title: "English_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: English_MO_B_OS
+    title: "English_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: English_BP_B_Aus
+    title: "English_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: English_BP_NS
+    title: "English_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: English_Tot_resp
+    title: "English_Total_responses"
+    description: "Total responses"
+  - name: Filipino_BP_B_OS
+    title: "Filipino_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Filipino_FO_B_OS
+    title: "Filipino_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Filipino_MO_B_OS
+    title: "Filipino_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Filipino_BP_B_Aus
+    title: "Filipino_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Filipino_BP_NS
+    title: "Filipino_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Filipino_Tot_resp
+    title: "Filipino_Total_responses"
+    description: "Total responses"
+  - name: French_BP_B_OS
+    title: "French_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: French_FO_B_OS
+    title: "French_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: French_MO_B_OS
+    title: "French_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: French_BP_B_Aus
+    title: "French_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: French_BP_NS
+    title: "French_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: French_Tot_resp
+    title: "French_Total_responses"
+    description: "Total responses"
+  - name: German_BP_B_OS
+    title: "German_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: German_FO_B_OS
+    title: "German_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: German_MO_B_OS
+    title: "German_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: German_BP_B_Aus
+    title: "German_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: German_BP_NS
+    title: "German_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: German_Tot_resp
+    title: "German_Total_responses"
+    description: "Total responses"
+  - name: Greek_BP_B_OS
+    title: "Greek_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Greek_FO_B_OS
+    title: "Greek_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Greek_MO_B_OS
+    title: "Greek_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Greek_BP_B_Aus
+    title: "Greek_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Greek_BP_NS
+    title: "Greek_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Greek_Tot_resp
+    title: "Greek_Total_responses"
+    description: "Total responses"
+  - name: Hungarian_BP_B_OS
+    title: "Hungarian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Hungarian_FO_B_OS
+    title: "Hungarian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Hungarian_MO_B_OS
+    title: "Hungarian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Hungarian_BP_B_Aus
+    title: "Hungarian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Hungarian_BP_NS
+    title: "Hungarian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Hungarian_Tot_resp
+    title: "Hungarian_Total_responses"
+    description: "Total responses"
+  - name: Indian_BP_B_OS
+    title: "Indian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Indian_FO_B_OS
+    title: "Indian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Indian_MO_B_OS
+    title: "Indian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Indian_BP_B_Aus
+    title: "Indian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Indian_BP_NS
+    title: "Indian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Indian_Tot_resp
+    title: "Indian_Total_responses"
+    description: "Total responses"
+  - name: Irish_BP_B_OS
+    title: "Irish_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Irish_FO_B_OS
+    title: "Irish_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Irish_MO_B_OS
+    title: "Irish_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Irish_BP_B_Aus
+    title: "Irish_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Irish_BP_NS
+    title: "Irish_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Irish_Tot_resp
+    title: "Irish_Total_responses"
+    description: "Total responses"
+  - name: Italian_BP_B_OS
+    title: "Italian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Italian_FO_B_OS
+    title: "Italian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Italian_MO_B_OS
+    title: "Italian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Italian_BP_B_Aus
+    title: "Italian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Italian_BP_NS
+    title: "Italian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Italian_Tot_resp
+    title: "Italian_Total_responses"
+    description: "Total responses"
+  - name: Korean_BP_B_OS
+    title: "Korean_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Korean_FO_B_OS
+    title: "Korean_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Korean_MO_B_OS
+    title: "Korean_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Korean_BP_B_Aus
+    title: "Korean_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Korean_BP_NS
+    title: "Korean_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Korean_Tot_resp
+    title: "Korean_Total_responses"
+    description: "Total responses"
+  - name: Lebanese_BP_B_OS
+    title: "Lebanese_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Lebanese_FO_B_OS
+    title: "Lebanese_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Lebanese_MO_B_OS
+    title: "Lebanese_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Lebanese_BP_B_Aus
+    title: "Lebanese_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Lebanese_BP_NS
+    title: "Lebanese_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Lebanese_Tot_resp
+    title: "Lebanese_Total_responses"
+    description: "Total responses"
+  - name: Macedonian_BP_B_OS
+    title: "Macedonian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Macdonian_FO_B_OS
+    title: "Macedonian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Macdonian_MO_B_OS
+    title: "Macedonian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Macdonian_BP_B_Aus
+    title: "Macedonian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Macdonian_BP_NS
+    title: "Macedonian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Macedonian_Tot_resp
+    title: "Macedonian_Total_responses"
+    description: "Total responses"
+  - name: Maltese_BP_B_OS
+    title: "Maltese_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Maltese_FO_B_OS
+    title: "Maltese_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Maltese_MO_B_OS
+    title: "Maltese_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Maltese_BP_B_Aus
+    title: "Maltese_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Maltese_BP_NS
+    title: "Maltese_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Maltese_Tot_resp
+    title: "Maltese_Total_responses"
+    description: "Total responses"
+  - name: Maori_BP_B_OS
+    title: "Maori_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Maori_FO_B_OS
+    title: "Maori_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Maori_MO_B_OS
+    title: "Maori_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Maori_BP_B_Aus
+    title: "Maori_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Maori_BP_NS
+    title: "Maori_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Maori_Tot_resp
+    title: "Maori_Total_responses"
+    description: "Total responses"
+  - name: NZ_BP_B_OS
+    title: "New_Zealander_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: NZ_FO_B_OS
+    title: "New_Zealander_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: NZ_MO_B_OS
+    title: "New_Zealander_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: NZ_BP_B_Aus
+    title: "New_Zealander_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: NZ_BP_NS
+    title: "New_Zealander_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: NZ_Tot_resp
+    title: "New_Zealander_Total_responses"
+    description: "Total responses"
+  - name: Polish_BP_B_OS
+    title: "Polish_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Polish_FO_B_OS
+    title: "Polish_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Polish_MO_B_OS
+    title: "Polish_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Polish_BP_B_Aus
+    title: "Polish_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Polish_BP_NS
+    title: "Polish_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Polish_Tot_resp
+    title: "Polish_Total_responses"
+    description: "Total responses"
+  - name: Russian_BP_B_OS
+    title: "Russian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Russian_FO_B_OS
+    title: "Russian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Russian_MO_B_OS
+    title: "Russian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Russian_BP_B_Aus
+    title: "Russian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Russian_BP_NS
+    title: "Russian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Russian_Tot_resp
+    title: "Russian_Total_responses"
+    description: "Total responses"
+  - name: Samoan_BP_B_OS
+    title: "Samoan_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Samoan_FO_B_OS
+    title: "Samoan_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Samoan_MO_B_OS
+    title: "Samoan_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Samoan_BP_B_Aus
+    title: "Samoan_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Samoan_BP_NS
+    title: "Samoan_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Samoan_Tot_resp
+    title: "Samoan_Total_responses"
+    description: "Total responses"
+  - name: Scottish_BP_B_OS
+    title: "Scottish_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Scottish_FO_B_OS
+    title: "Scottish_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Scottish_MO_B_OS
+    title: "Scottish_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Scottish_BP_B_Aus
+    title: "Scottish_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Scottish_BP_NS
+    title: "Scottish_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Scottish_Tot_resp
+    title: "Scottish_Total_responses"
+    description: "Total responses"
+  - name: Serbian_BP_B_OS
+    title: "Serbian_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Serbian_FO_B_OS
+    title: "Serbian_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Serbian_MO_B_OS
+    title: "Serbian_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Serbian_BP_B_Aus
+    title: "Serbian_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Serbian_BP_NS
+    title: "Serbian_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Serbian_Tot_resp
+    title: "Serbian_Total_responses"
+    description: "Total responses"
+  - name: Sth_African_BP_B_OS
+    title: "South_African_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Sth_African_FO_B_OS
+    title: "South_African_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Sth_African_MO_B_OS
+    title: "South_African_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Sth_Afrcan_BP_B_Aus
+    title: "South_African_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Sth_African_BP_NS
+    title: "South_African_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Sth_African_Tot_resp
+    title: "South_African_Total_responses"
+    description: "Total responses"
+  - name: Spanish_BP_B_OS
+    title: "Spanish_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Spanish_FO_B_OS
+    title: "Spanish_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Spanish_MO_B_OS
+    title: "Spanish_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Spanish_BP_B_Aus
+    title: "Spanish_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Spanish_BP_NS
+    title: "Spanish_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Spanish_Tot_resp
+    title: "Spanish_Total_responses"
+    description: "Total responses"
+  - name: Sri_Lankan_BP_B_OS
+    title: "Sri_Lankan_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Sri_Lankan_FO_B_OS
+    title: "Sri_Lankan_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Sri_Lankan_MO_B_OS
+    title: "Sri_Lankan_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Sri_Lankan_BP_B_Aus
+    title: "Sri_Lankan_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Sri_Lankan_BP_NS
+    title: "Sri_Lankan_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Sri_Lankan_Tot_resp
+    title: "Sri_Lankan_Total_responses"
+    description: "Total responses"
+  - name: Vietnamese_BP_B_OS
+    title: "Vietnamese_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Vietnamese_FO_B_OS
+    title: "Vietnamese_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Vietnamese_MO_B_OS
+    title: "Vietnamese_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Vietnamese_BP_B_Aus
+    title: "Vietnamese_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Vietnamese_BP_NS
+    title: "Vietnamese_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Vietnamese_Tot_resp
+    title: "Vietnamese_Total_responses"
+    description: "Total responses"
+  - name: Welsh_BP_B_OS
+    title: "Welsh_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Welsh_FO_B_OS
+    title: "Welsh_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Welsh_MO_B_OS
+    title: "Welsh_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Welsh_BP_B_Aus
+    title: "Welsh_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Welsh_BP_NS
+    title: "Welsh_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Welsh_Tot_resp
+    title: "Welsh_Total_responses"
+    description: "Total responses"
+  - name: Other_BP_B_OS
+    title: "Other_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Other_FO_B_OS
+    title: "Other_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Other_MO_B_OS
+    title: "Other_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Other_BP_B_Aus
+    title: "Other_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Other_BP_NS
+    title: "Other_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Other_Tot_resp
+    title: "Other_Total_responses"
+    description: "Total responses"
+  - name: Ancestry_NS_BP_B_OS
+    title: "Ancestry_not_stated_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Ancestry_NS_FO_B_OS
+    title: "Ancestry_not_stated_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Ancestry_NS_MO_B_OS
+    title: "Ancestry_not_stated_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Ancestry_NS_BP_B_Aus
+    title: "Ancestry_not_stated_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Ancestry_NS_BP_NS
+    title: "Ancestry_not_stated_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Ancestry_NS_Tot_resp
+    title: "Ancestry_not_stated_Total_responses"
+    description: "Total responses"
+  - name: Tot_P_BP_B_OS
+    title: "Total_Persons_Both_parents_born_overseas"
+    description: "Both parents born overseas"
+  - name: Tot_P_FO_B_OS
+    title: "Total_Persons_Father_only_born_overseas"
+    description: "Father only born overseas"
+  - name: Tot_P_MO_B_OS
+    title: "Total_Persons_Mother_only_born_overseas"
+    description: "Mother only born overseas"
+  - name: Tot_P_BP_B_Aus
+    title: "Total_Persons_Both_parents_born_in_Australia"
+    description: "Both parents born in Australia"
+  - name: Tot_P_BP_NS
+    title: "Total_Persons_Birthplace_not_stated"
+    description: "Birthplace not stated"
+  - name: Tot_P_Tot_resp
+    title: "Total_Persons_Total_responses"
+    description: "Total responses"

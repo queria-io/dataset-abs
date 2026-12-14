@@ -1,0 +1,1191 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G12 Proficiency in Spoken English of Parents by Age of Dependent Children"
+description: |-
+  G12 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Dependent children in couple families.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: C0_4F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C0_4F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_0_4_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 0-4 YEARS"
+  - name: C5_9F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C5_9F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_5_9_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 5-9 YEARS"
+  - name: C10_12F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C10_12F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_10_12_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 10-12 YEARS"
+  - name: C13_14F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_EO
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C13_14F_TM_T
+    title: "DEPENDENT_CHILDREN_AGED_13_14_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 13-14 YEARS"
+  - name: C15_17F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C15_17F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_15_17_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 15-17 YEARS"
+  - name: C18_20F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C18_20F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_18_20_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 18-20 YEARS"
+  - name: C21_24F_EO_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_EO_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_EVWW_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_ENWNA_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_PENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_O_E_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_LPENS_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_EO
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_O_EVWW
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_O_ENWNA
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_O_PENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_O_E_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_LPENS
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: C21_24F_T_M_T
+    title: "DEPENDENT_CHILDREN_AGED_21_24_YEARS_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|DEPENDENT CHILDREN AGED 21-24 YEARS"
+  - name: TCF_EO_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_EO_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Speaks_English_only_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_EVWW_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_ENWNA_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_PENS_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_O_E_T_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Uses_other_language_and_speaks_English_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_LPENS_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Language_and_proficiency_in_English_not_stated_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_EO
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Speaks_English_only"
+    description: "MALE PARENT: Speaks English only|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_O_EVWW
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "MALE PARENT: Uses other language and speaks English: Very well or well|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_O_ENWNA
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "MALE PARENT: Uses other language and speaks English: Not well or not at all|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_O_PENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated"
+    description: "MALE PARENT: Uses other language and speaks English: Proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_O_E_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Uses_other_language_and_speaks_English_Total"
+    description: "MALE PARENT: Uses other language and speaks English: Total|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_LPENS
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Language_and_proficiency_in_English_not_stated"
+    description: "MALE PARENT: Language and proficiency in English not stated|TOTAL DEPENDENT CHILDREN"
+  - name: TCF_T_M_T
+    title: "TOTAL_DEPENDENT_CHILDREN_FEMALE_PARENT_Total_MALE_PARENT_Total"
+    description: "MALE PARENT: Total|TOTAL DEPENDENT CHILDREN"

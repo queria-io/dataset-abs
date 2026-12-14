@@ -5,6 +5,8 @@
 # 作るのに使うトークンは、Apply のジョブの OIDC から shared/scripts/queria_token.py が
 # 1 時間だけもらうもの（手元では FDL_TOKEN か QUERIA_TOKEN）。リポジトリにシークレットは置かない。
 # 既にあれば Queria は 409（dataset_exists）を返すので、そのまま進む。
+# Queria が作るのはデータセットの登録だけで、置き場所に fdl.json と HEAD は無い。
+# それが無いと build-fdl.sh の fdl branch / clone が止まるので、fdl init で置く（あれば何もしない）。
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
@@ -26,6 +28,7 @@ if ! curl -sfo /dev/null "https://data.queria.io/datasets/$owner/$name/fdl.json"
         exit 1
         ;;
     esac
+    FDL_TOKEN="$token" uv run fdl init "https://data.queria.io/datasets/$owner/$name/"
 fi
 
 exec "$here/../shared/scripts/build-fdl.sh" "$@"

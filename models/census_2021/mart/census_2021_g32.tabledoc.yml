@@ -1,0 +1,315 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G32 Total Family Income (Weekly) by Family Composition"
+description: |-
+  G32 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Families in family households.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Neg_Nil_inc_cpl_fam_no_child
+    title: "Negative_Nil_income_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: Neg_Nil_inc_cpl_fam_wth_chld
+    title: "Negative_Nil_income_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: Neg_Nil_inc_One_parent_fam
+    title: "Negative_Nil_income_One_parent_family"
+    description: "One parent family"
+  - name: Neg_Nil_inc_Other_fam
+    title: "Negative_Nil_income_Other_family"
+    description: "Other family"
+  - name: Neg_Nil_inc_Tot
+    title: "Negative_Nil_income_Total"
+    description: "Total"
+  - name: FI_1_149_cpl_fam_no_child
+    title: "1_149_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_1_149_cpl_fam_with_child
+    title: "1_149_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_1_149_One_parent_fam
+    title: "1_149_One_parent_family"
+    description: "One parent family"
+  - name: FI_1_149_Other_fam
+    title: "1_149_Other_family"
+    description: "Other family"
+  - name: FI_1_149_Tot
+    title: "1_149_Total"
+    description: "Total"
+  - name: FI_150_299_cpl_fam_no_child
+    title: "150_299_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_150_299_cpl_fam_with_child
+    title: "150_299_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_150_299_One_parent_fam
+    title: "150_299_One_parent_family"
+    description: "One parent family"
+  - name: FI_150_299_Other_fam
+    title: "150_299_Other_family"
+    description: "Other family"
+  - name: FI_150_299_Tot
+    title: "150_299_Total"
+    description: "Total"
+  - name: FI_300_399_cpl_fam_no_child
+    title: "300_399_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_300_399_cpl_fam_with_child
+    title: "300_399_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_300_399_One_parent_fam
+    title: "300_399_One_parent_family"
+    description: "One parent family"
+  - name: FI_300_399_Other_fam
+    title: "300_399_Other_family"
+    description: "Other family"
+  - name: FI_300_399_Tot
+    title: "300_399_Total"
+    description: "Total"
+  - name: FI_400_499_cpl_fam_no_child
+    title: "400_499_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_400_499_cpl_fam_with_child
+    title: "400_499_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_400_499_One_parent_fam
+    title: "400_499_One_parent_family"
+    description: "One parent family"
+  - name: FI_400_499_Other_fam
+    title: "400_499_Other_family"
+    description: "Other family"
+  - name: FI_400_499_Tot
+    title: "400_499_Total"
+    description: "Total"
+  - name: FI_500_649_cpl_fam_no_child
+    title: "500_649_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_500_649_cpl_fam_with_child
+    title: "500_649_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_500_649_One_parent_fam
+    title: "500_649_One_parent_family"
+    description: "One parent family"
+  - name: FI_500_649_Other_fam
+    title: "500_649_Other_family"
+    description: "Other family"
+  - name: FI_500_649_Tot
+    title: "500_649_Total"
+    description: "Total"
+  - name: FI_650_799_cpl_fam_no_child
+    title: "650_799_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_650_799_cpl_fam_with_child
+    title: "650_799_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_650_799_One_parent_fam
+    title: "650_799_One_parent_family"
+    description: "One parent family"
+  - name: FI_650_799_Other_fam
+    title: "650_799_Other_family"
+    description: "Other family"
+  - name: FI_650_799_Tot
+    title: "650_799_Total"
+    description: "Total"
+  - name: FI_800_999_cpl_fam_no_child
+    title: "800_999_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_800_999_cpl_fam_wth_chld
+    title: "800_999_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_800_999_One_parent_fam
+    title: "800_999_One_parent_family"
+    description: "One parent family"
+  - name: FI_800_999_Other_fam
+    title: "800_999_Other_family"
+    description: "Other family"
+  - name: FI_800_999_Tot
+    title: "800_999_Total"
+    description: "Total"
+  - name: FI_1000_1249_cpl_fam_no_child
+    title: "1000_1249_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_1000_1249_cpl_fam_wth_chld
+    title: "1000_1249_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_1000_1249_One_parent_fam
+    title: "1000_1249_One_parent_family"
+    description: "One parent family"
+  - name: FI_1000_1249_Other_fam
+    title: "1000_1249_Other_family"
+    description: "Other family"
+  - name: FI_1000_1249_Tot
+    title: "1000_1249_Total"
+    description: "Total"
+  - name: FI_1250_1499_cpl_fam_no_child
+    title: "1250_1499_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_1250_1499_cpl_fam_wth_chld
+    title: "1250_1499_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_1250_1499_One_parent_fam
+    title: "1250_1499_One_parent_family"
+    description: "One parent family"
+  - name: FI_1250_1499_Other_fam
+    title: "1250_1499_Other_family"
+    description: "Other family"
+  - name: FI_1250_1499_Tot
+    title: "1250_1499_Total"
+    description: "Total"
+  - name: FI_1500_1749_cpl_fam_no_child
+    title: "1500_1749_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_1500_1749_cpl_fam_wth_chld
+    title: "1500_1749_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_1500_1749_One_parent_fam
+    title: "1500_1749_One_parent_family"
+    description: "One parent family"
+  - name: FI_1500_1749_Other_fam
+    title: "1500_1749_Other_family"
+    description: "Other family"
+  - name: FI_1500_1749_Tot
+    title: "1500_1749_Total"
+    description: "Total"
+  - name: FI_1750_1999_cpl_fam_no_child
+    title: "1750_1999_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_1750_1999_cpl_fam_wth_chld
+    title: "1750_1999_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_1750_1999_One_parent_fam
+    title: "1750_1999_One_parent_family"
+    description: "One parent family"
+  - name: FI_1750_1999_Other_fam
+    title: "1750_1999_Other_family"
+    description: "Other family"
+  - name: FI_1750_1999_Tot
+    title: "1750_1999_Total"
+    description: "Total"
+  - name: FI_2000_2499_cpl_fam_no_child
+    title: "2000_2499_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_2000_2499_cpl_fam_wth_chld
+    title: "2000_2499_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_2000_2499_One_parent_fam
+    title: "2000_2499_One_parent_family"
+    description: "One parent family"
+  - name: FI_2000_2499_Other_fam
+    title: "2000_2499_Other_family"
+    description: "Other family"
+  - name: FI_2000_2499_Tot
+    title: "2000_2499_Total"
+    description: "Total"
+  - name: FI_2500_2999_cpl_fam_no_child
+    title: "2500_2999_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_2500_2999_cpl_fam_wth_chld
+    title: "2500_2999_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_2500_2999_One_parent_fam
+    title: "2500_2999_One_parent_family"
+    description: "One parent family"
+  - name: FI_2500_2999_Other_fam
+    title: "2500_2999_Other_family"
+    description: "Other family"
+  - name: FI_2500_2999_Tot
+    title: "2500_2999_Total"
+    description: "Total"
+  - name: FI_3000_3499_cpl_fam_no_child
+    title: "3000_3499_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_3000_3499_cpl_fam_wth_chld
+    title: "3000_3499_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_3000_3499_One_parent_fam
+    title: "3000_3499_One_parent_family"
+    description: "One parent family"
+  - name: FI_3000_3499_Other_fam
+    title: "3000_3499_Other_family"
+    description: "Other family"
+  - name: FI_3000_3499_Tot
+    title: "3000_3499_Total"
+    description: "Total"
+  - name: FI_3500_3999_cpl_fam_no_child
+    title: "3500_3999_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_3500_3999_cpl_fam_wth_chld
+    title: "3500_3999_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_3500_3999_One_parent_fam
+    title: "3500_3999_One_parent_family"
+    description: "One parent family"
+  - name: FI_3500_3999_Other_fam
+    title: "3500_3999_Other_family"
+    description: "Other family"
+  - name: FI_3500_3999_Tot
+    title: "3500_3999_Total"
+    description: "Total"
+  - name: FI_4000_more_cpl_fam_no_child
+    title: "4000_or_more_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: FI_4000_more_cpl_fam_wth_chld
+    title: "4000_or_more_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: FI_4000_more_One_parent_fam
+    title: "4000_or_more_One_parent_family"
+    description: "One parent family"
+  - name: FI_4000_more_Other_fam
+    title: "4000_or_more_Other_family"
+    description: "Other family"
+  - name: FI_4000_more_Tot
+    title: "4000_or_more_Total"
+    description: "Total"
+  - name: Prt_inc_std_cpl_fam_no_child
+    title: "Partial_income_stated_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: Part_inc_std_cpl_fam_wth_chld
+    title: "Partial_income_stated_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: Part_inc_statd_One_parent_fam
+    title: "Partial_income_stated_One_parent_family"
+    description: "One parent family"
+  - name: Partial_income_statd_Othr_fam
+    title: "Partial_income_stated_Other_family"
+    description: "Other family"
+  - name: Partial_income_stated_Tot
+    title: "Partial_income_stated_Total"
+    description: "Total"
+  - name: All_inc_ns_cpl_fam_no_child
+    title: "All_incomes_not_stated_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: All_inc_ns_cpl_fam_wth_chld
+    title: "All_incomes_not_stated_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: All_incomes_ns_One_parent_fam
+    title: "All_incomes_not_stated_One_parent_family"
+    description: "One parent family"
+  - name: All_incomes_ns_Other_fam
+    title: "All_incomes_not_stated_Other_family"
+    description: "Other family"
+  - name: All_incomes_ns_Tot
+    title: "All_incomes_not_stated_Total"
+    description: "Total"
+  - name: Tot_cpl_fam_no_child
+    title: "Total_Couple_family_with_no_children"
+    description: "Couple family with no children"
+  - name: Tot_cpl_fam_wth_chld
+    title: "Total_Couple_family_with_children"
+    description: "Couple family with children"
+  - name: Tot_One_parent_fam
+    title: "Total_One_parent_family"
+    description: "One parent family"
+  - name: Tot_Other_fam
+    title: "Total_Other_family"
+    description: "Other family"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

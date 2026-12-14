@@ -1,0 +1,906 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G49 Highest Non-School Qualification: Level of Education by Age by Sex"
+description: |-
+  G49 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over with a non-school qualification.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_PGrad_Deg_15_24
+    title: "MALES_Postgraduate_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_PGrad_Deg_25_34
+    title: "MALES_Postgraduate_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_PGrad_Deg_35_44
+    title: "MALES_Postgraduate_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_PGrad_Deg_45_54
+    title: "MALES_Postgraduate_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_PGrad_Deg_55_64
+    title: "MALES_Postgraduate_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_PGrad_Deg_65_74
+    title: "MALES_Postgraduate_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_PGrad_Deg_75_84
+    title: "MALES_Postgraduate_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_PGrad_Deg_85ov
+    title: "MALES_Postgraduate_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_PGrad_Deg_Total
+    title: "MALES_Postgraduate_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_GradDip_and_GradCert_15_24
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_GradDip_and_GradCert_25_34
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_GradDip_and_GradCert_35_44
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_GradDip_and_GradCert_45_54
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_GradDip_and_GradCert_55_64
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_GradDip_and_GradCert_65_74
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_GradDip_and_GradCert_75_84
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_GradDip_and_GradCert_85ov
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_GradDip_and_GradCert_Total
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Total"
+    description: "Total|MALES"
+  - name: M_BachDeg_15_24
+    title: "MALES_Bachelor_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_BachDeg_25_34
+    title: "MALES_Bachelor_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_BachDeg_35_44
+    title: "MALES_Bachelor_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_BachDeg_45_54
+    title: "MALES_Bachelor_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_BachDeg_55_64
+    title: "MALES_Bachelor_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_BachDeg_65_74
+    title: "MALES_Bachelor_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_BachDeg_75_84
+    title: "MALES_Bachelor_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_BachDeg_85ov
+    title: "MALES_Bachelor_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_BachDeg_Total
+    title: "MALES_Bachelor_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_AdvDip_and_Dip_15_24
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_AdvDip_and_Dip_25_34
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_AdvDip_and_Dip_35_44
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_AdvDip_and_Dip_45_54
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_AdvDip_and_Dip_55_64
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_AdvDip_and_Dip_65_74
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_AdvDip_and_Dip_75_84
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_AdvDip_and_Dip_85ov
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_AdvDip_and_Dip_Total
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_III_IV_15_24
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cert_III_IV_25_34
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Cert_III_IV_35_44
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Cert_III_IV_45_54
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cert_III_IV_55_64
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cert_III_IV_65_74
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cert_III_IV_75_84
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cert_III_IV_85ov
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cert_III_IV_Total
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_I_II_15_24
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cert_I_II_25_34
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Cert_I_II_35_44
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Cert_I_II_45_54
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cert_I_II_55_64
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cert_I_II_65_74
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cert_I_II_75_84
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cert_I_II_85ov
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cert_I_II_Total
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_Levl_nfd_15_24
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cert_Levl_nfd_25_34
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Cert_Levl_nfd_35_44
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Cert_Levl_nfd_45_54
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cert_Levl_nfd_55_64
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cert_Levl_nfd_65_74
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cert_Levl_nfd_75_84
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cert_Levl_nfd_85ov
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cert_Levl_nfd_Total
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|MALES"
+  - name: M_Cert_Lev_Tot_15_24
+    title: "MALES_Certificate_Level_Total_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cert_Lev_Tot_25_34
+    title: "MALES_Certificate_Level_Total_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Cert_Lev_Tot_35_44
+    title: "MALES_Certificate_Level_Total_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Cert_Lev_Tot_45_54
+    title: "MALES_Certificate_Level_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cert_Lev_Tot_55_64
+    title: "MALES_Certificate_Level_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cert_Lev_Tot_65_74
+    title: "MALES_Certificate_Level_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cert_Lev_Tot_75_84
+    title: "MALES_Certificate_Level_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cert_Lev_Tot_85ov
+    title: "MALES_Certificate_Level_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cert_Lev_Tot_Total
+    title: "MALES_Certificate_Level_Total_Total"
+    description: "Total|MALES"
+  - name: M_Lev_Edu_IDes_15_24
+    title: "MALES_Level_of_education_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Lev_Edu_IDes_25_34
+    title: "MALES_Level_of_education_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Lev_Edu_IDes_35_44
+    title: "MALES_Level_of_education_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Lev_Edu_IDes_45_54
+    title: "MALES_Level_of_education_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Lev_Edu_IDes_55_64
+    title: "MALES_Level_of_education_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Lev_Edu_IDes_65_74
+    title: "MALES_Level_of_education_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Lev_Edu_IDes_75_84
+    title: "MALES_Level_of_education_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Lev_Edu_IDes_85ov
+    title: "MALES_Level_of_education_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Lev_Edu_IDes_Total
+    title: "MALES_Level_of_education_inadequately_described_Total"
+    description: "Total|MALES"
+  - name: M_Lev_Edu_NS_15_24
+    title: "MALES_Level_of_education_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Lev_Edu_NS_25_34
+    title: "MALES_Level_of_education_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Lev_Edu_NS_35_44
+    title: "MALES_Level_of_education_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Lev_Edu_NS_45_54
+    title: "MALES_Level_of_education_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Lev_Edu_NS_55_64
+    title: "MALES_Level_of_education_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Lev_Edu_NS_65_74
+    title: "MALES_Level_of_education_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Lev_Edu_NS_75_84
+    title: "MALES_Level_of_education_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Lev_Edu_NS_85ov
+    title: "MALES_Level_of_education_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Lev_Edu_NS_Total
+    title: "MALES_Level_of_education_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_15_24
+    title: "MALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_25_34
+    title: "MALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_35_44
+    title: "MALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_45_54
+    title: "MALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64
+    title: "MALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74
+    title: "MALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84
+    title: "MALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85ov
+    title: "MALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Total
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_PGrad_Deg_15_24
+    title: "FEMALES_Postgraduate_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_PGrad_Deg_25_34
+    title: "FEMALES_Postgraduate_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_PGrad_Deg_35_44
+    title: "FEMALES_Postgraduate_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_PGrad_Deg_45_54
+    title: "FEMALES_Postgraduate_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_PGrad_Deg_55_64
+    title: "FEMALES_Postgraduate_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_PGrad_Deg_65_74
+    title: "FEMALES_Postgraduate_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_PGrad_Deg_75_84
+    title: "FEMALES_Postgraduate_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_PGrad_Deg_85ov
+    title: "FEMALES_Postgraduate_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_PGrad_Deg_Total
+    title: "FEMALES_Postgraduate_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_GradDip_and_GradCert_15_24
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_GradDip_and_GradCert_25_34
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_GradDip_and_GradCert_35_44
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_GradDip_and_GradCert_45_54
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_GradDip_and_GradCert_55_64
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_GradDip_and_GradCert_65_74
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_GradDip_and_GradCert_75_84
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_GradDip_and_GradCert_85ov
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_GradDip_and_GradCert_Total
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_BachDeg_15_24
+    title: "FEMALES_Bachelor_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_BachDeg_25_34
+    title: "FEMALES_Bachelor_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_BachDeg_35_44
+    title: "FEMALES_Bachelor_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_BachDeg_45_54
+    title: "FEMALES_Bachelor_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_BachDeg_55_64
+    title: "FEMALES_Bachelor_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_BachDeg_65_74
+    title: "FEMALES_Bachelor_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_BachDeg_75_84
+    title: "FEMALES_Bachelor_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_BachDeg_85ov
+    title: "FEMALES_Bachelor_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_BachDeg_Total
+    title: "FEMALES_Bachelor_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_AdvDip_and_Dip_15_24
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_AdvDip_and_Dip_25_34
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_AdvDip_and_Dip_35_44
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_AdvDip_and_Dip_45_54
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_AdvDip_and_Dip_55_64
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_AdvDip_and_Dip_65_74
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_AdvDip_and_Dip_75_84
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_AdvDip_and_Dip_85ov
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_AdvDip_and_Dip_Total
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_III_IV_15_24
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cert_III_IV_25_34
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Cert_III_IV_35_44
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Cert_III_IV_45_54
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cert_III_IV_55_64
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cert_III_IV_65_74
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cert_III_IV_75_84
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cert_III_IV_85ov
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cert_III_IV_Total
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_I_II_15_24
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cert_I_II_25_34
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Cert_I_II_35_44
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Cert_I_II_45_54
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cert_I_II_55_64
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cert_I_II_65_74
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cert_I_II_75_84
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cert_I_II_85ov
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cert_I_II_Total
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_Levl_nfd_15_24
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cert_Levl_nfd_25_34
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Cert_Levl_nfd_35_44
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Cert_Levl_nfd_45_54
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cert_Levl_nfd_55_64
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cert_Levl_nfd_65_74
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cert_Levl_nfd_75_84
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cert_Levl_nfd_85ov
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cert_Levl_nfd_Total
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_Lev_Tot_15_24
+    title: "FEMALES_Certificate_Level_Total_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cert_Lev_Tot_25_34
+    title: "FEMALES_Certificate_Level_Total_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Cert_Lev_Tot_35_44
+    title: "FEMALES_Certificate_Level_Total_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Cert_Lev_Tot_45_54
+    title: "FEMALES_Certificate_Level_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cert_Lev_Tot_55_64
+    title: "FEMALES_Certificate_Level_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cert_Lev_Tot_65_74
+    title: "FEMALES_Certificate_Level_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cert_Lev_Tot_75_84
+    title: "FEMALES_Certificate_Level_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cert_Lev_Tot_85ov
+    title: "FEMALES_Certificate_Level_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cert_Lev_Tot_Total
+    title: "FEMALES_Certificate_Level_Total_Total"
+    description: "Total|FEMALES"
+  - name: F_Lev_Edu_IDes_15_24
+    title: "FEMALES_Level_of_education_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Lev_Edu_IDes_25_34
+    title: "FEMALES_Level_of_education_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Lev_Edu_IDes_35_44
+    title: "FEMALES_Level_of_education_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Lev_Edu_IDes_45_54
+    title: "FEMALES_Level_of_education_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Lev_Edu_IDes_55_64
+    title: "FEMALES_Level_of_education_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Lev_Edu_IDes_65_74
+    title: "FEMALES_Level_of_education_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Lev_Edu_IDes_75_84
+    title: "FEMALES_Level_of_education_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Lev_Edu_IDes_85ov
+    title: "FEMALES_Level_of_education_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Lev_Edu_IDes_Total
+    title: "FEMALES_Level_of_education_inadequately_described_Total"
+    description: "Total|FEMALES"
+  - name: F_Lev_Edu_NS_15_24
+    title: "FEMALES_Level_of_education_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Lev_Edu_NS_25_34
+    title: "FEMALES_Level_of_education_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Lev_Edu_NS_35_44
+    title: "FEMALES_Level_of_education_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Lev_Edu_NS_45_54
+    title: "FEMALES_Level_of_education_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Lev_Edu_NS_55_64
+    title: "FEMALES_Level_of_education_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Lev_Edu_NS_65_74
+    title: "FEMALES_Level_of_education_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Lev_Edu_NS_75_84
+    title: "FEMALES_Level_of_education_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Lev_Edu_NS_85ov
+    title: "FEMALES_Level_of_education_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Lev_Edu_NS_Total
+    title: "FEMALES_Level_of_education_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_15_24
+    title: "FEMALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_25_34
+    title: "FEMALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_35_44
+    title: "FEMALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_45_54
+    title: "FEMALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64
+    title: "FEMALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74
+    title: "FEMALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84
+    title: "FEMALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85ov
+    title: "FEMALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Total
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_PGrad_Deg_15_24
+    title: "PERSONS_Postgraduate_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_PGrad_Deg_25_34
+    title: "PERSONS_Postgraduate_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_PGrad_Deg_35_44
+    title: "PERSONS_Postgraduate_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_PGrad_Deg_45_54
+    title: "PERSONS_Postgraduate_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_PGrad_Deg_55_64
+    title: "PERSONS_Postgraduate_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_PGrad_Deg_65_74
+    title: "PERSONS_Postgraduate_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_PGrad_Deg_75_84
+    title: "PERSONS_Postgraduate_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_PGrad_Deg_85ov
+    title: "PERSONS_Postgraduate_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_PGrad_Deg_Total
+    title: "PERSONS_Postgraduate_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_GradDip_and_GradCert_15_24
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_GradDip_and_GradCert_25_34
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_GradDip_and_GradCert_35_44
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_GradDip_and_GradCert_45_54
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_GradDip_and_GradCert_55_64
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_GradDip_and_GradCert_65_74
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_GradDip_and_GradCert_75_84
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_GradDip_and_GradCert_85ov
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_GradDip_and_GradCert_Total
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_BachDeg_15_24
+    title: "PERSONS_Bachelor_Degree_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_BachDeg_25_34
+    title: "PERSONS_Bachelor_Degree_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_BachDeg_35_44
+    title: "PERSONS_Bachelor_Degree_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_BachDeg_45_54
+    title: "PERSONS_Bachelor_Degree_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_BachDeg_55_64
+    title: "PERSONS_Bachelor_Degree_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_BachDeg_65_74
+    title: "PERSONS_Bachelor_Degree_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_BachDeg_75_84
+    title: "PERSONS_Bachelor_Degree_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_BachDeg_85ov
+    title: "PERSONS_Bachelor_Degree_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_BachDeg_Total
+    title: "PERSONS_Bachelor_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_AdvDip_and_Dip_15_24
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_AdvDip_and_Dip_25_34
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_AdvDip_and_Dip_35_44
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_AdvDip_and_Dip_45_54
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_AdvDip_and_Dip_55_64
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_AdvDip_and_Dip_65_74
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_AdvDip_and_Dip_75_84
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_AdvDip_and_Dip_85ov
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_AdvDip_and_Dip_Total
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_III_IV_15_24
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cert_III_IV_25_34
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Cert_III_IV_35_44
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Cert_III_IV_45_54
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cert_III_IV_55_64
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cert_III_IV_65_74
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cert_III_IV_75_84
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cert_III_IV_85ov
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cert_III_IV_Total
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_I_II_15_24
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cert_I_II_25_34
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Cert_I_II_35_44
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Cert_I_II_45_54
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cert_I_II_55_64
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cert_I_II_65_74
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cert_I_II_75_84
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cert_I_II_85ov
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cert_I_II_Total
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_Levl_nfd_15_24
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cert_Levl_nfd_25_34
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Cert_Levl_nfd_35_44
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Cert_Levl_nfd_45_54
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cert_Levl_nfd_55_64
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cert_Levl_nfd_65_74
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cert_Levl_nfd_75_84
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cert_Levl_nfd_85ov
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cert_Levl_nfd_Total
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_Lev_Tot_15_24
+    title: "PERSONS_Certificate_Level_Total_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cert_Lev_Tot_25_34
+    title: "PERSONS_Certificate_Level_Total_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Cert_Lev_Tot_35_44
+    title: "PERSONS_Certificate_Level_Total_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Cert_Lev_Tot_45_54
+    title: "PERSONS_Certificate_Level_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cert_Lev_Tot_55_64
+    title: "PERSONS_Certificate_Level_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cert_Lev_Tot_65_74
+    title: "PERSONS_Certificate_Level_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cert_Lev_Tot_75_84
+    title: "PERSONS_Certificate_Level_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cert_Lev_Tot_85ov
+    title: "PERSONS_Certificate_Level_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cert_Lev_Tot_Total
+    title: "PERSONS_Certificate_Level_Total_Total"
+    description: "Total|PERSONS"
+  - name: P_Lev_Edu_IDes_15_24
+    title: "PERSONS_Level_of_education_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Lev_Edu_IDes_25_34
+    title: "PERSONS_Level_of_education_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Lev_Edu_IDes_35_44
+    title: "PERSONS_Level_of_education_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Lev_Edu_IDes_45_54
+    title: "PERSONS_Level_of_education_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Lev_Edu_IDes_55_64
+    title: "PERSONS_Level_of_education_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Lev_Edu_IDes_65_74
+    title: "PERSONS_Level_of_education_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Lev_Edu_IDes_75_84
+    title: "PERSONS_Level_of_education_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Lev_Edu_IDes_85ov
+    title: "PERSONS_Level_of_education_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Lev_Edu_IDes_Total
+    title: "PERSONS_Level_of_education_inadequately_described_Total"
+    description: "Total|PERSONS"
+  - name: P_Lev_Edu_NS_15_24
+    title: "PERSONS_Level_of_education_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Lev_Edu_NS_25_34
+    title: "PERSONS_Level_of_education_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Lev_Edu_NS_35_44
+    title: "PERSONS_Level_of_education_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Lev_Edu_NS_45_54
+    title: "PERSONS_Level_of_education_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Lev_Edu_NS_55_64
+    title: "PERSONS_Level_of_education_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Lev_Edu_NS_65_74
+    title: "PERSONS_Level_of_education_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Lev_Edu_NS_75_84
+    title: "PERSONS_Level_of_education_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Lev_Edu_NS_85ov
+    title: "PERSONS_Level_of_education_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Lev_Edu_NS_Total
+    title: "PERSONS_Level_of_education_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_15_24
+    title: "PERSONS_Total_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_25_34
+    title: "PERSONS_Total_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_35_44
+    title: "PERSONS_Total_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_45_54
+    title: "PERSONS_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64
+    title: "PERSONS_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74
+    title: "PERSONS_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84
+    title: "PERSONS_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85ov
+    title: "PERSONS_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Total
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

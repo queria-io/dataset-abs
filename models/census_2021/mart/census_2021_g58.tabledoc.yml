@@ -1,0 +1,735 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G58 Total Family Income (Weekly) by Labour Force Status of Parents/Partners for Couple Families with Children"
+description: |-
+  G58 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Couple families with no children.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: NegNil_Inc_BE_WFT
+    title: "Negative_Nil_income_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: NegNil_Inc_BE_WPT
+    title: "Negative_Nil_income_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: NegNil_Inc_BE_BAW
+    title: "Negative_Nil_income_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: NegNil_Inc_1EFT_OthPT
+    title: "Negative_Nil_income_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: NegNil_Inc_1EFT_OthAW
+    title: "Negative_Nil_income_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: NegNil_Inc_1EFT_OthNW
+    title: "Negative_Nil_income_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: NegNil_Inc_1EPT_OthAW
+    title: "Negative_Nil_income_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: NegNil_Inc_1EPT_OthNW
+    title: "Negative_Nil_income_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: NegNil_Inc_1AW_OthNW
+    title: "Negative_Nil_income_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: NegNil_Inc_BNW
+    title: "Negative_Nil_income_Both_not_working"
+    description: "Both not working"
+  - name: NegNil_Inc_LFsta_NS
+    title: "Negative_Nil_income_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: NegNil_Inc_Tot
+    title: "Negative_Nil_income_Total"
+    description: "Total"
+  - name: I_1_149_BE_WFT
+    title: "1_149_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_1_149_BE_WPT
+    title: "1_149_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_1_149_BE_BAW
+    title: "1_149_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_1_149_1EFT_OthPT
+    title: "1_149_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_1_149_1EFT_OthAW
+    title: "1_149_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_1_149_1EFT_OthNW
+    title: "1_149_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_1_149_1EPT_OthAW
+    title: "1_149_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_1_149_1EPT_OthNW
+    title: "1_149_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_1_149_1AW_OthNW
+    title: "1_149_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_1_149_BNW
+    title: "1_149_Both_not_working"
+    description: "Both not working"
+  - name: I_1_149_LFsta_NS
+    title: "1_149_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1_149_Tot
+    title: "1_149_Total"
+    description: "Total"
+  - name: I_150_299_BE_WFT
+    title: "150_299_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_150_299_BE_WPT
+    title: "150_299_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_150_299_BE_BAW
+    title: "150_299_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_150_299_1EFT_OthPT
+    title: "150_299_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_150_299_1EFT_OthAW
+    title: "150_299_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_150_299_1EFT_OthNW
+    title: "150_299_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_150_299_1EPT_OthAW
+    title: "150_299_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_150_299_1EPT_OthNW
+    title: "150_299_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_150_299_1AW_OthNW
+    title: "150_299_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_150_299_BNW
+    title: "150_299_Both_not_working"
+    description: "Both not working"
+  - name: I_150_299_LFsta_NS
+    title: "150_299_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_150_299_Tot
+    title: "150_299_Total"
+    description: "Total"
+  - name: I_300_399_BE_WFT
+    title: "300_399_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_300_399_BE_WPT
+    title: "300_399_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_300_399_BE_BAW
+    title: "300_399_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_300_399_1EFT_OthPT
+    title: "300_399_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_300_399_1EFT_OthAW
+    title: "300_399_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_300_399_1EFT_OthNW
+    title: "300_399_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_300_399_1EPT_OthAW
+    title: "300_399_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_300_399_1EPT_OthNW
+    title: "300_399_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_300_399_1AW_OthNW
+    title: "300_399_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_300_399_BNW
+    title: "300_399_Both_not_working"
+    description: "Both not working"
+  - name: I_300_399_LFsta_NS
+    title: "300_399_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_300_399_Tot
+    title: "300_399_Total"
+    description: "Total"
+  - name: I_400_499_BE_WFT
+    title: "400_499_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_400_499_BE_WPT
+    title: "400_499_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_400_499_BE_BAW
+    title: "400_499_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_400_499_1EFT_OthPT
+    title: "400_499_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_400_499_1EFT_OthAW
+    title: "400_499_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_400_499_1EFT_OthNW
+    title: "400_499_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_400_499_1EPT_OthAW
+    title: "400_499_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_400_499_1EPT_OthNW
+    title: "400_499_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_400_499_1AW_OthNW
+    title: "400_499_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_400_499_BNW
+    title: "400_499_Both_not_working"
+    description: "Both not working"
+  - name: I_400_499_LFsta_NS
+    title: "400_499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_400_499_Tot
+    title: "400_499_Total"
+    description: "Total"
+  - name: I_500_649_BE_WFT
+    title: "500_649_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_500_649_BE_WPT
+    title: "500_649_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_500_649_BE_BAW
+    title: "500_649_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_500_649_1EFT_OthPT
+    title: "500_649_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_500_649_1EFT_OthAW
+    title: "500_649_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_500_649_1EFT_OthNW
+    title: "500_649_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_500_649_1EPT_OthAW
+    title: "500_649_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_500_649_1EPT_OthNW
+    title: "500_649_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_500_649_1AW_OthNW
+    title: "500_649_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_500_649_BNW
+    title: "500_649_Both_not_working"
+    description: "Both not working"
+  - name: I_500_649_LFsta_NS
+    title: "500_649_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_500_649_Tot
+    title: "500_649_Total"
+    description: "Total"
+  - name: I_650_799_BE_WFT
+    title: "650_799_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_650_799_BE_WPT
+    title: "650_799_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_650_799_BE_BAW
+    title: "650_799_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_650_799_1EFT_OthPT
+    title: "650_799_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_650_799_1EFT_OthAW
+    title: "650_799_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_650_799_1EFT_OthNW
+    title: "650_799_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_650_799_1EPT_OthAW
+    title: "650_799_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_650_799_1EPT_OthNW
+    title: "650_799_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_650_799_1AW_OthNW
+    title: "650_799_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_650_799_BNW
+    title: "650_799_Both_not_working"
+    description: "Both not working"
+  - name: I_650_799_LFsta_NS
+    title: "650_799_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_650_799_Tot
+    title: "650_799_Total"
+    description: "Total"
+  - name: I_800_999_BE_WFT
+    title: "800_999_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_800_999_BE_WPT
+    title: "800_999_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_800_999_BE_BAW
+    title: "800_999_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_800_999_1EFT_OthPT
+    title: "800_999_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_800_999_1EFT_OthAW
+    title: "800_999_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_800_999_1EFT_OthNW
+    title: "800_999_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_800_999_1EPT_OthAW
+    title: "800_999_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_800_999_1EPT_OthNW
+    title: "800_999_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_800_999_1AW_OthNW
+    title: "800_999_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_800_999_BNW
+    title: "800_999_Both_not_working"
+    description: "Both not working"
+  - name: I_800_999_LFsta_NS
+    title: "800_999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_800_999_Tot
+    title: "800_999_Total"
+    description: "Total"
+  - name: I_1000_1249_BE_WFT
+    title: "1000_1249_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_1000_1249_BE_WPT
+    title: "1000_1249_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_1000_1249_BE_BAW
+    title: "1000_1249_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_1000_1249_1EFT_OthPT
+    title: "1000_1249_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_1000_1249_1EFT_OthAW
+    title: "1000_1249_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_1000_1249_1EFT_OthNW
+    title: "1000_1249_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_1000_1249_1EPT_OthAW
+    title: "1000_1249_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_1000_1249_1EPT_OthNW
+    title: "1000_1249_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_1000_1249_1AW_OthNW
+    title: "1000_1249_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_1000_1249_BNW
+    title: "1000_1249_Both_not_working"
+    description: "Both not working"
+  - name: I_1000_1249_LFsta_NS
+    title: "1000_1249_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1000_1249_Tot
+    title: "1000_1249_Total"
+    description: "Total"
+  - name: I_1250_1499_BE_WFT
+    title: "1250_1499_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_1250_1499_BE_WPT
+    title: "1250_1499_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_1250_1499_BE_BAW
+    title: "1250_1499_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_1250_1499_1EFT_OthPT
+    title: "1250_1499_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_1250_1499_1EFT_OthAW
+    title: "1250_1499_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_1250_1499_1EFT_OthNW
+    title: "1250_1499_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_1250_1499_1EPT_OthAW
+    title: "1250_1499_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_1250_1499_1EPT_OthNW
+    title: "1250_1499_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_1250_1499_1AW_OthNW
+    title: "1250_1499_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_1250_1499_BNW
+    title: "1250_1499_Both_not_working"
+    description: "Both not working"
+  - name: I_1250_1499_LFsta_NS
+    title: "1250_1499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1250_1499_Tot
+    title: "1250_1499_Total"
+    description: "Total"
+  - name: I_1500_1749_BE_WFT
+    title: "1500_1749_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_1500_1749_BE_WPT
+    title: "1500_1749_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_1500_1749_BE_BAW
+    title: "1500_1749_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_1500_1749_1EFT_OthPT
+    title: "1500_1749_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_1500_1749_1EFT_OthAW
+    title: "1500_1749_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_1500_1749_1EFT_OthNW
+    title: "1500_1749_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_1500_1749_1EPT_OthAW
+    title: "1500_1749_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_1500_1749_1EPT_OthNW
+    title: "1500_1749_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_1500_1749_1AW_OthNW
+    title: "1500_1749_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_1500_1749_BNW
+    title: "1500_1749_Both_not_working"
+    description: "Both not working"
+  - name: I_1500_1749_LFsta_NS
+    title: "1500_1749_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1500_1749_Tot
+    title: "1500_1749_Total"
+    description: "Total"
+  - name: I_1750_1999_BE_WFT
+    title: "1750_1999_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_1750_1999_BE_WPT
+    title: "1750_1999_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_1750_1999_BE_BAW
+    title: "1750_1999_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_1750_1999_1EFT_OthPT
+    title: "1750_1999_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_1750_1999_1EFT_OthAW
+    title: "1750_1999_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_1750_1999_1EFT_OthNW
+    title: "1750_1999_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_1750_1999_1EPT_OthAW
+    title: "1750_1999_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_1750_1999_1EPT_OthNW
+    title: "1750_1999_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_1750_1999_1AW_OthNW
+    title: "1750_1999_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_1750_1999_BNW
+    title: "1750_1999_Both_not_working"
+    description: "Both not working"
+  - name: I_1750_1999_LFsta_NS
+    title: "1750_1999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1750_1999_Tot
+    title: "1750_1999_Total"
+    description: "Total"
+  - name: I_2000_2499_BE_WFT
+    title: "2000_2499_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_2000_2499_BE_WPT
+    title: "2000_2499_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_2000_2499_BE_BAW
+    title: "2000_2499_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_2000_2499_1EFT_OthPT
+    title: "2000_2499_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_2000_2499_1EFT_OthAW
+    title: "2000_2499_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_2000_2499_1EFT_OthNW
+    title: "2000_2499_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_2000_2499_1EPT_OthAW
+    title: "2000_2499_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_2000_2499_1EPT_OthNW
+    title: "2000_2499_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_2000_2499_1AW_OthNW
+    title: "2000_2499_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_2000_2499_BNW
+    title: "2000_2499_Both_not_working"
+    description: "Both not working"
+  - name: I_2000_2499_LFsta_NS
+    title: "2000_2499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_2000_2499_Tot
+    title: "2000_2499_Total"
+    description: "Total"
+  - name: I_2500_2999_BE_WFT
+    title: "2500_2999_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_2500_2999_BE_WPT
+    title: "2500_2999_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_2500_2999_BE_BAW
+    title: "2500_2999_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_2500_2999_1EFT_OthPT
+    title: "2500_2999_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_2500_2999_1EFT_OthAW
+    title: "2500_2999_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_2500_2999_1EFT_OthNW
+    title: "2500_2999_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_2500_2999_1EPT_OthAW
+    title: "2500_2999_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_2500_2999_1EPT_OthNW
+    title: "2500_2999_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_2500_2999_1AW_OthNW
+    title: "2500_2999_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_2500_2999_BNW
+    title: "2500_2999_Both_not_working"
+    description: "Both not working"
+  - name: I_2500_2999_LFsta_NS
+    title: "2500_2999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_2500_2999_Tot
+    title: "2500_2999_Total"
+    description: "Total"
+  - name: I_3000_3499_BE_WFT
+    title: "3000_3499_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_3000_3499_BE_WPT
+    title: "3000_3499_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_3000_3499_BE_BAW
+    title: "3000_3499_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_3000_3499_1EFT_OthPT
+    title: "3000_3499_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_3000_3499_1EFT_OthAW
+    title: "3000_3499_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_3000_3499_1EFT_OthNW
+    title: "3000_3499_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_3000_3499_1EPT_OthAW
+    title: "3000_3499_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_3000_3499_1EPT_OthNW
+    title: "3000_3499_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_3000_3499_1AW_OthNW
+    title: "3000_3499_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_3000_3499_BNW
+    title: "3000_3499_Both_not_working"
+    description: "Both not working"
+  - name: I_3000_3499_LFsta_NS
+    title: "3000_3499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_3000_3499_Tot
+    title: "3000_3499_Total"
+    description: "Total"
+  - name: I_3500_3999_BE_WFT
+    title: "3500_3999_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_3500_3999_BE_WPT
+    title: "3500_3999_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_3500_3999_BE_BAW
+    title: "3500_3999_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_3500_3999_1EFT_OthPT
+    title: "3500_3999_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_3500_3999_1EFT_OthAW
+    title: "3500_3999_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_3500_3999_1EFT_OthNW
+    title: "3500_3999_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_3500_3999_1EPT_OthAW
+    title: "3500_3999_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_3500_3999_1EPT_OthNW
+    title: "3500_3999_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_3500_3999_1AW_OthNW
+    title: "3500_3999_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_3500_3999_BNW
+    title: "3500_3999_Both_not_working"
+    description: "Both not working"
+  - name: I_3500_3999_LFsta_NS
+    title: "3500_3999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_3500_3999_Tot
+    title: "3500_3999_Total"
+    description: "Total"
+  - name: I_4000more_BE_WFT
+    title: "4000_or_more_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: I_4000more_BE_WPT
+    title: "4000_or_more_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: I_4000more_BE_BAW
+    title: "4000_or_more_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: I_4000more_1EFT_OthPT
+    title: "4000_or_more_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: I_4000more_1EFT_OthAW
+    title: "4000_or_more_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: I_4000more_1EFT_OthNW
+    title: "4000_or_more_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: I_4000more_1EPT_OthAW
+    title: "4000_or_more_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: I_4000more_1EPT_OthNW
+    title: "4000_or_more_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: I_4000more_1AW_OthNW
+    title: "4000_or_more_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: I_4000more_BNW
+    title: "4000_or_more_Both_not_working"
+    description: "Both not working"
+  - name: I_4000more_LFsta_NS
+    title: "4000_or_more_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_4000more_Tot
+    title: "4000_or_more_Total"
+    description: "Total"
+  - name: Part_inc_stated_BE_WFT
+    title: "Partial_income_stated_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: Part_inc_stated_BE_WPT
+    title: "Partial_income_stated_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: Part_inc_stated_BE_BAW
+    title: "Partial_income_stated_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: Part_inc_stated_1EFT_OthPT
+    title: "Partial_income_stated_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: Part_inc_stated_1EFT_OthAW
+    title: "Partial_income_stated_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: Part_inc_stated_1EFT_OthNW
+    title: "Partial_income_stated_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: Part_inc_stated_1EPT_OthAW
+    title: "Partial_income_stated_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: Part_inc_stated_1EPT_OthNW
+    title: "Partial_income_stated_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: Part_inc_stated_1AW_OthNW
+    title: "Partial_income_stated_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: Part_inc_stated_BNW
+    title: "Partial_income_stated_Both_not_working"
+    description: "Both not working"
+  - name: Part_inc_stated_LFsta_NS
+    title: "Partial_income_stated_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: Part_inc_stated_Tot
+    title: "Partial_income_stated_Total"
+    description: "Total"
+  - name: All_inc_NS_BE_WFT
+    title: "All_incomes_not_stated_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: All_inc_NS_BE_WPT
+    title: "All_incomes_not_stated_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: All_inc_NS_BE_BAW
+    title: "All_incomes_not_stated_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: All_inc_NS_1EFT_OthPT
+    title: "All_incomes_not_stated_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: All_inc_NS_1EFT_OthAW
+    title: "All_incomes_not_stated_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: All_inc_NS_1EFT_OthNW
+    title: "All_incomes_not_stated_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: All_inc_NS_1EPT_OthAW
+    title: "All_incomes_not_stated_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: All_inc_NS_1EPT_OthNW
+    title: "All_incomes_not_stated_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: All_inc_NS_1AW_OthNW
+    title: "All_incomes_not_stated_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: All_inc_NS_BNW
+    title: "All_incomes_not_stated_Both_not_working"
+    description: "Both not working"
+  - name: All_inc_NS_LFsta_NS
+    title: "All_incomes_not_stated_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: All_inc_NS_Tot
+    title: "All_incomes_not_stated_Total"
+    description: "Total"
+  - name: Tot_BE_WFT
+    title: "Total_Both_employed_Worked_full_time"
+    description: "Both employed: Worked full-time"
+  - name: Tot_BE_WPT
+    title: "Total_Both_employed_Worked_part_time"
+    description: "Both employed: Worked part-time"
+  - name: Tot_BE_BAW
+    title: "Total_Both_employed_Both_away_from_work"
+    description: "Both employed: Both away from work"
+  - name: Tot_1EFT_OthPT
+    title: "Total_One_employed_full_time_Other_part_time"
+    description: "One employed full-time: Other part-time"
+  - name: Tot_1EFT_OthAW
+    title: "Total_One_employed_full_time_Other_away_from_work"
+    description: "One employed full-time: Other away from work"
+  - name: Tot_1EFT_OthNW
+    title: "Total_One_employed_full_time_Other_not_working"
+    description: "One employed full-time: Other not working"
+  - name: Tot_1EPT_OthAW
+    title: "Total_One_employed_part_time_Other_away_from_work"
+    description: "One employed part-time: Other away from work"
+  - name: Tot_1EPT_OthNW
+    title: "Total_One_employed_part_time_Other_not_working"
+    description: "One employed part-time: Other not working"
+  - name: Tot_1AW_OthNW
+    title: "Total_One_away_from_work_other_not_working"
+    description: "One away from work, other not working"
+  - name: Tot_BNW
+    title: "Total_Both_not_working"
+    description: "Both not working"
+  - name: Tot_LFsta_NS
+    title: "Total_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

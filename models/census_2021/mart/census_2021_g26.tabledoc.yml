@@ -1,0 +1,645 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G26 Unpaid Child Care by Age by Sex"
+description: |-
+  G26 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19_CF_Own_CCO
+    title: "MALES_15_19_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_15_19_CF_Oth_CCO
+    title: "MALES_15_19_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_15_19_CF_Own_CC_Oth_CC
+    title: "MALES_15_19_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_15_19_CF_Total
+    title: "MALES_15_19_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_15_19_DNPCC
+    title: "MALES_15_19_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_15_19_UCC_NS
+    title: "MALES_15_19_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_15_19_Total
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_CF_Own_CCO
+    title: "MALES_20_24_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_20_24_CF_Oth_CCO
+    title: "MALES_20_24_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_20_24_CF_Own_CC_Oth_CC
+    title: "MALES_20_24_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_20_24_CF_Total
+    title: "MALES_20_24_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_20_24_DNPCC
+    title: "MALES_20_24_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_20_24_UCC_NS
+    title: "MALES_20_24_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_20_24_Total
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_CF_Own_CCO
+    title: "MALES_25_34_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_25_34_CF_Oth_CCO
+    title: "MALES_25_34_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_25_34_CF_Own_CC_Oth_CC
+    title: "MALES_25_34_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_25_34_CF_Total
+    title: "MALES_25_34_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_25_34_DNPCC
+    title: "MALES_25_34_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_25_34_UCC_NS
+    title: "MALES_25_34_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_25_34_Total
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_CF_Own_CCO
+    title: "MALES_35_44_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_35_44_CF_Oth_CCO
+    title: "MALES_35_44_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_35_44_CF_Own_CC_Oth_CC
+    title: "MALES_35_44_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_35_44_CF_Total
+    title: "MALES_35_44_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_35_44_DNPCC
+    title: "MALES_35_44_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_35_44_UCC_NS
+    title: "MALES_35_44_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_35_44_Total
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_CF_Own_CCO
+    title: "MALES_45_54_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_45_54_CF_Oth_CCO
+    title: "MALES_45_54_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_45_54_CF_Own_CC_Oth_CC
+    title: "MALES_45_54_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_45_54_CF_Total
+    title: "MALES_45_54_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_45_54_DNPCC
+    title: "MALES_45_54_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_45_54_UCC_NS
+    title: "MALES_45_54_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_45_54_Total
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_CF_Own_CCO
+    title: "MALES_55_64_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_55_64_CF_Oth_CCO
+    title: "MALES_55_64_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_55_64_CF_Own_CC_Oth_CC
+    title: "MALES_55_64_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_55_64_CF_Total
+    title: "MALES_55_64_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_55_64_DNPCC
+    title: "MALES_55_64_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_55_64_UCC_NS
+    title: "MALES_55_64_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_55_64_Total
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_CF_Own_CCO
+    title: "MALES_65_74_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_65_74_CF_Oth_CCO
+    title: "MALES_65_74_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_65_74_CF_Own_CC_Oth_CC
+    title: "MALES_65_74_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_65_74_CF_Total
+    title: "MALES_65_74_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_65_74_DNPCC
+    title: "MALES_65_74_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_65_74_UCC_NS
+    title: "MALES_65_74_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_65_74_Total
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_CF_Own_CCO
+    title: "MALES_75_84_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_75_84_CF_Oth_CCO
+    title: "MALES_75_84_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_75_84_CF_Own_CC_Oth_CC
+    title: "MALES_75_84_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_75_84_CF_Total
+    title: "MALES_75_84_years_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_75_84_DNPCC
+    title: "MALES_75_84_years_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_75_84_UCC_NS
+    title: "MALES_75_84_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_75_84_Total
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85ov_CF_Own_CCO
+    title: "MALES_85_years_and_over_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_85ov_CF_Oth_CCO
+    title: "MALES_85_years_and_over_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_85ov_CF_Own_CC_Oth_CC
+    title: "MALES_85_years_and_over_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_85ov_CF_Total
+    title: "MALES_85_years_and_over_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_85ov_DNPCC
+    title: "MALES_85_years_and_over_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_85ov_UCC_NS
+    title: "MALES_85_years_and_over_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_85ov_Total
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_CF_Own_CCO
+    title: "MALES_Total_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|MALES"
+  - name: M_Tot_CF_Oth_CCO
+    title: "MALES_Total_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|MALES"
+  - name: M_Tot_CF_Own_CC_Oth_CC
+    title: "MALES_Total_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|MALES"
+  - name: M_Tot_CF_Total
+    title: "MALES_Total_Cared_for_Total"
+    description: "Cared for: Total|MALES"
+  - name: M_Tot_DNPCC
+    title: "MALES_Total_Did_not_provide_child_care"
+    description: "Did not provide child care|MALES"
+  - name: M_Tot_UCC_NS
+    title: "MALES_Total_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|MALES"
+  - name: M_Tot_Total
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19_CF_Own_CCO
+    title: "FEMALES_15_19_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_15_19_CF_Oth_CCO
+    title: "FEMALES_15_19_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_15_19_CF_Own_CC_Oth_CC
+    title: "FEMALES_15_19_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_15_19_CF_Total
+    title: "FEMALES_15_19_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_15_19_DNPCC
+    title: "FEMALES_15_19_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_15_19_UCC_NS
+    title: "FEMALES_15_19_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_15_19_Total
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_CF_Own_CCO
+    title: "FEMALES_20_24_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_20_24_CF_Oth_CCO
+    title: "FEMALES_20_24_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_20_24_CF_Own_CC_Oth_CC
+    title: "FEMALES_20_24_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_20_24_CF_Total
+    title: "FEMALES_20_24_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_20_24_DNPCC
+    title: "FEMALES_20_24_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_20_24_UCC_NS
+    title: "FEMALES_20_24_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_20_24_Total
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_CF_Own_CCO
+    title: "FEMALES_25_34_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_25_34_CF_Oth_CCO
+    title: "FEMALES_25_34_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_25_34_CF_Own_CC_Oth_CC
+    title: "FEMALES_25_34_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_25_34_CF_Total
+    title: "FEMALES_25_34_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_25_34_DNPCC
+    title: "FEMALES_25_34_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_25_34_UCC_NS
+    title: "FEMALES_25_34_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_25_34_Total
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_CF_Own_CCO
+    title: "FEMALES_35_44_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_35_44_CF_Oth_CCO
+    title: "FEMALES_35_44_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_35_44_CF_Own_CC_Oth_CC
+    title: "FEMALES_35_44_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_35_44_CF_Total
+    title: "FEMALES_35_44_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_35_44_DNPCC
+    title: "FEMALES_35_44_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_35_44_UCC_NS
+    title: "FEMALES_35_44_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_35_44_Total
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_CF_Own_CCO
+    title: "FEMALES_45_54_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_45_54_CF_Oth_CCO
+    title: "FEMALES_45_54_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_45_54_CF_Own_CC_Oth_CC
+    title: "FEMALES_45_54_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_45_54_CF_Total
+    title: "FEMALES_45_54_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_45_54_DNPCC
+    title: "FEMALES_45_54_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_45_54_UCC_NS
+    title: "FEMALES_45_54_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_45_54_Total
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_CF_Own_CCO
+    title: "FEMALES_55_64_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_55_64_CF_Oth_CCO
+    title: "FEMALES_55_64_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_55_64_CF_Own_CC_Oth_CC
+    title: "FEMALES_55_64_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_55_64_CF_Total
+    title: "FEMALES_55_64_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_55_64_DNPCC
+    title: "FEMALES_55_64_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_55_64_UCC_NS
+    title: "FEMALES_55_64_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_55_64_Total
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_CF_Own_CCO
+    title: "FEMALES_65_74_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_65_74_CF_Oth_CCO
+    title: "FEMALES_65_74_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_65_74_CF_Own_CC_Oth_CC
+    title: "FEMALES_65_74_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_65_74_CF_Total
+    title: "FEMALES_65_74_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_65_74_DNPCC
+    title: "FEMALES_65_74_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_65_74_UCC_NS
+    title: "FEMALES_65_74_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_65_74_Total
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_CF_Own_CCO
+    title: "FEMALES_75_84_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_75_84_CF_Oth_CCO
+    title: "FEMALES_75_84_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_75_84_CF_Own_CC_Oth_CC
+    title: "FEMALES_75_84_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_75_84_CF_Total
+    title: "FEMALES_75_84_years_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_75_84_DNPCC
+    title: "FEMALES_75_84_years_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_75_84_UCC_NS
+    title: "FEMALES_75_84_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_75_84_Total
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85ov_CF_Own_CCO
+    title: "FEMALES_85_years_and_over_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_85ov_CF_Oth_CCO
+    title: "FEMALES_85_years_and_over_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_85ov_CF_Own_CC_Oth_CC
+    title: "FEMALES_85_years_and_over_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_85ov_CF_Total
+    title: "FEMALES_85_years_and_over_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_85ov_DNPCC
+    title: "FEMALES_85_years_and_over_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_85ov_UCC_NS
+    title: "FEMALES_85_years_and_over_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_85ov_Total
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_CF_Own_CCO
+    title: "FEMALES_Total_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|FEMALES"
+  - name: F_Tot_CF_Oth_CCO
+    title: "FEMALES_Total_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|FEMALES"
+  - name: F_Tot_CF_Own_CC_Oth_CC
+    title: "FEMALES_Total_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|FEMALES"
+  - name: F_Tot_CF_Total
+    title: "FEMALES_Total_Cared_for_Total"
+    description: "Cared for: Total|FEMALES"
+  - name: F_Tot_DNPCC
+    title: "FEMALES_Total_Did_not_provide_child_care"
+    description: "Did not provide child care|FEMALES"
+  - name: F_Tot_UCC_NS
+    title: "FEMALES_Total_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|FEMALES"
+  - name: F_Tot_Total
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19_CF_Own_CCO
+    title: "PERSONS_15_19_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_15_19_CF_Oth_CCO
+    title: "PERSONS_15_19_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_15_19_CF_Own_CC_Oth_CC
+    title: "PERSONS_15_19_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_15_19_CF_Total
+    title: "PERSONS_15_19_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_15_19_DNPCC
+    title: "PERSONS_15_19_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_15_19_UCC_NS
+    title: "PERSONS_15_19_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_15_19_Total
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_CF_Own_CCO
+    title: "PERSONS_20_24_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_20_24_CF_Oth_CCO
+    title: "PERSONS_20_24_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_20_24_CF_Own_CC_Oth_CC
+    title: "PERSONS_20_24_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_20_24_CF_Total
+    title: "PERSONS_20_24_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_20_24_DNPCC
+    title: "PERSONS_20_24_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_20_24_UCC_NS
+    title: "PERSONS_20_24_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_20_24_Total
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_CF_Own_CCO
+    title: "PERSONS_25_34_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_25_34_CF_Oth_CCO
+    title: "PERSONS_25_34_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_25_34_CF_Own_CC_Oth_CC
+    title: "PERSONS_25_34_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_25_34_CF_Total
+    title: "PERSONS_25_34_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_25_34_DNPCC
+    title: "PERSONS_25_34_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_25_34_UCC_NS
+    title: "PERSONS_25_34_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_25_34_Total
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_CF_Own_CCO
+    title: "PERSONS_35_44_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_35_44_CF_Oth_CCO
+    title: "PERSONS_35_44_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_35_44_CF_Own_CC_Oth_CC
+    title: "PERSONS_35_44_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_35_44_CF_Total
+    title: "PERSONS_35_44_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_35_44_DNPCC
+    title: "PERSONS_35_44_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_35_44_UCC_NS
+    title: "PERSONS_35_44_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_35_44_Total
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_CF_Own_CCO
+    title: "PERSONS_45_54_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_45_54_CF_Oth_CCO
+    title: "PERSONS_45_54_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_45_54_CF_Own_CC_Oth_CC
+    title: "PERSONS_45_54_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_45_54_CF_Total
+    title: "PERSONS_45_54_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_45_54_DNPCC
+    title: "PERSONS_45_54_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_45_54_UCC_NS
+    title: "PERSONS_45_54_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_45_54_Total
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_CF_Own_CCO
+    title: "PERSONS_55_64_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_55_64_CF_Oth_CCO
+    title: "PERSONS_55_64_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_55_64_CF_Own_CC_Oth_CC
+    title: "PERSONS_55_64_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_55_64_CF_Total
+    title: "PERSONS_55_64_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_55_64_DNPCC
+    title: "PERSONS_55_64_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_55_64_UCC_NS
+    title: "PERSONS_55_64_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_55_64_Total
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_CF_Own_CCO
+    title: "PERSONS_65_74_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_65_74_CF_Oth_CCO
+    title: "PERSONS_65_74_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_65_74_CF_Own_CC_Oth_CC
+    title: "PERSONS_65_74_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_65_74_CF_Total
+    title: "PERSONS_65_74_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_65_74_DNPCC
+    title: "PERSONS_65_74_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_65_74_UCC_NS
+    title: "PERSONS_65_74_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_65_74_Total
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_CF_Own_CCO
+    title: "PERSONS_75_84_years_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_75_84_CF_Oth_CCO
+    title: "PERSONS_75_84_years_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_75_84_CF_Own_CC_Oth_CC
+    title: "PERSONS_75_84_years_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_75_84_CF_Total
+    title: "PERSONS_75_84_years_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_75_84_DNPCC
+    title: "PERSONS_75_84_years_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_75_84_UCC_NS
+    title: "PERSONS_75_84_years_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_75_84_Total
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85ov_CF_Own_CCO
+    title: "PERSONS_85_years_and_over_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_85ov_CF_Oth_CCO
+    title: "PERSONS_85_years_and_over_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_85ov_CF_Own_CC_Oth_CC
+    title: "PERSONS_85_years_and_over_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_85ov_CF_Total
+    title: "PERSONS_85_years_and_over_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_85ov_DNPCC
+    title: "PERSONS_85_years_and_over_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_85ov_UCC_NS
+    title: "PERSONS_85_years_and_over_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_85ov_Total
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_CF_Own_CCO
+    title: "PERSONS_Total_Cared_for_Own_child_children_only"
+    description: "Cared for: Own child/children only|PERSONS"
+  - name: P_Tot_CF_Oth_CCO
+    title: "PERSONS_Total_Cared_for_Other_child_children_only"
+    description: "Cared for: Other child/children only|PERSONS"
+  - name: P_Tot_CF_Own_CC_Oth_CC
+    title: "PERSONS_Total_Cared_for_Own_child_children_and_other_child_children"
+    description: "Cared for: Own child/children and other child/children|PERSONS"
+  - name: P_Tot_CF_Total
+    title: "PERSONS_Total_Cared_for_Total"
+    description: "Cared for: Total|PERSONS"
+  - name: P_Tot_DNPCC
+    title: "PERSONS_Total_Did_not_provide_child_care"
+    description: "Did not provide child care|PERSONS"
+  - name: P_Tot_UCC_NS
+    title: "PERSONS_Total_Unpaid_child_care_not_stated"
+    description: "Unpaid child care not stated|PERSONS"
+  - name: P_Tot_Total
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

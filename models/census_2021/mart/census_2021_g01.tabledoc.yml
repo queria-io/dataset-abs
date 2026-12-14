@@ -1,0 +1,339 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G01 Selected Person Characteristics by Sex"
+description: |-
+  G01 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Tot_P_M
+    title: "Total_Persons_Males"
+    description: "Males"
+  - name: Tot_P_F
+    title: "Total_Persons_Females"
+    description: "Females"
+  - name: Tot_P_P
+    title: "Total_Persons_Persons"
+    description: "Persons"
+  - name: Age_0_4_yr_M
+    title: "Age_groups_0_4_years_Males"
+    description: "Males"
+  - name: Age_0_4_yr_F
+    title: "Age_groups_0_4_years_Females"
+    description: "Females"
+  - name: Age_0_4_yr_P
+    title: "Age_groups_0_4_years_Persons"
+    description: "Persons"
+  - name: Age_5_14_yr_M
+    title: "Age_groups_5_14_years_Males"
+    description: "Males"
+  - name: Age_5_14_yr_F
+    title: "Age_groups_5_14_years_Females"
+    description: "Females"
+  - name: Age_5_14_yr_P
+    title: "Age_groups_5_14_years_Persons"
+    description: "Persons"
+  - name: Age_15_19_yr_M
+    title: "Age_groups_15_19_years_Males"
+    description: "Males"
+  - name: Age_15_19_yr_F
+    title: "Age_groups_15_19_years_Females"
+    description: "Females"
+  - name: Age_15_19_yr_P
+    title: "Age_groups_15_19_years_Persons"
+    description: "Persons"
+  - name: Age_20_24_yr_M
+    title: "Age_groups_20_24_years_Males"
+    description: "Males"
+  - name: Age_20_24_yr_F
+    title: "Age_groups_20_24_years_Females"
+    description: "Females"
+  - name: Age_20_24_yr_P
+    title: "Age_groups_20_24_years_Persons"
+    description: "Persons"
+  - name: Age_25_34_yr_M
+    title: "Age_groups_25_34_years_Males"
+    description: "Males"
+  - name: Age_25_34_yr_F
+    title: "Age_groups_25_34_years_Females"
+    description: "Females"
+  - name: Age_25_34_yr_P
+    title: "Age_groups_25_34_years_Persons"
+    description: "Persons"
+  - name: Age_35_44_yr_M
+    title: "Age_groups_35_44_years_Males"
+    description: "Males"
+  - name: Age_35_44_yr_F
+    title: "Age_groups_35_44_years_Females"
+    description: "Females"
+  - name: Age_35_44_yr_P
+    title: "Age_groups_35_44_years_Persons"
+    description: "Persons"
+  - name: Age_45_54_yr_M
+    title: "Age_groups_45_54_years_Males"
+    description: "Males"
+  - name: Age_45_54_yr_F
+    title: "Age_groups_45_54_years_Females"
+    description: "Females"
+  - name: Age_45_54_yr_P
+    title: "Age_groups_45_54_years_Persons"
+    description: "Persons"
+  - name: Age_55_64_yr_M
+    title: "Age_groups_55_64_years_Males"
+    description: "Males"
+  - name: Age_55_64_yr_F
+    title: "Age_groups_55_64_years_Females"
+    description: "Females"
+  - name: Age_55_64_yr_P
+    title: "Age_groups_55_64_years_Persons"
+    description: "Persons"
+  - name: Age_65_74_yr_M
+    title: "Age_groups_65_74_years_Males"
+    description: "Males"
+  - name: Age_65_74_yr_F
+    title: "Age_groups_65_74_years_Females"
+    description: "Females"
+  - name: Age_65_74_yr_P
+    title: "Age_groups_65_74_years_Persons"
+    description: "Persons"
+  - name: Age_75_84_yr_M
+    title: "Age_groups_75_84_years_Males"
+    description: "Males"
+  - name: Age_75_84_yr_F
+    title: "Age_groups_75_84_years_Females"
+    description: "Females"
+  - name: Age_75_84_yr_P
+    title: "Age_groups_75_84_years_Persons"
+    description: "Persons"
+  - name: Age_85ov_M
+    title: "Age_groups_85_years_and_over_Males"
+    description: "Males"
+  - name: Age_85ov_F
+    title: "Age_groups_85_years_and_over_Females"
+    description: "Females"
+  - name: Age_85ov_P
+    title: "Age_groups_85_years_and_over_Persons"
+    description: "Persons"
+  - name: Counted_Census_Night_home_M
+    title: "Counted_on_Census_Night_At_home_Males"
+    description: "Males"
+  - name: Counted_Census_Night_home_F
+    title: "Counted_on_Census_Night_At_home_Females"
+    description: "Females"
+  - name: Counted_Census_Night_home_P
+    title: "Counted_on_Census_Night_At_home_Persons"
+    description: "Persons"
+  - name: Count_Census_Nt_Ewhere_Aust_M
+    title: "Counted_on_Census_Night_Elsewhere_in_Australia_Males"
+    description: "Males"
+  - name: Count_Census_Nt_Ewhere_Aust_F
+    title: "Counted_on_Census_Night_Elsewhere_in_Australia_Females"
+    description: "Females"
+  - name: Count_Census_Nt_Ewhere_Aust_P
+    title: "Counted_on_Census_Night_Elsewhere_in_Australia_Persons"
+    description: "Persons"
+  - name: Indigenous_psns_Aboriginal_M
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Aboriginal_Males"
+    description: "Males"
+  - name: Indigenous_psns_Aboriginal_F
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Aboriginal_Females"
+    description: "Females"
+  - name: Indigenous_psns_Aboriginal_P
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Aboriginal_Persons"
+    description: "Persons"
+  - name: Indig_psns_Torres_Strait_Is_M
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Torres_Strait_Islander_Males"
+    description: "Males"
+  - name: Indig_psns_Torres_Strait_Is_F
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Torres_Strait_Islander_Females"
+    description: "Females"
+  - name: Indig_psns_Torres_Strait_Is_P
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Torres_Strait_Islander_Persons"
+    description: "Persons"
+  - name: Indig_Bth_Abor_Torres_St_Is_M
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Both_Aboriginal_and_Torres_Strait_Islander_Males"
+    description: "Males"
+  - name: Indig_Bth_Abor_Torres_St_Is_F
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Both_Aboriginal_and_Torres_Strait_Islander_Females"
+    description: "Females"
+  - name: Indig_Bth_Abor_Torres_St_Is_P
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Both_Aboriginal_and_Torres_Strait_Islander_Persons"
+    description: "Persons"
+  - name: Indigenous_P_Tot_M
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Total_Males"
+    description: "Males"
+  - name: Indigenous_P_Tot_F
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Total_Females"
+    description: "Females"
+  - name: Indigenous_P_Tot_P
+    title: "Aboriginal_and_or_Torres_Strait_Islander_Persons_Total_Persons"
+    description: "Persons"
+  - name: Birthplace_Australia_M
+    title: "Birthplace_Australia_Males"
+    description: "Males"
+  - name: Birthplace_Australia_F
+    title: "Birthplace_Australia_Females"
+    description: "Females"
+  - name: Birthplace_Australia_P
+    title: "Birthplace_Australia_Persons"
+    description: "Persons"
+  - name: Birthplace_Elsewhere_M
+    title: "Birthplace_Elsewhere_Males"
+    description: "Males"
+  - name: Birthplace_Elsewhere_F
+    title: "Birthplace_Elsewhere_Females"
+    description: "Females"
+  - name: Birthplace_Elsewhere_P
+    title: "Birthplace_Elsewhere_Persons"
+    description: "Persons"
+  - name: Lang_used_home_Eng_only_M
+    title: "Language_used_at_home_English_only_Males"
+    description: "Males"
+  - name: Lang_used_home_Eng_only_F
+    title: "Language_used_at_home_English_only_Females"
+    description: "Females"
+  - name: Lang_used_home_Eng_only_P
+    title: "Language_used_at_home_English_only_Persons"
+    description: "Persons"
+  - name: Lang_used_home_Oth_Lang_M
+    title: "Language_used_at_home_Other_Language_Males"
+    description: "Males"
+  - name: Lang_used_home_Oth_Lang_F
+    title: "Language_used_at_home_Other_Language_Females"
+    description: "Females"
+  - name: Lang_used_home_Oth_Lang_P
+    title: "Language_used_at_home_Other_Language_Persons"
+    description: "Persons"
+  - name: Australian_citizen_M
+    title: "Australian_citizen_Males"
+    description: "Males"
+  - name: Australian_citizen_F
+    title: "Australian_citizen_Females"
+    description: "Females"
+  - name: Australian_citizen_P
+    title: "Australian_citizen_Persons"
+    description: "Persons"
+  - name: Age_psns_att_educ_inst_0_4_M
+    title: "Age_of_Persons_attending_an_education_institution_0_4_years_Males"
+    description: "Males"
+  - name: Age_psns_att_educ_inst_0_4_F
+    title: "Age_of_Persons_attending_an_education_institution_0_4_years_Females"
+    description: "Females"
+  - name: Age_psns_att_educ_inst_0_4_P
+    title: "Age_of_Persons_attending_an_education_institution_0_4_years_Persons"
+    description: "Persons"
+  - name: Age_psns_att_educ_inst_5_14_M
+    title: "Age_of_Persons_attending_an_education_institution_5_14_years_Males"
+    description: "Males"
+  - name: Age_psns_att_educ_inst_5_14_F
+    title: "Age_of_Persons_attending_an_education_institution_5_14_years_Females"
+    description: "Females"
+  - name: Age_psns_att_educ_inst_5_14_P
+    title: "Age_of_Persons_attending_an_education_institution_5_14_years_Persons"
+    description: "Persons"
+  - name: Age_psns_att_edu_inst_15_19_M
+    title: "Age_of_Persons_attending_an_education_institution_15_19_years_Males"
+    description: "Males"
+  - name: Age_psns_att_edu_inst_15_19_F
+    title: "Age_of_Persons_attending_an_education_institution_15_19_years_Females"
+    description: "Females"
+  - name: Age_psns_att_edu_inst_15_19_P
+    title: "Age_of_Persons_attending_an_education_institution_15_19_years_Persons"
+    description: "Persons"
+  - name: Age_psns_att_edu_inst_20_24_M
+    title: "Age_of_Persons_attending_an_education_institution_20_24_years_Males"
+    description: "Males"
+  - name: Age_psns_att_edu_inst_20_24_F
+    title: "Age_of_Persons_attending_an_education_institution_20_24_years_Females"
+    description: "Females"
+  - name: Age_psns_att_edu_inst_20_24_P
+    title: "Age_of_Persons_attending_an_education_institution_20_24_years_Persons"
+    description: "Persons"
+  - name: Age_psns_att_edu_inst_25_ov_M
+    title: "Age_of_Persons_attending_an_education_institution_25_years_and_over_Males"
+    description: "Males"
+  - name: Age_psns_att_edu_inst_25_ov_F
+    title: "Age_of_Persons_attending_an_education_institution_25_years_and_over_Females"
+    description: "Females"
+  - name: Age_psns_att_edu_inst_25_ov_P
+    title: "Age_of_Persons_attending_an_education_institution_25_years_and_over_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_Yr_12_eq_M
+    title: "Highest_year_of_school_completed_Year_12_or_equivalent_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_Yr_12_eq_F
+    title: "Highest_year_of_school_completed_Year_12_or_equivalent_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_Yr_12_eq_P
+    title: "Highest_year_of_school_completed_Year_12_or_equivalent_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_Yr_11_eq_M
+    title: "Highest_year_of_school_completed_Year_11_or_equivalent_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_Yr_11_eq_F
+    title: "Highest_year_of_school_completed_Year_11_or_equivalent_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_Yr_11_eq_P
+    title: "Highest_year_of_school_completed_Year_11_or_equivalent_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_Yr_10_eq_M
+    title: "Highest_year_of_school_completed_Year_10_or_equivalent_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_Yr_10_eq_F
+    title: "Highest_year_of_school_completed_Year_10_or_equivalent_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_Yr_10_eq_P
+    title: "Highest_year_of_school_completed_Year_10_or_equivalent_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_Yr_9_eq_M
+    title: "Highest_year_of_school_completed_Year_9_or_equivalent_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_Yr_9_eq_F
+    title: "Highest_year_of_school_completed_Year_9_or_equivalent_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_Yr_9_eq_P
+    title: "Highest_year_of_school_completed_Year_9_or_equivalent_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_Yr_8_belw_M
+    title: "Highest_year_of_school_completed_Year_8_or_below_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_Yr_8_belw_F
+    title: "Highest_year_of_school_completed_Year_8_or_below_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_Yr_8_belw_P
+    title: "Highest_year_of_school_completed_Year_8_or_below_Persons"
+    description: "Persons"
+  - name: High_yr_schl_comp_D_n_g_sch_M
+    title: "Highest_year_of_school_completed_Did_not_go_to_school_Males"
+    description: "Males"
+  - name: High_yr_schl_comp_D_n_g_sch_F
+    title: "Highest_year_of_school_completed_Did_not_go_to_school_Females"
+    description: "Females"
+  - name: High_yr_schl_comp_D_n_g_sch_P
+    title: "Highest_year_of_school_completed_Did_not_go_to_school_Persons"
+    description: "Persons"
+  - name: Count_psns_occ_priv_dwgs_M
+    title: "Count_of_Persons_in_occupied_private_dwellings_Males"
+    description: "Males"
+  - name: Count_psns_occ_priv_dwgs_F
+    title: "Count_of_Persons_in_occupied_private_dwellings_Females"
+    description: "Females"
+  - name: Count_psns_occ_priv_dwgs_P
+    title: "Count_of_Persons_in_occupied_private_dwellings_Persons"
+    description: "Persons"
+  - name: Count_Persons_other_dwgs_M
+    title: "Count_of_Persons_in_other_dwellings_Males"
+    description: "Males"
+  - name: Count_Persons_other_dwgs_F
+    title: "Count_of_Persons_in_other_dwellings_Females"
+    description: "Females"
+  - name: Count_Persons_other_dwgs_P
+    title: "Count_of_Persons_in_other_dwellings_Persons"
+    description: "Persons"

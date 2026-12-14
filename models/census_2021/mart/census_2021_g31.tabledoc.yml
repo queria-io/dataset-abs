@@ -1,0 +1,39 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G31 Family Blending"
+description: |-
+  G31 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Couple families with children.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Intct_fam_no_otr_chld_pre_Fam
+    title: "Intact_family_with_no_other_children_present_Families"
+    description: "Families"
+  - name: Step_fam_no_otr_chld_pre_Fam
+    title: "Step_family_with_no_other_children_present_Families"
+    description: "Families"
+  - name: Blnd_fam_no_otr_chld_pre_Fam
+    title: "Blended_family_with_no_other_children_present_Families"
+    description: "Families"
+  - name: Intct_fam_othr_child_pres_Fam
+    title: "Intact_family_with_other_children_present_Families"
+    description: "Families"
+  - name: Step_fam_othr_child_pres_Fam
+    title: "Step_family_with_other_children_present_Families"
+    description: "Families"
+  - name: Blnd_fam_othr_child_pres_Fam
+    title: "Blended_family_with_other_children_present_Families"
+    description: "Families"
+  - name: Otr_cpl_fam_otr_chld_only_Fam
+    title: "Other_couple_family_with_other_children_only_Families"
+    description: "Families"
+  - name: Tot_Families
+    title: "Total_Families"
+    description: "Families"

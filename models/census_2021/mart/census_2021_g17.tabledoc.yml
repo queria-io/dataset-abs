@@ -1,0 +1,1545 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G17 Total Personal Income (Weekly) by Age by Sex"
+description: |-
+  G17 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_Neg_Nil_income_15_19_yrs
+    title: "MALES_Negative_Nil_income_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_Neg_Nil_income_20_24_yrs
+    title: "MALES_Negative_Nil_income_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_Neg_Nil_income_25_34_yrs
+    title: "MALES_Negative_Nil_income_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Neg_Nil_income_35_44_yrs
+    title: "MALES_Negative_Nil_income_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Neg_Nil_income_45_54_yrs
+    title: "MALES_Negative_Nil_income_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Neg_Nil_income_55_64_yrs
+    title: "MALES_Negative_Nil_income_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Neg_Nil_income_65_74_yrs
+    title: "MALES_Negative_Nil_income_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Neg_Nil_income_75_84_yrs
+    title: "MALES_Negative_Nil_income_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Negtve_Nil_incme_85_yrs_ovr
+    title: "MALES_Negative_Nil_income_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Neg_Nil_income_Tot
+    title: "MALES_Negative_Nil_income_Total"
+    description: "Total|MALES"
+  - name: M_1_149_15_19_yrs
+    title: "MALES_1_149_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_1_149_20_24_yrs
+    title: "MALES_1_149_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_1_149_25_34_yrs
+    title: "MALES_1_149_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_1_149_35_44_yrs
+    title: "MALES_1_149_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_1_149_45_54_yrs
+    title: "MALES_1_149_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_1_149_55_64_yrs
+    title: "MALES_1_149_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_1_149_65_74_yrs
+    title: "MALES_1_149_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_1_149_75_84_yrs
+    title: "MALES_1_149_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_1_149_85ov
+    title: "MALES_1_149_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_1_149_Tot
+    title: "MALES_1_149_Total"
+    description: "Total|MALES"
+  - name: M_150_299_15_19_yrs
+    title: "MALES_150_299_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_150_299_20_24_yrs
+    title: "MALES_150_299_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_150_299_25_34_yrs
+    title: "MALES_150_299_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_150_299_35_44_yrs
+    title: "MALES_150_299_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_150_299_45_54_yrs
+    title: "MALES_150_299_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_150_299_55_64_yrs
+    title: "MALES_150_299_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_150_299_65_74_yrs
+    title: "MALES_150_299_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_150_299_75_84_yrs
+    title: "MALES_150_299_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_150_299_85ov
+    title: "MALES_150_299_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_150_299_Tot
+    title: "MALES_150_299_Total"
+    description: "Total|MALES"
+  - name: M_300_399_15_19_yrs
+    title: "MALES_300_399_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_300_399_20_24_yrs
+    title: "MALES_300_399_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_300_399_25_34_yrs
+    title: "MALES_300_399_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_300_399_35_44_yrs
+    title: "MALES_300_399_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_300_399_45_54_yrs
+    title: "MALES_300_399_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_300_399_55_64_yrs
+    title: "MALES_300_399_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_300_399_65_74_yrs
+    title: "MALES_300_399_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_300_399_75_84_yrs
+    title: "MALES_300_399_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_300_399_85ov
+    title: "MALES_300_399_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_300_399_Tot
+    title: "MALES_300_399_Total"
+    description: "Total|MALES"
+  - name: M_400_499_15_19_yrs
+    title: "MALES_400_499_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_400_499_20_24_yrs
+    title: "MALES_400_499_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_400_499_25_34_yrs
+    title: "MALES_400_499_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_400_499_35_44_yrs
+    title: "MALES_400_499_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_400_499_45_54_yrs
+    title: "MALES_400_499_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_400_499_55_64_yrs
+    title: "MALES_400_499_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_400_499_65_74_yrs
+    title: "MALES_400_499_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_400_499_75_84_yrs
+    title: "MALES_400_499_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_400_499_85ov
+    title: "MALES_400_499_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_400_499_Tot
+    title: "MALES_400_499_Total"
+    description: "Total|MALES"
+  - name: M_500_649_15_19_yrs
+    title: "MALES_500_649_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_500_649_20_24_yrs
+    title: "MALES_500_649_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_500_649_25_34_yrs
+    title: "MALES_500_649_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_500_649_35_44_yrs
+    title: "MALES_500_649_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_500_649_45_54_yrs
+    title: "MALES_500_649_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_500_649_55_64_yrs
+    title: "MALES_500_649_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_500_649_65_74_yrs
+    title: "MALES_500_649_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_500_649_75_84_yrs
+    title: "MALES_500_649_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_500_649_85ov
+    title: "MALES_500_649_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_500_649_Tot
+    title: "MALES_500_649_Total"
+    description: "Total|MALES"
+  - name: M_650_799_15_19_yrs
+    title: "MALES_650_799_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_650_799_20_24_yrs
+    title: "MALES_650_799_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_650_799_25_34_yrs
+    title: "MALES_650_799_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_650_799_35_44_yrs
+    title: "MALES_650_799_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_650_799_45_54_yrs
+    title: "MALES_650_799_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_650_799_55_64_yrs
+    title: "MALES_650_799_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_650_799_65_74_yrs
+    title: "MALES_650_799_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_650_799_75_84_yrs
+    title: "MALES_650_799_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_650_799_85ov
+    title: "MALES_650_799_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_650_799_Tot
+    title: "MALES_650_799_Total"
+    description: "Total|MALES"
+  - name: M_800_999_15_19_yrs
+    title: "MALES_800_999_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_800_999_20_24_yrs
+    title: "MALES_800_999_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_800_999_25_34_yrs
+    title: "MALES_800_999_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_800_999_35_44_yrs
+    title: "MALES_800_999_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_800_999_45_54_yrs
+    title: "MALES_800_999_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_800_999_55_64_yrs
+    title: "MALES_800_999_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_800_999_65_74_yrs
+    title: "MALES_800_999_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_800_999_75_84_yrs
+    title: "MALES_800_999_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_800_999_85ov
+    title: "MALES_800_999_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_800_999_Tot
+    title: "MALES_800_999_Total"
+    description: "Total|MALES"
+  - name: M_1000_1249_15_19_yrs
+    title: "MALES_1000_1249_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_1000_1249_20_24_yrs
+    title: "MALES_1000_1249_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_1000_1249_25_34_yrs
+    title: "MALES_1000_1249_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_1000_1249_35_44_yrs
+    title: "MALES_1000_1249_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_1000_1249_45_54_yrs
+    title: "MALES_1000_1249_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_1000_1249_55_64_yrs
+    title: "MALES_1000_1249_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_1000_1249_65_74_yrs
+    title: "MALES_1000_1249_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_1000_1249_75_84_yrs
+    title: "MALES_1000_1249_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_1000_1249_85ov
+    title: "MALES_1000_1249_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_1000_1249_Tot
+    title: "MALES_1000_1249_Total"
+    description: "Total|MALES"
+  - name: M_1250_1499_15_19_yrs
+    title: "MALES_1250_1499_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_1250_1499_20_24_yrs
+    title: "MALES_1250_1499_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_1250_1499_25_34_yrs
+    title: "MALES_1250_1499_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_1250_1499_35_44_yrs
+    title: "MALES_1250_1499_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_1250_1499_45_54_yrs
+    title: "MALES_1250_1499_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_1250_1499_55_64_yrs
+    title: "MALES_1250_1499_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_1250_1499_65_74_yrs
+    title: "MALES_1250_1499_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_1250_1499_75_84_yrs
+    title: "MALES_1250_1499_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_1250_1499_85ov
+    title: "MALES_1250_1499_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_1250_1499_Tot
+    title: "MALES_1250_1499_Total"
+    description: "Total|MALES"
+  - name: M_1500_1749_15_19_yrs
+    title: "MALES_1500_1749_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_1500_1749_20_24_yrs
+    title: "MALES_1500_1749_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_1500_1749_25_34_yrs
+    title: "MALES_1500_1749_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_1500_1749_35_44_yrs
+    title: "MALES_1500_1749_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_1500_1749_45_54_yrs
+    title: "MALES_1500_1749_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_1500_1749_55_64_yrs
+    title: "MALES_1500_1749_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_1500_1749_65_74_yrs
+    title: "MALES_1500_1749_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_1500_1749_75_84_yrs
+    title: "MALES_1500_1749_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_1500_1749_85ov
+    title: "MALES_1500_1749_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_1500_1749_Tot
+    title: "MALES_1500_1749_Total"
+    description: "Total|MALES"
+  - name: M_1750_1999_15_19_yrs
+    title: "MALES_1750_1999_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_1750_1999_20_24_yrs
+    title: "MALES_1750_1999_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_1750_1999_25_34_yrs
+    title: "MALES_1750_1999_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_1750_1999_35_44_yrs
+    title: "MALES_1750_1999_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_1750_1999_45_54_yrs
+    title: "MALES_1750_1999_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_1750_1999_55_64_yrs
+    title: "MALES_1750_1999_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_1750_1999_65_74_yrs
+    title: "MALES_1750_1999_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_1750_1999_75_84_yrs
+    title: "MALES_1750_1999_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_1750_1999_85ov
+    title: "MALES_1750_1999_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_1750_1999_Tot
+    title: "MALES_1750_1999_Total"
+    description: "Total|MALES"
+  - name: M_2000_2999_15_19_yrs
+    title: "MALES_2000_2999_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_2000_2999_20_24_yrs
+    title: "MALES_2000_2999_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_2000_2999_25_34_yrs
+    title: "MALES_2000_2999_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_2000_2999_35_44_yrs
+    title: "MALES_2000_2999_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_2000_2999_45_54_yrs
+    title: "MALES_2000_2999_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_2000_2999_55_64_yrs
+    title: "MALES_2000_2999_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_2000_2999_65_74_yrs
+    title: "MALES_2000_2999_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_2000_2999_75_84_yrs
+    title: "MALES_2000_2999_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_2000_2999_85ov
+    title: "MALES_2000_2999_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_2000_2999_Tot
+    title: "MALES_2000_2999_Total"
+    description: "Total|MALES"
+  - name: M_3000_3499_15_19_yrs
+    title: "MALES_3000_3499_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_3000_3499_20_24_yrs
+    title: "MALES_3000_3499_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_3000_3499_25_34_yrs
+    title: "MALES_3000_3499_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_3000_3499_35_44_yrs
+    title: "MALES_3000_3499_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_3000_3499_45_54_yrs
+    title: "MALES_3000_3499_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_3000_3499_55_64_yrs
+    title: "MALES_3000_3499_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_3000_3499_65_74_yrs
+    title: "MALES_3000_3499_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_3000_3499_75_84_yrs
+    title: "MALES_3000_3499_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_3000_3499_85ov
+    title: "MALES_3000_3499_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_3000_3499_Tot
+    title: "MALES_3000_3499_Total"
+    description: "Total|MALES"
+  - name: M_3500_more_15_19_yrs
+    title: "MALES_3500_or_more_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_3500_more_20_24_yrs
+    title: "MALES_3500_or_more_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_3500_more_25_34_yrs
+    title: "MALES_3500_or_more_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_3500_more_35_44_yrs
+    title: "MALES_3500_or_more_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_3500_more_45_54_yrs
+    title: "MALES_3500_or_more_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_3500_more_55_64_yrs
+    title: "MALES_3500_or_more_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_3500_more_65_74_yrs
+    title: "MALES_3500_or_more_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_3500_more_75_84_yrs
+    title: "MALES_3500_or_more_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_3500_more_85ov
+    title: "MALES_3500_or_more_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_3500_more_Tot
+    title: "MALES_3500_or_more_Total"
+    description: "Total|MALES"
+  - name: M_PI_NS_15_19_yrs
+    title: "MALES_Personal_income_not_stated_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_PI_NS_ns_20_24_yrs
+    title: "MALES_Personal_income_not_stated_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_PI_NS_ns_25_34_yrs
+    title: "MALES_Personal_income_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_PI_NS_ns_35_44_yrs
+    title: "MALES_Personal_income_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_PI_NS_ns_45_54_yrs
+    title: "MALES_Personal_income_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_PI_NS_ns_55_64_yrs
+    title: "MALES_Personal_income_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_PI_NS_ns_65_74_yrs
+    title: "MALES_Personal_income_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_PI_NS_ns_75_84_yrs
+    title: "MALES_Personal_income_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_PI_NS_ns_85_yrs_ovr
+    title: "MALES_Personal_income_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_PI_NS_ns_Tot
+    title: "MALES_Personal_income_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_15_19_yrs
+    title: "MALES_Total_Age_15_19_years"
+    description: "Age: 15-19 years|MALES"
+  - name: M_Tot_20_24_yrs
+    title: "MALES_Total_Age_20_24_years"
+    description: "Age: 20-24 years|MALES"
+  - name: M_Tot_25_34_yrs
+    title: "MALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_35_44_yrs
+    title: "MALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_45_54_yrs
+    title: "MALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64_yrs
+    title: "MALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74_yrs
+    title: "MALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84_yrs
+    title: "MALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85ov
+    title: "MALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_Neg_Nil_income_15_19_yrs
+    title: "FEMALES_Negative_Nil_income_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_Neg_Nil_income_20_24_yrs
+    title: "FEMALES_Negative_Nil_income_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_Neg_Nil_income_25_34_yrs
+    title: "FEMALES_Negative_Nil_income_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Neg_Nil_income_35_44_yrs
+    title: "FEMALES_Negative_Nil_income_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Neg_Nil_income_45_54_yrs
+    title: "FEMALES_Negative_Nil_income_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Neg_Nil_income_55_64_yrs
+    title: "FEMALES_Negative_Nil_income_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Neg_Nil_income_65_74_yrs
+    title: "FEMALES_Negative_Nil_income_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Neg_Nil_income_75_84_yrs
+    title: "FEMALES_Negative_Nil_income_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Neg_Nil_incme_85_yrs_ovr
+    title: "FEMALES_Negative_Nil_income_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Neg_Nil_income_Tot
+    title: "FEMALES_Negative_Nil_income_Total"
+    description: "Total|FEMALES"
+  - name: F_1_149_15_19_yrs
+    title: "FEMALES_1_149_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_1_149_20_24_yrs
+    title: "FEMALES_1_149_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_1_149_25_34_yrs
+    title: "FEMALES_1_149_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_1_149_35_44_yrs
+    title: "FEMALES_1_149_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_1_149_45_54_yrs
+    title: "FEMALES_1_149_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_1_149_55_64_yrs
+    title: "FEMALES_1_149_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_1_149_65_74_yrs
+    title: "FEMALES_1_149_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_1_149_75_84_yrs
+    title: "FEMALES_1_149_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_1_149_85ov
+    title: "FEMALES_1_149_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_1_149_Tot
+    title: "FEMALES_1_149_Total"
+    description: "Total|FEMALES"
+  - name: F_150_299_15_19_yrs
+    title: "FEMALES_150_299_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_150_299_20_24_yrs
+    title: "FEMALES_150_299_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_150_299_25_34_yrs
+    title: "FEMALES_150_299_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_150_299_35_44_yrs
+    title: "FEMALES_150_299_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_150_299_45_54_yrs
+    title: "FEMALES_150_299_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_150_299_55_64_yrs
+    title: "FEMALES_150_299_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_150_299_65_74_yrs
+    title: "FEMALES_150_299_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_150_299_75_84_yrs
+    title: "FEMALES_150_299_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_150_299_85ov
+    title: "FEMALES_150_299_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_150_299_Tot
+    title: "FEMALES_150_299_Total"
+    description: "Total|FEMALES"
+  - name: F_300_399_15_19_yrs
+    title: "FEMALES_300_399_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_300_399_20_24_yrs
+    title: "FEMALES_300_399_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_300_399_25_34_yrs
+    title: "FEMALES_300_399_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_300_399_35_44_yrs
+    title: "FEMALES_300_399_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_300_399_45_54_yrs
+    title: "FEMALES_300_399_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_300_399_55_64_yrs
+    title: "FEMALES_300_399_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_300_399_65_74_yrs
+    title: "FEMALES_300_399_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_300_399_75_84_yrs
+    title: "FEMALES_300_399_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_300_399_85ov
+    title: "FEMALES_300_399_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_300_399_Tot
+    title: "FEMALES_300_399_Total"
+    description: "Total|FEMALES"
+  - name: F_400_499_15_19_yrs
+    title: "FEMALES_400_499_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_400_499_20_24_yrs
+    title: "FEMALES_400_499_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_400_499_25_34_yrs
+    title: "FEMALES_400_499_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_400_499_35_44_yrs
+    title: "FEMALES_400_499_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_400_499_45_54_yrs
+    title: "FEMALES_400_499_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_400_499_55_64_yrs
+    title: "FEMALES_400_499_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_400_499_65_74_yrs
+    title: "FEMALES_400_499_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_400_499_75_84_yrs
+    title: "FEMALES_400_499_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_400_499_85ov
+    title: "FEMALES_400_499_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_400_499_Tot
+    title: "FEMALES_400_499_Total"
+    description: "Total|FEMALES"
+  - name: F_500_649_15_19_yrs
+    title: "FEMALES_500_649_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_500_649_20_24_yrs
+    title: "FEMALES_500_649_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_500_649_25_34_yrs
+    title: "FEMALES_500_649_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_500_649_35_44_yrs
+    title: "FEMALES_500_649_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_500_649_45_54_yrs
+    title: "FEMALES_500_649_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_500_649_55_64_yrs
+    title: "FEMALES_500_649_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_500_649_65_74_yrs
+    title: "FEMALES_500_649_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_500_649_75_84_yrs
+    title: "FEMALES_500_649_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_500_649_85ov
+    title: "FEMALES_500_649_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_500_649_Tot
+    title: "FEMALES_500_649_Total"
+    description: "Total|FEMALES"
+  - name: F_650_799_15_19_yrs
+    title: "FEMALES_650_799_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_650_799_20_24_yrs
+    title: "FEMALES_650_799_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_650_799_25_34_yrs
+    title: "FEMALES_650_799_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_650_799_35_44_yrs
+    title: "FEMALES_650_799_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_650_799_45_54_yrs
+    title: "FEMALES_650_799_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_650_799_55_64_yrs
+    title: "FEMALES_650_799_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_650_799_65_74_yrs
+    title: "FEMALES_650_799_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_650_799_75_84_yrs
+    title: "FEMALES_650_799_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_650_799_85ov
+    title: "FEMALES_650_799_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_650_799_Tot
+    title: "FEMALES_650_799_Total"
+    description: "Total|FEMALES"
+  - name: F_800_999_15_19_yrs
+    title: "FEMALES_800_999_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_800_999_20_24_yrs
+    title: "FEMALES_800_999_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_800_999_25_34_yrs
+    title: "FEMALES_800_999_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_800_999_35_44_yrs
+    title: "FEMALES_800_999_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_800_999_45_54_yrs
+    title: "FEMALES_800_999_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_800_999_55_64_yrs
+    title: "FEMALES_800_999_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_800_999_65_74_yrs
+    title: "FEMALES_800_999_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_800_999_75_84_yrs
+    title: "FEMALES_800_999_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_800_999_85ov
+    title: "FEMALES_800_999_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_800_999_Tot
+    title: "FEMALES_800_999_Total"
+    description: "Total|FEMALES"
+  - name: F_1000_1249_15_19_yrs
+    title: "FEMALES_1000_1249_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_1000_1249_20_24_yrs
+    title: "FEMALES_1000_1249_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_1000_1249_25_34_yrs
+    title: "FEMALES_1000_1249_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_1000_1249_35_44_yrs
+    title: "FEMALES_1000_1249_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_1000_1249_45_54_yrs
+    title: "FEMALES_1000_1249_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_1000_1249_55_64_yrs
+    title: "FEMALES_1000_1249_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_1000_1249_65_74_yrs
+    title: "FEMALES_1000_1249_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_1000_1249_75_84_yrs
+    title: "FEMALES_1000_1249_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_1000_1249_85ov
+    title: "FEMALES_1000_1249_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_1000_1249_Tot
+    title: "FEMALES_1000_1249_Total"
+    description: "Total|FEMALES"
+  - name: F_1250_1499_15_19_yrs
+    title: "FEMALES_1250_1499_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_1250_1499_20_24_yrs
+    title: "FEMALES_1250_1499_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_1250_1499_25_34_yrs
+    title: "FEMALES_1250_1499_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_1250_1499_35_44_yrs
+    title: "FEMALES_1250_1499_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_1250_1499_45_54_yrs
+    title: "FEMALES_1250_1499_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_1250_1499_55_64_yrs
+    title: "FEMALES_1250_1499_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_1250_1499_65_74_yrs
+    title: "FEMALES_1250_1499_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_1250_1499_75_84_yrs
+    title: "FEMALES_1250_1499_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_1250_1499_85ov
+    title: "FEMALES_1250_1499_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_1250_1499_Tot
+    title: "FEMALES_1250_1499_Total"
+    description: "Total|FEMALES"
+  - name: F_1500_1749_15_19_yrs
+    title: "FEMALES_1500_1749_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_1500_1749_20_24_yrs
+    title: "FEMALES_1500_1749_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_1500_1749_25_34_yrs
+    title: "FEMALES_1500_1749_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_1500_1749_35_44_yrs
+    title: "FEMALES_1500_1749_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_1500_1749_45_54_yrs
+    title: "FEMALES_1500_1749_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_1500_1749_55_64_yrs
+    title: "FEMALES_1500_1749_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_1500_1749_65_74_yrs
+    title: "FEMALES_1500_1749_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_1500_1749_75_84_yrs
+    title: "FEMALES_1500_1749_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_1500_1749_85ov
+    title: "FEMALES_1500_1749_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_1500_1749_Tot
+    title: "FEMALES_1500_1749_Total"
+    description: "Total|FEMALES"
+  - name: F_1750_1999_15_19_yrs
+    title: "FEMALES_1750_1999_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_1750_1999_20_24_yrs
+    title: "FEMALES_1750_1999_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_1750_1999_25_34_yrs
+    title: "FEMALES_1750_1999_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_1750_1999_35_44_yrs
+    title: "FEMALES_1750_1999_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_1750_1999_45_54_yrs
+    title: "FEMALES_1750_1999_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_1750_1999_55_64_yrs
+    title: "FEMALES_1750_1999_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_1750_1999_65_74_yrs
+    title: "FEMALES_1750_1999_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_1750_1999_75_84_yrs
+    title: "FEMALES_1750_1999_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_1750_1999_85ov
+    title: "FEMALES_1750_1999_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_1750_1999_Tot
+    title: "FEMALES_1750_1999_Total"
+    description: "Total|FEMALES"
+  - name: F_2000_2999_15_19_yrs
+    title: "FEMALES_2000_2999_more_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_2000_2999_20_24_yrs
+    title: "FEMALES_2000_2999_more_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_2000_2999_25_34_yrs
+    title: "FEMALES_2000_2999_more_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_2000_2999_35_44_yrs
+    title: "FEMALES_2000_2999_more_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_2000_2999_45_54_yrs
+    title: "FEMALES_2000_2999_more_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_2000_2999_55_64_yrs
+    title: "FEMALES_2000_2999_more_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_2000_2999_65_74_yrs
+    title: "FEMALES_2000_2999_more_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_2000_2999_75_84_yrs
+    title: "FEMALES_2000_2999_more_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_2000_2999_85ov
+    title: "FEMALES_2000_2999_more_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_2000_2999_Tot
+    title: "FEMALES_2000_2999_more_Total"
+    description: "Total|FEMALES"
+  - name: F_3000_3499_15_19_yrs
+    title: "FEMALES_3000_3499_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_3000_3499_20_24_yrs
+    title: "FEMALES_3000_3499_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_3000_3499_25_34_yrs
+    title: "FEMALES_3000_3499_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_3000_3499_35_44_yrs
+    title: "FEMALES_3000_3499_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_3000_3499_45_54_yrs
+    title: "FEMALES_3000_3499_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_3000_3499_55_64_yrs
+    title: "FEMALES_3000_3499_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_3000_3499_65_74_yrs
+    title: "FEMALES_3000_3499_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_3000_3499_75_84_yrs
+    title: "FEMALES_3000_3499_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_3000_3499_85ov
+    title: "FEMALES_3000_3499_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_3000_3499_Tot
+    title: "FEMALES_3000_3499_Total"
+    description: "Total|FEMALES"
+  - name: F_3500_more_15_19_yrs
+    title: "FEMALES_3500_or_more_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_3500_more_20_24_yrs
+    title: "FEMALES_3500_or_more_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_3500_more_25_34_yrs
+    title: "FEMALES_3500_or_more_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_3500_more_35_44_yrs
+    title: "FEMALES_3500_or_more_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_3500_more_45_54_yrs
+    title: "FEMALES_3500_or_more_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_3500_more_55_64_yrs
+    title: "FEMALES_3500_or_more_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_3500_more_65_74_yrs
+    title: "FEMALES_3500_or_more_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_3500_more_75_84_yrs
+    title: "FEMALES_3500_or_more_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_3500_more_85ov
+    title: "FEMALES_3500_or_more_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_3500_more_Tot
+    title: "FEMALES_3500_or_more_Total"
+    description: "Total|FEMALES"
+  - name: F_PI_NS_15_19_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_PI_NS_ns_20_24_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_PI_NS_ns_25_34_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_PI_NS_ns_35_44_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_PI_NS_ns_45_54_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_PI_NS_ns_55_64_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_PI_NS_ns_65_74_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_PI_NS_ns_75_84_yrs
+    title: "FEMALES_Personal_income_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_PI_NS_ns_85_yrs_ovr
+    title: "FEMALES_Personal_income_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_PI_NS_ns_Tot
+    title: "FEMALES_Personal_income_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_15_19_yrs
+    title: "FEMALES_Total_Age_15_19_years"
+    description: "Age: 15-19 years|FEMALES"
+  - name: F_Tot_20_24_yrs
+    title: "FEMALES_Total_Age_20_24_years"
+    description: "Age: 20-24 years|FEMALES"
+  - name: F_Tot_25_34_yrs
+    title: "FEMALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_35_44_yrs
+    title: "FEMALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_45_54_yrs
+    title: "FEMALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64_yrs
+    title: "FEMALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74_yrs
+    title: "FEMALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84_yrs
+    title: "FEMALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85ov
+    title: "FEMALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_Neg_Nil_income_15_19_yrs
+    title: "PERSONS_Negative_Nil_income_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_Neg_Nil_income_20_24_yrs
+    title: "PERSONS_Negative_Nil_income_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_Neg_Nil_income_25_34_yrs
+    title: "PERSONS_Negative_Nil_income_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Neg_Nil_income_35_44_yrs
+    title: "PERSONS_Negative_Nil_income_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Neg_Nil_income_45_54_yrs
+    title: "PERSONS_Negative_Nil_income_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Neg_Nil_income_55_64_yrs
+    title: "PERSONS_Negative_Nil_income_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Neg_Nil_income_65_74_yrs
+    title: "PERSONS_Negative_Nil_income_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Neg_Nil_income_75_84_yrs
+    title: "PERSONS_Negative_Nil_income_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Negtve_Nil_incme_85_yrs_ovr
+    title: "PERSONS_Negative_Nil_income_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Neg_Nil_income_Tot
+    title: "PERSONS_Negative_Nil_income_Total"
+    description: "Total|PERSONS"
+  - name: P_1_149_15_19_yrs
+    title: "PERSONS_1_149_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_1_149_20_24_yrs
+    title: "PERSONS_1_149_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_1_149_25_34_yrs
+    title: "PERSONS_1_149_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_1_149_35_44_yrs
+    title: "PERSONS_1_149_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_1_149_45_54_yrs
+    title: "PERSONS_1_149_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_1_149_55_64_yrs
+    title: "PERSONS_1_149_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_1_149_65_74_yrs
+    title: "PERSONS_1_149_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_1_149_75_84_yrs
+    title: "PERSONS_1_149_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_1_149_85ov
+    title: "PERSONS_1_149_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_1_149_Tot
+    title: "PERSONS_1_149_Total"
+    description: "Total|PERSONS"
+  - name: P_150_299_15_19_yrs
+    title: "PERSONS_150_299_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_150_299_20_24_yrs
+    title: "PERSONS_150_299_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_150_299_25_34_yrs
+    title: "PERSONS_150_299_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_150_299_35_44_yrs
+    title: "PERSONS_150_299_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_150_299_45_54_yrs
+    title: "PERSONS_150_299_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_150_299_55_64_yrs
+    title: "PERSONS_150_299_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_150_299_65_74_yrs
+    title: "PERSONS_150_299_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_150_299_75_84_yrs
+    title: "PERSONS_150_299_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_150_299_85ov
+    title: "PERSONS_150_299_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_150_299_Tot
+    title: "PERSONS_150_299_Total"
+    description: "Total|PERSONS"
+  - name: P_300_399_15_19_yrs
+    title: "PERSONS_300_399_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_300_399_20_24_yrs
+    title: "PERSONS_300_399_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_300_399_25_34_yrs
+    title: "PERSONS_300_399_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_300_399_35_44_yrs
+    title: "PERSONS_300_399_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_300_399_45_54_yrs
+    title: "PERSONS_300_399_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_300_399_55_64_yrs
+    title: "PERSONS_300_399_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_300_399_65_74_yrs
+    title: "PERSONS_300_399_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_300_399_75_84_yrs
+    title: "PERSONS_300_399_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_300_399_85ov
+    title: "PERSONS_300_399_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_300_399_Tot
+    title: "PERSONS_300_399_Total"
+    description: "Total|PERSONS"
+  - name: P_400_499_15_19_yrs
+    title: "PERSONS_400_499_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_400_499_20_24_yrs
+    title: "PERSONS_400_499_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_400_499_25_34_yrs
+    title: "PERSONS_400_499_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_400_499_35_44_yrs
+    title: "PERSONS_400_499_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_400_499_45_54_yrs
+    title: "PERSONS_400_499_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_400_499_55_64_yrs
+    title: "PERSONS_400_499_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_400_499_65_74_yrs
+    title: "PERSONS_400_499_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_400_499_75_84_yrs
+    title: "PERSONS_400_499_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_400_499_85ov
+    title: "PERSONS_400_499_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_400_499_Tot
+    title: "PERSONS_400_499_Total"
+    description: "Total|PERSONS"
+  - name: P_500_649_15_19_yrs
+    title: "PERSONS_500_649_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_500_649_20_24_yrs
+    title: "PERSONS_500_649_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_500_649_25_34_yrs
+    title: "PERSONS_500_649_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_500_649_35_44_yrs
+    title: "PERSONS_500_649_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_500_649_45_54_yrs
+    title: "PERSONS_500_649_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_500_649_55_64_yrs
+    title: "PERSONS_500_649_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_500_649_65_74_yrs
+    title: "PERSONS_500_649_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_500_649_75_84_yrs
+    title: "PERSONS_500_649_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_500_649_85ov
+    title: "PERSONS_500_649_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_500_649_Tot
+    title: "PERSONS_500_649_Total"
+    description: "Total|PERSONS"
+  - name: P_650_799_15_19_yrs
+    title: "PERSONS_650_799_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_650_799_20_24_yrs
+    title: "PERSONS_650_799_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_650_799_25_34_yrs
+    title: "PERSONS_650_799_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_650_799_35_44_yrs
+    title: "PERSONS_650_799_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_650_799_45_54_yrs
+    title: "PERSONS_650_799_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_650_799_55_64_yrs
+    title: "PERSONS_650_799_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_650_799_65_74_yrs
+    title: "PERSONS_650_799_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_650_799_75_84_yrs
+    title: "PERSONS_650_799_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_650_799_85ov
+    title: "PERSONS_650_799_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_650_799_Tot
+    title: "PERSONS_650_799_Total"
+    description: "Total|PERSONS"
+  - name: P_800_999_15_19_yrs
+    title: "PERSONS_800_999_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_800_999_20_24_yrs
+    title: "PERSONS_800_999_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_800_999_25_34_yrs
+    title: "PERSONS_800_999_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_800_999_35_44_yrs
+    title: "PERSONS_800_999_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_800_999_45_54_yrs
+    title: "PERSONS_800_999_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_800_999_55_64_yrs
+    title: "PERSONS_800_999_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_800_999_65_74_yrs
+    title: "PERSONS_800_999_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_800_999_75_84_yrs
+    title: "PERSONS_800_999_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_800_999_85ov
+    title: "PERSONS_800_999_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_800_999_Tot
+    title: "PERSONS_800_999_Total"
+    description: "Total|PERSONS"
+  - name: P_1000_1249_15_19_yrs
+    title: "PERSONS_1000_1249_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_1000_1249_20_24_yrs
+    title: "PERSONS_1000_1249_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_1000_1249_25_34_yrs
+    title: "PERSONS_1000_1249_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_1000_1249_35_44_yrs
+    title: "PERSONS_1000_1249_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_1000_1249_45_54_yrs
+    title: "PERSONS_1000_1249_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_1000_1249_55_64_yrs
+    title: "PERSONS_1000_1249_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_1000_1249_65_74_yrs
+    title: "PERSONS_1000_1249_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_1000_1249_75_84_yrs
+    title: "PERSONS_1000_1249_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_1000_1249_85ov
+    title: "PERSONS_1000_1249_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_1000_1249_Tot
+    title: "PERSONS_1000_1249_Total"
+    description: "Total|PERSONS"
+  - name: P_1250_1499_15_19_yrs
+    title: "PERSONS_1250_1499_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_1250_1499_20_24_yrs
+    title: "PERSONS_1250_1499_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_1250_1499_25_34_yrs
+    title: "PERSONS_1250_1499_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_1250_1499_35_44_yrs
+    title: "PERSONS_1250_1499_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_1250_1499_45_54_yrs
+    title: "PERSONS_1250_1499_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_1250_1499_55_64_yrs
+    title: "PERSONS_1250_1499_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_1250_1499_65_74_yrs
+    title: "PERSONS_1250_1499_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_1250_1499_75_84_yrs
+    title: "PERSONS_1250_1499_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_1250_1499_85ov
+    title: "PERSONS_1250_1499_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_1250_1499_Tot
+    title: "PERSONS_1250_1499_Total"
+    description: "Total|PERSONS"
+  - name: P_1500_1749_15_19_yrs
+    title: "PERSONS_1500_1749_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_1500_1749_20_24_yrs
+    title: "PERSONS_1500_1749_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_1500_1749_25_34_yrs
+    title: "PERSONS_1500_1749_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_1500_1749_35_44_yrs
+    title: "PERSONS_1500_1749_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_1500_1749_45_54_yrs
+    title: "PERSONS_1500_1749_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_1500_1749_55_64_yrs
+    title: "PERSONS_1500_1749_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_1500_1749_65_74_yrs
+    title: "PERSONS_1500_1749_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_1500_1749_75_84_yrs
+    title: "PERSONS_1500_1749_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_1500_1749_85ov
+    title: "PERSONS_1500_1749_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_1500_1749_Tot
+    title: "PERSONS_1500_1749_Total"
+    description: "Total|PERSONS"
+  - name: P_1750_1999_15_19_yrs
+    title: "PERSONS_1750_1999_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_1750_1999_20_24_yrs
+    title: "PERSONS_1750_1999_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_1750_1999_25_34_yrs
+    title: "PERSONS_1750_1999_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_1750_1999_35_44_yrs
+    title: "PERSONS_1750_1999_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_1750_1999_45_54_yrs
+    title: "PERSONS_1750_1999_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_1750_1999_55_64_yrs
+    title: "PERSONS_1750_1999_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_1750_1999_65_74_yrs
+    title: "PERSONS_1750_1999_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_1750_1999_75_84_yrs
+    title: "PERSONS_1750_1999_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_1750_1999_85ov
+    title: "PERSONS_1750_1999_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_1750_1999_Tot
+    title: "PERSONS_1750_1999_Total"
+    description: "Total|PERSONS"
+  - name: P_2000_2999_15_19_yrs
+    title: "PERSONS_2000_2999_more_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_2000_2999_20_24_yrs
+    title: "PERSONS_2000_2999_more_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_2000_2999_25_34_yrs
+    title: "PERSONS_2000_2999_more_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_2000_2999_35_44_yrs
+    title: "PERSONS_2000_2999_more_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_2000_2999_45_54_yrs
+    title: "PERSONS_2000_2999_more_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_2000_2999_55_64_yrs
+    title: "PERSONS_2000_2999_more_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_2000_2999_65_74_yrs
+    title: "PERSONS_2000_2999_more_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_2000_2999_75_84_yrs
+    title: "PERSONS_2000_2999_more_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_2000_2999_85ov
+    title: "PERSONS_2000_2999_more_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_2000_2999_Tot
+    title: "PERSONS_2000_2999_more_Total"
+    description: "Total|PERSONS"
+  - name: P_3000_3499_15_19_yrs
+    title: "PERSONS_3000_3499_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_3000_3499_20_24_yrs
+    title: "PERSONS_3000_3499_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_3000_3499_25_34_yrs
+    title: "PERSONS_3000_3499_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_3000_3499_35_44_yrs
+    title: "PERSONS_3000_3499_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_3000_3499_45_54_yrs
+    title: "PERSONS_3000_3499_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_3000_3499_55_64_yrs
+    title: "PERSONS_3000_3499_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_3000_3499_65_74_yrs
+    title: "PERSONS_3000_3499_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_3000_3499_75_84_yrs
+    title: "PERSONS_3000_3499_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_3000_3499_85ov
+    title: "PERSONS_3000_3499_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_3000_3499_Tot
+    title: "PERSONS_3000_3499_Total"
+    description: "Total|PERSONS"
+  - name: P_3500_more_15_19_yrs
+    title: "PERSONS_3500_or_more_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_3500_more_20_24_yrs
+    title: "PERSONS_3500_or_more_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_3500_more_25_34_yrs
+    title: "PERSONS_3500_or_more_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_3500_more_35_44_yrs
+    title: "PERSONS_3500_or_more_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_3500_more_45_54_yrs
+    title: "PERSONS_3500_or_more_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_3500_more_55_64_yrs
+    title: "PERSONS_3500_or_more_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_3500_more_65_74_yrs
+    title: "PERSONS_3500_or_more_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_3500_more_75_84_yrs
+    title: "PERSONS_3500_or_more_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_3500_more_85ov
+    title: "PERSONS_3500_or_more_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_3500_more_Tot
+    title: "PERSONS_3500_or_more_Total"
+    description: "Total|PERSONS"
+  - name: P_PI_NS_15_19_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_PI_NS_ns_20_24_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_PI_NS_ns_25_34_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_PI_NS_ns_35_44_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_PI_NS_ns_45_54_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_PI_NS_ns_55_64_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_PI_NS_ns_65_74_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_PI_NS_ns_75_84_yrs
+    title: "PERSONS_Personal_income_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_PI_NS_ns_85_yrs_ovr
+    title: "PERSONS_Personal_income_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_PI_NS_ns_Tot
+    title: "PERSONS_Personal_income_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_15_19_yrs
+    title: "PERSONS_Total_Age_15_19_years"
+    description: "Age: 15-19 years|PERSONS"
+  - name: P_Tot_20_24_yrs
+    title: "PERSONS_Total_Age_20_24_years"
+    description: "Age: 20-24 years|PERSONS"
+  - name: P_Tot_25_34_yrs
+    title: "PERSONS_Total_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_35_44_yrs
+    title: "PERSONS_Total_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_45_54_yrs
+    title: "PERSONS_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64_yrs
+    title: "PERSONS_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74_yrs
+    title: "PERSONS_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84_yrs
+    title: "PERSONS_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85ov
+    title: "PERSONS_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

@@ -1,0 +1,645 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G24 Unpaid Domestic Work: Number of Hours by Age by Sex"
+description: |-
+  G24 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19y_DUDW_LT_5_h
+    title: "MALES_15_19_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_15_19y_DUDW_5_14_h
+    title: "MALES_15_19_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_15_19y_DUDW_15_29_h
+    title: "MALES_15_19_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_15_19y_DUDW_30_h_mo
+    title: "MALES_15_19_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_15_19y_DNUDW
+    title: "MALES_15_19_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_15_19y_UDW_NS
+    title: "MALES_15_19_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_15_19y_Total
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24y_DUDW_LT_5_h
+    title: "MALES_20_24_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_20_24y_DUDW_5_14_h
+    title: "MALES_20_24_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_20_24y_DUDW_15_29_h
+    title: "MALES_20_24_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_20_24y_DUDW_30_h_mo
+    title: "MALES_20_24_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_20_24y_DNUDW
+    title: "MALES_20_24_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_20_24y_UDW_NS
+    title: "MALES_20_24_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_20_24y_Total
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34y_DUDW_LT_5_h
+    title: "MALES_25_34_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_25_34y_DUDW_5_14_h
+    title: "MALES_25_34_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_25_34y_DUDW_15_29_h
+    title: "MALES_25_34_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_25_34y_DUDW_30_h_mo
+    title: "MALES_25_34_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_25_34y_DNUDW
+    title: "MALES_25_34_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_25_34y_UDW_NS
+    title: "MALES_25_34_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_25_34y_Total
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44y_DUDW_LT_5_h
+    title: "MALES_35_44_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_35_44y_DUDW_5_14_h
+    title: "MALES_35_44_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_35_44y_DUDW_15_29_h
+    title: "MALES_35_44_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_35_44y_DUDW_30_h_mo
+    title: "MALES_35_44_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_35_44y_DNUDW
+    title: "MALES_35_44_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_35_44y_UDW_NS
+    title: "MALES_35_44_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_35_44y_Total
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54y_DUDW_LT_5_h
+    title: "MALES_45_54_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_45_54y_DUDW_5_14_h
+    title: "MALES_45_54_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_45_54y_DUDW_15_29_h
+    title: "MALES_45_54_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_45_54y_DUDW_30_h_mo
+    title: "MALES_45_54_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_45_54y_DNUDW
+    title: "MALES_45_54_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_45_54y_UDW_NS
+    title: "MALES_45_54_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_45_54y_Total
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64y_DUDW_LT_5_h
+    title: "MALES_55_64_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_55_64y_DUDW_5_14_h
+    title: "MALES_55_64_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_55_64y_DUDW_15_29_h
+    title: "MALES_55_64_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_55_64y_DUDW_30_h_mo
+    title: "MALES_55_64_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_55_64y_DNUDW
+    title: "MALES_55_64_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_55_64y_UDW_NS
+    title: "MALES_55_64_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_55_64y_Total
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74y_DUDW_LT_5_h
+    title: "MALES_65_74_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_65_74y_DUDW_5_14_h
+    title: "MALES_65_74_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_65_74y_DUDW_15_29_h
+    title: "MALES_65_74_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_65_74y_DUDW_30_h_mo
+    title: "MALES_65_74_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_65_74y_DNUDW
+    title: "MALES_65_74_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_65_74y_UDW_NS
+    title: "MALES_65_74_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_65_74y_Total
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84y_DUDW_LT_5_h
+    title: "MALES_75_84_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_75_84y_DUDW_5_14_h
+    title: "MALES_75_84_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_75_84y_DUDW_15_29_h
+    title: "MALES_75_84_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_75_84y_DUDW_30_h_mo
+    title: "MALES_75_84_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_75_84y_DNUDW
+    title: "MALES_75_84_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_75_84y_UDW_NS
+    title: "MALES_75_84_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_75_84y_Total
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85y_ov_DUDW_LT_5_h
+    title: "MALES_85_years_and_over_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_85y_ov_DUDW_5_14_h
+    title: "MALES_85_years_and_over_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_85y_ov_DUDW_15_29_h
+    title: "MALES_85_years_and_over_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_85y_ov_DUDW_30_h_mo
+    title: "MALES_85_years_and_over_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_85y_ov_DNUDW
+    title: "MALES_85_years_and_over_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_85y_ov_UDW_NS
+    title: "MALES_85_years_and_over_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_85y_ov_Total
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_DUDW_LT_5_h
+    title: "MALES_Total_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|MALES"
+  - name: M_Tot_DUDW_5_14_h
+    title: "MALES_Total_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|MALES"
+  - name: M_Tot_DUDW_15_29_h
+    title: "MALES_Total_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|MALES"
+  - name: M_Tot_DUDW_30_h_mo
+    title: "MALES_Total_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|MALES"
+  - name: M_Tot_DNUDW
+    title: "MALES_Total_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|MALES"
+  - name: M_Tot_UDW_NS
+    title: "MALES_Total_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|MALES"
+  - name: M_Tot_Total
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19y_DUDW_LT_5_h
+    title: "FEMALES_15_19_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_15_19y_DUDW_5_14_h
+    title: "FEMALES_15_19_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_15_19y_DUDW_15_29_h
+    title: "FEMALES_15_19_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_15_19y_DUDW_30_h_mo
+    title: "FEMALES_15_19_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_15_19y_DNUDW
+    title: "FEMALES_15_19_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_15_19y_UDW_NS
+    title: "FEMALES_15_19_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_15_19y_Total
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24y_DUDW_LT_5_h
+    title: "FEMALES_20_24_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_20_24y_DUDW_5_14_h
+    title: "FEMALES_20_24_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_20_24y_DUDW_15_29_h
+    title: "FEMALES_20_24_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_20_24y_DUDW_30_h_mo
+    title: "FEMALES_20_24_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_20_24y_DNUDW
+    title: "FEMALES_20_24_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_20_24y_UDW_NS
+    title: "FEMALES_20_24_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_20_24y_Total
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34y_DUDW_LT_5_h
+    title: "FEMALES_25_34_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_25_34y_DUDW_5_14_h
+    title: "FEMALES_25_34_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_25_34y_DUDW_15_29_h
+    title: "FEMALES_25_34_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_25_34y_DUDW_30_h_mo
+    title: "FEMALES_25_34_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_25_34y_DNUDW
+    title: "FEMALES_25_34_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_25_34y_UDW_NS
+    title: "FEMALES_25_34_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_25_34y_Total
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44y_DUDW_LT_5_h
+    title: "FEMALES_35_44_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_35_44y_DUDW_5_14_h
+    title: "FEMALES_35_44_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_35_44y_DUDW_15_29_h
+    title: "FEMALES_35_44_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_35_44y_DUDW_30_h_mo
+    title: "FEMALES_35_44_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_35_44y_DNUDW
+    title: "FEMALES_35_44_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_35_44y_UDW_NS
+    title: "FEMALES_35_44_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_35_44y_Total
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54y_DUDW_LT_5_h
+    title: "FEMALES_45_54_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_45_54y_DUDW_5_14_h
+    title: "FEMALES_45_54_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_45_54y_DUDW_15_29_h
+    title: "FEMALES_45_54_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_45_54y_DUDW_30_h_mo
+    title: "FEMALES_45_54_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_45_54y_DNUDW
+    title: "FEMALES_45_54_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_45_54y_UDW_NS
+    title: "FEMALES_45_54_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_45_54y_Total
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64y_DUDW_LT_5_h
+    title: "FEMALES_55_64_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_55_64y_DUDW_5_14_h
+    title: "FEMALES_55_64_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_55_64y_DUDW_15_29_h
+    title: "FEMALES_55_64_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_55_64y_DUDW_30_h_mo
+    title: "FEMALES_55_64_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_55_64y_DNUDW
+    title: "FEMALES_55_64_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_55_64y_UDW_NS
+    title: "FEMALES_55_64_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_55_64y_Total
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74y_DUDW_LT_5_h
+    title: "FEMALES_65_74_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_65_74y_DUDW_5_14_h
+    title: "FEMALES_65_74_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_65_74y_DUDW_15_29_h
+    title: "FEMALES_65_74_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_65_74y_DUDW_30_h_mo
+    title: "FEMALES_65_74_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_65_74y_DNUDW
+    title: "FEMALES_65_74_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_65_74y_UDW_NS
+    title: "FEMALES_65_74_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_65_74y_Total
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84y_DUDW_LT_5_h
+    title: "FEMALES_75_84_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_75_84y_DUDW_5_14_h
+    title: "FEMALES_75_84_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_75_84y_DUDW_15_29_h
+    title: "FEMALES_75_84_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_75_84y_DUDW_30_h_mo
+    title: "FEMALES_75_84_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_75_84y_DNUDW
+    title: "FEMALES_75_84_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_75_84y_UDW_NS
+    title: "FEMALES_75_84_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_75_84y_Total
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85y_ov_DUDW_LT_5_h
+    title: "FEMALES_85_years_and_over_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_85y_ov_DUDW_5_14_h
+    title: "FEMALES_85_years_and_over_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_85y_ov_DUDW_15_29_h
+    title: "FEMALES_85_years_and_over_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_85y_ov_DUDW_30_h_mo
+    title: "FEMALES_85_years_and_over_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_85y_ov_DNUDW
+    title: "FEMALES_85_years_and_over_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_85y_ov_UDW_NS
+    title: "FEMALES_85_years_and_over_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_85y_ov_Total
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_DUDW_LT_5_h
+    title: "FEMALES_Total_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|FEMALES"
+  - name: F_Tot_DUDW_5_14_h
+    title: "FEMALES_Total_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|FEMALES"
+  - name: F_Tot_DUDW_15_29_h
+    title: "FEMALES_Total_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|FEMALES"
+  - name: F_Tot_DUDW_30_h_mo
+    title: "FEMALES_Total_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|FEMALES"
+  - name: F_Tot_DNUDW
+    title: "FEMALES_Total_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|FEMALES"
+  - name: F_Tot_UDW_NS
+    title: "FEMALES_Total_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|FEMALES"
+  - name: F_Tot_Total
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19y_DUDW_LT_5_h
+    title: "PERSONS_15_19_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_15_19y_DUDW_5_14_h
+    title: "PERSONS_15_19_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_15_19y_DUDW_15_29_h
+    title: "PERSONS_15_19_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_15_19y_DUDW_30_h_mo
+    title: "PERSONS_15_19_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_15_19y_DNUDW
+    title: "PERSONS_15_19_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_15_19y_UDW_NS
+    title: "PERSONS_15_19_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_15_19y_Total
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24y_DUDW_LT_5_h
+    title: "PERSONS_20_24_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_20_24y_DUDW_5_14_h
+    title: "PERSONS_20_24_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_20_24y_DUDW_15_29_h
+    title: "PERSONS_20_24_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_20_24y_DUDW_30_h_mo
+    title: "PERSONS_20_24_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_20_24y_DNUDW
+    title: "PERSONS_20_24_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_20_24y_UDW_NS
+    title: "PERSONS_20_24_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_20_24y_Total
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34y_DUDW_LT_5_h
+    title: "PERSONS_25_34_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_25_34y_DUDW_5_14_h
+    title: "PERSONS_25_34_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_25_34y_DUDW_15_29_h
+    title: "PERSONS_25_34_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_25_34y_DUDW_30_h_mo
+    title: "PERSONS_25_34_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_25_34y_DNUDW
+    title: "PERSONS_25_34_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_25_34y_UDW_NS
+    title: "PERSONS_25_34_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_25_34y_Total
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44y_DUDW_LT_5_h
+    title: "PERSONS_35_44_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_35_44y_DUDW_5_14_h
+    title: "PERSONS_35_44_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_35_44y_DUDW_15_29_h
+    title: "PERSONS_35_44_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_35_44y_DUDW_30_h_mo
+    title: "PERSONS_35_44_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_35_44y_DNUDW
+    title: "PERSONS_35_44_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_35_44y_UDW_NS
+    title: "PERSONS_35_44_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_35_44y_Total
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54y_DUDW_LT_5_h
+    title: "PERSONS_45_54_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_45_54y_DUDW_5_14_h
+    title: "PERSONS_45_54_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_45_54y_DUDW_15_29_h
+    title: "PERSONS_45_54_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_45_54y_DUDW_30_h_mo
+    title: "PERSONS_45_54_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_45_54y_DNUDW
+    title: "PERSONS_45_54_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_45_54y_UDW_NS
+    title: "PERSONS_45_54_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_45_54y_Total
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64y_DUDW_LT_5_h
+    title: "PERSONS_55_64_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_55_64y_DUDW_5_14_h
+    title: "PERSONS_55_64_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_55_64y_DUDW_15_29_h
+    title: "PERSONS_55_64_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_55_64y_DUDW_30_h_mo
+    title: "PERSONS_55_64_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_55_64y_DNUDW
+    title: "PERSONS_55_64_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_55_64y_UDW_NS
+    title: "PERSONS_55_64_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_55_64y_Total
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74y_DUDW_LT_5_h
+    title: "PERSONS_65_74_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_65_74y_DUDW_5_14_h
+    title: "PERSONS_65_74_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_65_74y_DUDW_15_29_h
+    title: "PERSONS_65_74_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_65_74y_DUDW_30_h_mo
+    title: "PERSONS_65_74_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_65_74y_DNUDW
+    title: "PERSONS_65_74_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_65_74y_UDW_NS
+    title: "PERSONS_65_74_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_65_74y_Total
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84y_DUDW_LT_5_h
+    title: "PERSONS_75_84_years_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_75_84y_DUDW_5_14_h
+    title: "PERSONS_75_84_years_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_75_84y_DUDW_15_29_h
+    title: "PERSONS_75_84_years_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_75_84y_DUDW_30_h_mo
+    title: "PERSONS_75_84_years_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_75_84y_DNUDW
+    title: "PERSONS_75_84_years_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_75_84y_UDW_NS
+    title: "PERSONS_75_84_years_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_75_84y_Total
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85y_ov_DUDW_LT_5_h
+    title: "PERSONS_85_years_and_over_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_85y_ov_DUDW_5_14_h
+    title: "PERSONS_85_years_and_over_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_85y_ov_DUDW_15_29_h
+    title: "PERSONS_85_years_and_over_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_85y_ov_DUDW_30_h_mo
+    title: "PERSONS_85_years_and_over_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_85y_ov_DNUDW
+    title: "PERSONS_85_years_and_over_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_85y_ov_UDW_NS
+    title: "PERSONS_85_years_and_over_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_85y_ov_Total
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_DUDW_LT_5_h
+    title: "PERSONS_Total_Did_unpaid_domestic_work_Less_than_5_hours"
+    description: "Did unpaid domestic work: Less than 5 hours|PERSONS"
+  - name: P_Tot_DUDW_5_14_h
+    title: "PERSONS_Total_Did_unpaid_domestic_work_5_14_hours"
+    description: "Did unpaid domestic work: 5-14 hours|PERSONS"
+  - name: P_Tot_DUDW_15_29_h
+    title: "PERSONS_Total_Did_unpaid_domestic_work_15_29_hours"
+    description: "Did unpaid domestic work: 15-29 hours|PERSONS"
+  - name: P_Tot_DUDW_30_h_mo
+    title: "PERSONS_Total_Did_unpaid_domestic_work_30_hours_or_more"
+    description: "Did unpaid domestic work: 30 hours or more|PERSONS"
+  - name: P_Tot_DNUDW
+    title: "PERSONS_Total_Did_no_unpaid_domestic_work"
+    description: "Did no unpaid domestic work|PERSONS"
+  - name: P_Tot_UDW_NS
+    title: "PERSONS_Total_Unpaid_domestic_work_not_stated"
+    description: "Unpaid domestic work not stated|PERSONS"
+  - name: P_Tot_Total
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

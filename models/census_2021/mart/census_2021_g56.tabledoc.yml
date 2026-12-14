@@ -1,0 +1,645 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G56 Industry of Emplyment by Occupation"
+description: |-
+  G56 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Ag_For_Fish_OcMngr
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Ag_For_Fish_OcProf
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Ag_For_Fish_OcTechTrdW
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Ag_For_Fish_OcComPerS
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Ag_For_Fish_OcClericAdm
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Ag_For_Fish_OcSalesWk
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Ag_For_Fish_OcMacOp_Driv
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Ag_For_Fish_OcLab
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Ag_For_Fish_OcID_NS
+    title: "Agriculture_Forestry_and_Fishing_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Agri_for_fish_Tot
+    title: "Agriculture_Forestry_and_Fishing_Total"
+    description: "Total"
+  - name: Mining_OcMngr
+    title: "Mining_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Mining_OcProf
+    title: "Mining_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Mining_OcTechTrdW
+    title: "Mining_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Mining_OcComPerS
+    title: "Mining_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Mining_OcClericAdm
+    title: "Mining_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Mining_OcSalesWk
+    title: "Mining_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Mining_OcMacOp_Driv
+    title: "Mining_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Mining_OcLab
+    title: "Mining_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Mining_OcID_NS
+    title: "Mining_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Mining_Tot
+    title: "Mining_Total"
+    description: "Total"
+  - name: Manufact_OcMngr
+    title: "Manufacturing_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Manufact_OcProf
+    title: "Manufacturing_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Manufact_OcTechTrdW
+    title: "Manufacturing_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Manufact_OcComPerS
+    title: "Manufacturing_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Manufact_OcClericAdm
+    title: "Manufacturing_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Manufact_OcSalesWk
+    title: "Manufacturing_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Manufact_OcMacOp_Driv
+    title: "Manufacturing_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Manufact_OcLab
+    title: "Manufacturing_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Manufact_OcID_NS
+    title: "Manufacturing_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Manufacturing_Tot
+    title: "Manufacturing_Total"
+    description: "Total"
+  - name: El_Gas_W_W_OcMngr
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: El_Gas_W_W_OcProf
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: El_Gas_W_W_OcTechTrdW
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: El_Gas_W_W_OcComPerS
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: El_Gas_W_W_OcClericAdm
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: El_Gas_W_W_OcSalesWk
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: El_Gas_W_W_OcMacOp_Driv
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: El_Gas_W_W_OcLab
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: El_Gas_W_W_OcID_NS
+    title: "Electricity_Gas_Water_and_Waste_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: El_Gas_W_W_Tot
+    title: "Electricity_Gas_Water_and_Waste_Services_Total"
+    description: "Total"
+  - name: Construc_OcMngr
+    title: "Construction_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Construc_OcProf
+    title: "Construction_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Construc_OcTechTrdW
+    title: "Construction_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Construc_OcComPerS
+    title: "Construction_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Construc_OcClericAdm
+    title: "Construction_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Construc_OcSalesWk
+    title: "Construction_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Construc_OcMacOp_Driv
+    title: "Construction_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Construc_OcLab
+    title: "Construction_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Construc_OcID_NS
+    title: "Construction_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Construction_Tot
+    title: "Construction_Total"
+    description: "Total"
+  - name: WhlesaleTde_OcMngr
+    title: "Wholesale_Trade_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: WhlesaleTde_OcProf
+    title: "Wholesale_Trade_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: WhlesaleTde_OcTechTrdW
+    title: "Wholesale_Trade_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: WhlesaleTde_OcComPerS
+    title: "Wholesale_Trade_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: WhlesaleTde_OcClericAdm
+    title: "Wholesale_Trade_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: WhlesaleTde_OcSalesWk
+    title: "Wholesale_Trade_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: WhlesaleTde_OcMacOp_Driv
+    title: "Wholesale_Trade_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: WhlesaleTde_OcLab
+    title: "Wholesale_Trade_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: WhlesaleTde_OcID_NS
+    title: "Wholesale_Trade_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: WhlesaleTde_Tot
+    title: "Wholesale_Trade_Total"
+    description: "Total"
+  - name: RetTde_OcMngr
+    title: "Retail_Trade_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: RetTde_OcProf
+    title: "Retail_Trade_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: RetTde_OcTechTrdW
+    title: "Retail_Trade_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: RetTde_OcComPerS
+    title: "Retail_Trade_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: RetTde_OcClericAdm
+    title: "Retail_Trade_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: RetTde_OcSalesWk
+    title: "Retail_Trade_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: RetTde_OcMacOp_Driv
+    title: "Retail_Trade_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: RetTde_OcLab
+    title: "Retail_Trade_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: RetTde_OcID_NS
+    title: "Retail_Trade_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: RetTde_Tot
+    title: "Retail_Trade_Total"
+    description: "Total"
+  - name: Acom_food_OcMngr
+    title: "Accommodation_and_Food_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Acom_food_OcProf
+    title: "Accommodation_and_Food_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Acom_food_OcTechTrdW
+    title: "Accommodation_and_Food_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Acom_food_OcComPerS
+    title: "Accommodation_and_Food_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Acom_food_OcClericAdm
+    title: "Accommodation_and_Food_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Acom_food_OcSalesWk
+    title: "Accommodation_and_Food_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Acom_food_OcMacOp_Driv
+    title: "Accommodation_and_Food_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Acom_food_OcLab
+    title: "Accommodation_and_Food_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Acom_food_OcID_NS
+    title: "Accommodation_and_Food_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Acom_food_scs_Tot
+    title: "Accommodation_and_Food_Services_Total"
+    description: "Total"
+  - name: Trans_po_wh_OcMngr
+    title: "Transport_Postal_and_Warehousing_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Trans_po_wh_OcProf
+    title: "Transport_Postal_and_Warehousing_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Trans_po_wh_OcTechTrdW
+    title: "Transport_Postal_and_Warehousing_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Trans_po_wh_OcComPerS
+    title: "Transport_Postal_and_Warehousing_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Trans_po_wh_OcClericAdm
+    title: "Transport_Postal_and_Warehousing_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Trans_po_wh_OcSalesWk
+    title: "Transport_Postal_and_Warehousing_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Trans_po_wh_OcMacOp_Driv
+    title: "Transport_Postal_and_Warehousing_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Trans_po_wh_OcLab
+    title: "Transport_Postal_and_Warehousing_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Trans_po_wh_OcID_NS
+    title: "Transport_Postal_and_Warehousing_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Trans_po_wh_Tot
+    title: "Transport_Postal_and_Warehousing_Total"
+    description: "Total"
+  - name: Infon_med_tel_OcMngr
+    title: "Information_Media_and_Telecommunications_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Infon_med_tel_OcProf
+    title: "Information_Media_and_Telecommunications_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Infon_med_tel_OcTechTrdW
+    title: "Information_Media_and_Telecommunications_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Infon_med_tel_OcComPerS
+    title: "Information_Media_and_Telecommunications_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Infon_med_tel_OcClericAdm
+    title: "Information_Media_and_Telecommunications_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Infon_med_tel_OcSalesWk
+    title: "Information_Media_and_Telecommunications_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Infon_med_tel_OcMacOp_Driv
+    title: "Information_Media_and_Telecommunications_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Infon_med_tel_OcLab
+    title: "Information_Media_and_Telecommunications_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Infon_med_tel_OcID_NS
+    title: "Information_Media_and_Telecommunications_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Infon_med_tel_Tot
+    title: "Information_Media_and_Telecommunications_Total"
+    description: "Total"
+  - name: Fin_and_ins_s_OcMngr
+    title: "Financial_and_Insurance_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Fin_and_ins_s_OcProf
+    title: "Financial_and_Insurance_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Fin_and_ins_s_OcTechTrdW
+    title: "Financial_and_Insurance_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Fin_and_ins_s_OcComPerS
+    title: "Financial_and_Insurance_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Fin_and_ins_s_OcClericAdm
+    title: "Financial_and_Insurance_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Fin_and_ins_s_OcSalesWk
+    title: "Financial_and_Insurance_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Fin_and_ins_s_OcMacOp_Driv
+    title: "Financial_and_Insurance_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Fin_and_ins_s_OcLab
+    title: "Financial_and_Insurance_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Fin_and_ins_s_OcID_NS
+    title: "Financial_and_Insurance_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Fin_and_ins_s_Tot
+    title: "Financial_and_Insurance_Services_Total"
+    description: "Total"
+  - name: Rent_hi_re_es_OcMngr
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Rent_hi_re_es_OcProf
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Rent_hi_re_es_OcTechTrdW
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Rent_hi_re_es_OcComPerS
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Rent_hi_re_es_OcClericAdm
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Rent_hi_re_es_OcSalesWk
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Rent_hi_re_es_OcMacOp_Driv
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Rent_hi_re_es_OcLab
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Rent_hi_re_es_OcID_NS
+    title: "Rental_Hiring_and_Real_Estate_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Rent_hi_re_es_Tot
+    title: "Rental_Hiring_and_Real_Estate_Services_Total"
+    description: "Total"
+  - name: Prof_sci_tec_OcMngr
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Prof_sci_tec_OcProf
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Prof_sci_tec_OcTechTrdW
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Prof_sci_tec_OcComPerS
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Prof_sci_tec_OcClericAdm
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Prof_sci_tec_OcSalesWk
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Prof_sci_tec_OcMacOp_Driv
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Prof_sci_tec_OcLab
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Prof_sci_tec_OcID_NS
+    title: "Professional_Scientific_and_Technical_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Prof_sci_tec_Tot
+    title: "Professional_Scientific_and_Technical_Services_Total"
+    description: "Total"
+  - name: Admin_sup_s_OcMngr
+    title: "Administrative_and_Support_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Admin_sup_s_OcProf
+    title: "Administrative_and_Support_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Admin_sup_s_OcTechTrdW
+    title: "Administrative_and_Support_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Admin_sup_s_OcComPerS
+    title: "Administrative_and_Support_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Admin_sup_s_OcClericAdm
+    title: "Administrative_and_Support_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Admin_sup_s_OcSalesWk
+    title: "Administrative_and_Support_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Admin_sup_s_OcMacOp_Driv
+    title: "Administrative_and_Support_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Admin_sup_s_OcLab
+    title: "Administrative_and_Support_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Admin_sup_s_OcID_NS
+    title: "Administrative_and_Support_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Admin_sup_s_Tot
+    title: "Administrative_and_Support_Services_Total"
+    description: "Total"
+  - name: Pub_adm_sfty_OcMngr
+    title: "Public_Administration_and_Safety_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Pub_adm_sfty_OcProf
+    title: "Public_Administration_and_Safety_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Pub_adm_sfty_OcTechTrdW
+    title: "Public_Administration_and_Safety_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Pub_adm_sfty_OcComPerS
+    title: "Public_Administration_and_Safety_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Pub_adm_sfty_OcClericAdm
+    title: "Public_Administration_and_Safety_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Pub_adm_sfty_OcSalesWk
+    title: "Public_Administration_and_Safety_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Pub_adm_sfty_OcMacOp_Driv
+    title: "Public_Administration_and_Safety_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Pub_adm_sfty_OcLab
+    title: "Public_Administration_and_Safety_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Pub_adm_sfty_OcID_NS
+    title: "Public_Administration_and_Safety_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Pub_adm_sfty_Tot
+    title: "Public_Administration_and_Safety_Total"
+    description: "Total"
+  - name: Educ_training_OcMngr
+    title: "Education_and_Training_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Educ_training_OcProf
+    title: "Education_and_Training_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Educ_training_OcTechTrdW
+    title: "Education_and_Training_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Educ_training_OcComPerS
+    title: "Education_and_Training_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Educ_training_OcClericAdm
+    title: "Education_and_Training_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Educ_training_OcSalesWk
+    title: "Education_and_Training_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Educ_training_OcMacOp_Driv
+    title: "Education_and_Training_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Educ_training_OcLab
+    title: "Education_and_Training_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Educ_training_OcID_NS
+    title: "Education_and_Training_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Educ_training_Tot
+    title: "Education_and_Training_Total"
+    description: "Total"
+  - name: Hlth_care_soc_OcMngr
+    title: "Health_Care_and_Social_Assistance_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Hlth_care_soc_OcProf
+    title: "Health_Care_and_Social_Assistance_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Hlth_care_soc_OcTechTrdW
+    title: "Health_Care_and_Social_Assistance_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Hlth_care_soc_OcComPerS
+    title: "Health_Care_and_Social_Assistance_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Hlth_care_soc_OcClericAdm
+    title: "Health_Care_and_Social_Assistance_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Hlth_care_soc_OcSalesWk
+    title: "Health_Care_and_Social_Assistance_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Hlth_care_soc_OcMacOp_Driv
+    title: "Health_Care_and_Social_Assistance_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Hlth_care_soc_OcLab
+    title: "Health_Care_and_Social_Assistance_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Hlth_care_soc_OcID_NS
+    title: "Health_Care_and_Social_Assistance_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Hlth_care_soc_Tot
+    title: "Health_Care_and_Social_Assistance_Total"
+    description: "Total"
+  - name: ArtRecreatOcMngr
+    title: "Arts_and_Recreation_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: ArtRecreatOcProf
+    title: "Arts_and_Recreation_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: ArtRecreatOcTechTrdW
+    title: "Arts_and_Recreation_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: ArtRecreatOcComPerS
+    title: "Arts_and_Recreation_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: ArtRecreatOcClericAdm
+    title: "Arts_and_Recreation_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: ArtRecreatOcSalesWk
+    title: "Arts_and_Recreation_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: ArtRecreatOcMacOp_Driv
+    title: "Arts_and_Recreation_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: ArtRecreatOcLab
+    title: "Arts_and_Recreation_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: ArtRecreatOcID_NS
+    title: "Arts_and_Recreation_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: ArtRecreatTot
+    title: "Arts_and_Recreation_Services_Total"
+    description: "Total"
+  - name: Other_scs_OcMngr
+    title: "Other_Services_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Other_scs_OcProf
+    title: "Other_Services_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Other_scs_OcTechTrdW
+    title: "Other_Services_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Other_scs_OcCom_PS_W
+    title: "Other_Services_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Other_scs_OcClericAdmin
+    title: "Other_Services_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Other_scs_OcSalesWk
+    title: "Other_Services_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Other_scs_OcMacOp_Driv
+    title: "Other_Services_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Other_scs_OcLab
+    title: "Other_Services_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Other_scs_OcID_NS
+    title: "Other_Services_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Other_scs_Tot
+    title: "Other_Services_Total"
+    description: "Total"
+  - name: ID_NS_OcMngr
+    title: "Inadequately_described_Not_stated_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: ID_NS_OcProf
+    title: "Inadequately_described_Not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: ID_NS_OcTechTrdW
+    title: "Inadequately_described_Not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: ID_NS_OcComPerS
+    title: "Inadequately_described_Not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: ID_NS_OcClericAdm
+    title: "Inadequately_described_Not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: ID_NS_OcSalesWk
+    title: "Inadequately_described_Not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: ID_NS_OcMacOp_Driv
+    title: "Inadequately_described_Not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: ID_NS_OcLab
+    title: "Inadequately_described_Not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: ID_NS_OcID_NS
+    title: "Inadequately_described_Not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: ID_NS_Tot
+    title: "Inadequately_described_Not_stated_Total"
+    description: "Total"
+  - name: Tot_OcMngr
+    title: "Total_Occupation_Managers"
+    description: "Occupation: Managers"
+  - name: Tot_OcProf
+    title: "Total_Occupation_Professionals"
+    description: "Occupation: Professionals"
+  - name: Tot_OcTechTrdW
+    title: "Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers"
+  - name: Tot_OcComPerS
+    title: "Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers"
+  - name: Tot_OcClericAdm
+    title: "Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers"
+  - name: Tot_OcSalesWk
+    title: "Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers"
+  - name: Tot_OcMacOp_Driv
+    title: "Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers"
+  - name: Tot_OcLab
+    title: "Total_Occupation_Labourers"
+    description: "Occupation: Labourers"
+  - name: Tot_OcID_NS
+    title: "Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: inadequately described/ Not stated"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

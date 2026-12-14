@@ -1,0 +1,1275 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G19 Type of Long-Term Health Condition by Age by Sex"
+description: |-
+  G19 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_Arthritis_0_14
+    title: "MALES_Arthritis_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Arthritis_15_24
+    title: "MALES_Arthritis_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Arthritis_25_34
+    title: "MALES_Arthritis_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Arthritis_35_44
+    title: "MALES_Arthritis_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Arthritis_45_54
+    title: "MALES_Arthritis_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Arthritis_55_64
+    title: "MALES_Arthritis_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Arthritis_65_74
+    title: "MALES_Arthritis_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Arthritis_75_84
+    title: "MALES_Arthritis_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Arthritis_85_over
+    title: "MALES_Arthritis_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Arthritis_Tot
+    title: "MALES_Arthritis_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Asthma_0_14
+    title: "MALES_Asthma_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Asthma_15_24
+    title: "MALES_Asthma_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Asthma_25_34
+    title: "MALES_Asthma_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Asthma_35_44
+    title: "MALES_Asthma_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Asthma_45_54
+    title: "MALES_Asthma_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Asthma_55_64
+    title: "MALES_Asthma_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Asthma_65_74
+    title: "MALES_Asthma_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Asthma_75_84
+    title: "MALES_Asthma_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Asthma_85_over
+    title: "MALES_Asthma_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Asthma_Tot
+    title: "MALES_Asthma_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Cancer_0_14
+    title: "MALES_Cancer_including_remission_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Cancer_15_24
+    title: "MALES_Cancer_including_remission_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cancer_25_34
+    title: "MALES_Cancer_including_remission_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Cancer_35_44
+    title: "MALES_Cancer_including_remission_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Cancer_45_54
+    title: "MALES_Cancer_including_remission_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cancer_55_64
+    title: "MALES_Cancer_including_remission_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cancer_65_74
+    title: "MALES_Cancer_including_remission_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cancer_75_84
+    title: "MALES_Cancer_including_remission_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cancer_85_over
+    title: "MALES_Cancer_including_remission_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cancer_Tot
+    title: "MALES_Cancer_including_remission_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Dementia_0_14
+    title: "MALES_Dementia_including_Alzheimers_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Dementia_15_24
+    title: "MALES_Dementia_including_Alzheimers_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Dementia_25_34
+    title: "MALES_Dementia_including_Alzheimers_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Dementia_35_44
+    title: "MALES_Dementia_including_Alzheimers_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Dementia_45_54
+    title: "MALES_Dementia_including_Alzheimers_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Dementia_55_64
+    title: "MALES_Dementia_including_Alzheimers_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Dementia_65_74
+    title: "MALES_Dementia_including_Alzheimers_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Dementia_75_84
+    title: "MALES_Dementia_including_Alzheimers_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Dementia_85_over
+    title: "MALES_Dementia_including_Alzheimers_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Dementia_Tot
+    title: "MALES_Dementia_including_Alzheimers_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Diabetes_0_14
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Diabetes_15_24
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Diabetes_25_34
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Diabetes_35_44
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Diabetes_45_54
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Diabetes_55_64
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Diabetes_65_74
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Diabetes_75_84
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Diabetes_85_over
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Diabetes_Tot
+    title: "MALES_Diabetes_excluding_gestational_diabetes_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Heart_disease_0_14
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Heart_disease_15_24
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Heart_disease_25_34
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Heart_disease_35_44
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Heart_disease_45_54
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Heart_disease_55_64
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Heart_disease_65_74
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Heart_disease_75_84
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Heart_disease_85_over
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Heart_disease_Tot
+    title: "MALES_Heart_disease_including_heart_attack_or_angina_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Kidney_disease_0_14
+    title: "MALES_Kidney_disease_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Kidney_disease_15_24
+    title: "MALES_Kidney_disease_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Kidney_disease_25_34
+    title: "MALES_Kidney_disease_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Kidney_disease_35_44
+    title: "MALES_Kidney_disease_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Kidney_disease_45_54
+    title: "MALES_Kidney_disease_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Kidney_disease_55_64
+    title: "MALES_Kidney_disease_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Kidney_disease_65_74
+    title: "MALES_Kidney_disease_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Kidney_disease_75_84
+    title: "MALES_Kidney_disease_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Kidney_disease_85_over
+    title: "MALES_Kidney_disease_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Kidney_disease_Tot
+    title: "MALES_Kidney_disease_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Lung_cond_0_14
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Lung_cond_15_24
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Lung_cond_25_34
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Lung_cond_35_44
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Lung_cond_45_54
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Lung_cond_55_64
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Lung_cond_65_74
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Lung_cond_75_84
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Lung_cond_85_over
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Lung_cond_Tot
+    title: "MALES_Lung_condition_including_COPD_or_emphysema_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Mental_health_cond_0_14
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Mental_health_cond_15_24
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Mental_health_cond_25_34
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Mental_health_cond_35_44
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Mental_health_cond_45_54
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Mental_health_cond_55_64
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Mental_health_cond_65_74
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Mental_health_cond_75_84
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Mental_health_cond_85_over
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Mental_health_cond_Tot
+    title: "MALES_Mental_health_condition_including_depression_or_anxiety_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Stroke_0_14
+    title: "MALES_Stroke_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Stroke_15_24
+    title: "MALES_Stroke_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Stroke_25_34
+    title: "MALES_Stroke_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Stroke_35_44
+    title: "MALES_Stroke_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Stroke_45_54
+    title: "MALES_Stroke_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Stroke_55_64
+    title: "MALES_Stroke_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Stroke_65_74
+    title: "MALES_Stroke_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Stroke_75_84
+    title: "MALES_Stroke_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Stroke_85_over
+    title: "MALES_Stroke_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Stroke_Tot
+    title: "MALES_Stroke_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Other_0_14
+    title: "MALES_Any_other_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Other_15_24
+    title: "MALES_Any_other_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Other_25_34
+    title: "MALES_Any_other_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Other_35_44
+    title: "MALES_Any_other_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Other_45_54
+    title: "MALES_Any_other_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Other_55_64
+    title: "MALES_Any_other_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Other_65_74
+    title: "MALES_Any_other_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Other_75_84
+    title: "MALES_Any_other_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Other_85_over
+    title: "MALES_Any_other_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Other_Tot
+    title: "MALES_Any_other_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_None_0_14
+    title: "MALES_No_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_None_15_24
+    title: "MALES_No_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_None_25_34
+    title: "MALES_No_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_None_35_44
+    title: "MALES_No_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_None_45_54
+    title: "MALES_No_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_None_55_64
+    title: "MALES_No_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_None_65_74
+    title: "MALES_No_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_None_75_84
+    title: "MALES_No_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_None_85_over
+    title: "MALES_No_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_None_Tot
+    title: "MALES_No_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_NS_0_14
+    title: "MALES_Not_stated_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_NS_15_24
+    title: "MALES_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_NS_25_34
+    title: "MALES_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_NS_35_44
+    title: "MALES_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_NS_45_54
+    title: "MALES_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_NS_55_64
+    title: "MALES_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_NS_65_74
+    title: "MALES_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_NS_75_84
+    title: "MALES_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_NS_85_over
+    title: "MALES_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_NS_Tot
+    title: "MALES_Not_stated_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: M_Tot_0_14
+    title: "MALES_Total_males_Age_0_14_years"
+    description: "Age: 0-14 years|MALES"
+  - name: M_Tot_15_24
+    title: "MALES_Total_males_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_25_34
+    title: "MALES_Total_males_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_35_44
+    title: "MALES_Total_males_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_45_54
+    title: "MALES_Total_males_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64
+    title: "MALES_Total_males_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74
+    title: "MALES_Total_males_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84
+    title: "MALES_Total_males_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85_over
+    title: "MALES_Total_males_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_males_Age_Total_responses"
+    description: "Age: Total responses|MALES"
+  - name: F_Arthritis_0_14
+    title: "FEMALES_Arthritis_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Arthritis_15_24
+    title: "FEMALES_Arthritis_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Arthritis_25_34
+    title: "FEMALES_Arthritis_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Arthritis_35_44
+    title: "FEMALES_Arthritis_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Arthritis_45_54
+    title: "FEMALES_Arthritis_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Arthritis_55_64
+    title: "FEMALES_Arthritis_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Arthritis_65_74
+    title: "FEMALES_Arthritis_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Arthritis_75_84
+    title: "FEMALES_Arthritis_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Arthritis_85_over
+    title: "FEMALES_Arthritis_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Arthritis_Tot
+    title: "FEMALES_Arthritis_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Asthma_0_14
+    title: "FEMALES_Asthma_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Asthma_15_24
+    title: "FEMALES_Asthma_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Asthma_25_34
+    title: "FEMALES_Asthma_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Asthma_35_44
+    title: "FEMALES_Asthma_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Asthma_45_54
+    title: "FEMALES_Asthma_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Asthma_55_64
+    title: "FEMALES_Asthma_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Asthma_65_74
+    title: "FEMALES_Asthma_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Asthma_75_84
+    title: "FEMALES_Asthma_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Asthma_85_over
+    title: "FEMALES_Asthma_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Asthma_Tot
+    title: "FEMALES_Asthma_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Cancer_0_14
+    title: "FEMALES_Cancer_including_remission_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Cancer_15_24
+    title: "FEMALES_Cancer_including_remission_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cancer_25_34
+    title: "FEMALES_Cancer_including_remission_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Cancer_35_44
+    title: "FEMALES_Cancer_including_remission_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Cancer_45_54
+    title: "FEMALES_Cancer_including_remission_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cancer_55_64
+    title: "FEMALES_Cancer_including_remission_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cancer_65_74
+    title: "FEMALES_Cancer_including_remission_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cancer_75_84
+    title: "FEMALES_Cancer_including_remission_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cancer_85_over
+    title: "FEMALES_Cancer_including_remission_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cancer_Tot
+    title: "FEMALES_Cancer_including_remission_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Dementia_0_14
+    title: "FEMALES_Dementia_including_Alzheimers_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Dementia_15_24
+    title: "FEMALES_Dementia_including_Alzheimers_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Dementia_25_34
+    title: "FEMALES_Dementia_including_Alzheimers_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Dementia_35_44
+    title: "FEMALES_Dementia_including_Alzheimers_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Dementia_45_54
+    title: "FEMALES_Dementia_including_Alzheimers_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Dementia_55_64
+    title: "FEMALES_Dementia_including_Alzheimers_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Dementia_65_74
+    title: "FEMALES_Dementia_including_Alzheimers_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Dementia_75_84
+    title: "FEMALES_Dementia_including_Alzheimers_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Dementia_85_over
+    title: "FEMALES_Dementia_including_Alzheimers_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Dementia_Tot
+    title: "FEMALES_Dementia_including_Alzheimers_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Diabetes_0_14
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Diabetes_15_24
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Diabetes_25_34
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Diabetes_35_44
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Diabetes_45_54
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Diabetes_55_64
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Diabetes_65_74
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Diabetes_75_84
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Diabetes_85_over
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Diabetes_Tot
+    title: "FEMALES_Diabetes_excluding_gestational_diabetes_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Heart_disease_0_14
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Heart_disease_15_24
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Heart_disease_25_34
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Heart_disease_35_44
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Heart_disease_45_54
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Heart_disease_55_64
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Heart_disease_65_74
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Heart_disease_75_84
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Heart_disease_85_over
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Heart_disease_Tot
+    title: "FEMALES_Heart_disease_including_heart_attack_or_angina_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Kidney_disease_0_14
+    title: "FEMALES_Kidney_disease_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Kidney_disease_15_24
+    title: "FEMALES_Kidney_disease_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Kidney_disease_25_34
+    title: "FEMALES_Kidney_disease_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Kidney_disease_35_44
+    title: "FEMALES_Kidney_disease_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Kidney_disease_45_54
+    title: "FEMALES_Kidney_disease_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Kidney_disease_55_64
+    title: "FEMALES_Kidney_disease_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Kidney_disease_65_74
+    title: "FEMALES_Kidney_disease_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Kidney_disease_75_84
+    title: "FEMALES_Kidney_disease_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Kidney_disease_85_over
+    title: "FEMALES_Kidney_disease_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Kidney_disease_Tot
+    title: "FEMALES_Kidney_disease_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Lung_cond_0_14
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Lung_cond_15_24
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Lung_cond_25_34
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Lung_cond_35_44
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Lung_cond_45_54
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Lung_cond_55_64
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Lung_cond_65_74
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Lung_cond_75_84
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Lung_cond_85_over
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Lung_cond_Tot
+    title: "FEMALES_Lung_condition_including_COPD_or_emphysema_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Mental_health_cond_0_14
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Mental_health_cond_15_24
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Mental_health_cond_25_34
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Mental_health_cond_35_44
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Mental_health_cond_45_54
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Mental_health_cond_55_64
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Mental_health_cond_65_74
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Mental_health_cond_75_84
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Mental_health_cond_85_over
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Mental_health_cond_Tot
+    title: "FEMALES_Mental_health_condition_including_depression_or_anxiety_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Stroke_0_14
+    title: "FEMALES_Stroke_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Stroke_15_24
+    title: "FEMALES_Stroke_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Stroke_25_34
+    title: "FEMALES_Stroke_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Stroke_35_44
+    title: "FEMALES_Stroke_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Stroke_45_54
+    title: "FEMALES_Stroke_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Stroke_55_64
+    title: "FEMALES_Stroke_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Stroke_65_74
+    title: "FEMALES_Stroke_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Stroke_75_84
+    title: "FEMALES_Stroke_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Stroke_85_over
+    title: "FEMALES_Stroke_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Stroke_Tot
+    title: "FEMALES_Stroke_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Other_0_14
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Other_15_24
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Other_25_34
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Other_35_44
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Other_45_54
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Other_55_64
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Other_65_74
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Other_75_84
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Other_85_over
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Other_Tot
+    title: "FEMALES_Any_other_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_None_0_14
+    title: "FEMALES_No_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_None_15_24
+    title: "FEMALES_No_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_None_25_34
+    title: "FEMALES_No_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_None_35_44
+    title: "FEMALES_No_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_None_45_54
+    title: "FEMALES_No_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_None_55_64
+    title: "FEMALES_No_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_None_65_74
+    title: "FEMALES_No_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_None_75_84
+    title: "FEMALES_No_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_None_85_over
+    title: "FEMALES_No_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_None_Tot
+    title: "FEMALES_No_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_NS_0_14
+    title: "FEMALES_Not_stated_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_NS_15_24
+    title: "FEMALES_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_NS_25_34
+    title: "FEMALES_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_NS_35_44
+    title: "FEMALES_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_NS_45_54
+    title: "FEMALES_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_NS_55_64
+    title: "FEMALES_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_NS_65_74
+    title: "FEMALES_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_NS_75_84
+    title: "FEMALES_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_NS_85_over
+    title: "FEMALES_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_NS_Tot
+    title: "FEMALES_Not_stated_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: F_Tot_0_14
+    title: "FEMALES_Total_females_Age_0_14_years"
+    description: "Age: 0-14 years|FEMALES"
+  - name: F_Tot_15_24
+    title: "FEMALES_Total_females_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_25_34
+    title: "FEMALES_Total_females_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_35_44
+    title: "FEMALES_Total_females_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_45_54
+    title: "FEMALES_Total_females_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64
+    title: "FEMALES_Total_females_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74
+    title: "FEMALES_Total_females_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84
+    title: "FEMALES_Total_females_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85_over
+    title: "FEMALES_Total_females_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_females_Age_Total_responses"
+    description: "Age: Total responses|FEMALES"
+  - name: P_Arthritis_0_14
+    title: "PERSONS_Arthritis_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Arthritis_15_24
+    title: "PERSONS_Arthritis_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Arthritis_25_34
+    title: "PERSONS_Arthritis_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Arthritis_35_44
+    title: "PERSONS_Arthritis_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Arthritis_45_54
+    title: "PERSONS_Arthritis_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Arthritis_55_64
+    title: "PERSONS_Arthritis_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Arthritis_65_74
+    title: "PERSONS_Arthritis_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Arthritis_75_84
+    title: "PERSONS_Arthritis_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Arthritis_85_over
+    title: "PERSONS_Arthritis_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Arthritis_Tot
+    title: "PERSONS_Arthritis_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Asthma_0_14
+    title: "PERSONS_Asthma_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Asthma_15_24
+    title: "PERSONS_Asthma_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Asthma_25_34
+    title: "PERSONS_Asthma_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Asthma_35_44
+    title: "PERSONS_Asthma_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Asthma_45_54
+    title: "PERSONS_Asthma_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Asthma_55_64
+    title: "PERSONS_Asthma_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Asthma_65_74
+    title: "PERSONS_Asthma_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Asthma_75_84
+    title: "PERSONS_Asthma_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Asthma_85_over
+    title: "PERSONS_Asthma_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Asthma_Tot
+    title: "PERSONS_Asthma_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Cancer_0_14
+    title: "PERSONS_Cancer_including_remission_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Cancer_15_24
+    title: "PERSONS_Cancer_including_remission_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cancer_25_34
+    title: "PERSONS_Cancer_including_remission_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Cancer_35_44
+    title: "PERSONS_Cancer_including_remission_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Cancer_45_54
+    title: "PERSONS_Cancer_including_remission_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cancer_55_64
+    title: "PERSONS_Cancer_including_remission_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cancer_65_74
+    title: "PERSONS_Cancer_including_remission_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cancer_75_84
+    title: "PERSONS_Cancer_including_remission_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cancer_85_over
+    title: "PERSONS_Cancer_including_remission_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cancer_Tot
+    title: "PERSONS_Cancer_including_remission_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Dementia_0_14
+    title: "PERSONS_Dementia_including_Alzheimers_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Dementia_15_24
+    title: "PERSONS_Dementia_including_Alzheimers_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Dementia_25_34
+    title: "PERSONS_Dementia_including_Alzheimers_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Dementia_35_44
+    title: "PERSONS_Dementia_including_Alzheimers_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Dementia_45_54
+    title: "PERSONS_Dementia_including_Alzheimers_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Dementia_55_64
+    title: "PERSONS_Dementia_including_Alzheimers_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Dementia_65_74
+    title: "PERSONS_Dementia_including_Alzheimers_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Dementia_75_84
+    title: "PERSONS_Dementia_including_Alzheimers_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Dementia_85_over
+    title: "PERSONS_Dementia_including_Alzheimers_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Dementia_Tot
+    title: "PERSONS_Dementia_including_Alzheimers_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Diabetes_0_14
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Diabetes_15_24
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Diabetes_25_34
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Diabetes_35_44
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Diabetes_45_54
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Diabetes_55_64
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Diabetes_65_74
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Diabetes_75_84
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Diabetes_85_over
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Diabetes_Tot
+    title: "PERSONS_Diabetes_excluding_gestational_diabetes_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Heart_disease_0_14
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Heart_disease_15_24
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Heart_disease_25_34
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Heart_disease_35_44
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Heart_disease_45_54
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Heart_disease_55_64
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Heart_disease_65_74
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Heart_disease_75_84
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Heart_disease_85_over
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Heart_disease_Tot
+    title: "PERSONS_Heart_disease_including_heart_attack_or_angina_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Kidney_disease_0_14
+    title: "PERSONS_Kidney_disease_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Kidney_disease_15_24
+    title: "PERSONS_Kidney_disease_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Kidney_disease_25_34
+    title: "PERSONS_Kidney_disease_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Kidney_disease_35_44
+    title: "PERSONS_Kidney_disease_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Kidney_disease_45_54
+    title: "PERSONS_Kidney_disease_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Kidney_disease_55_64
+    title: "PERSONS_Kidney_disease_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Kidney_disease_65_74
+    title: "PERSONS_Kidney_disease_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Kidney_disease_75_84
+    title: "PERSONS_Kidney_disease_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Kidney_disease_85_over
+    title: "PERSONS_Kidney_disease_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Kidney_disease_Tot
+    title: "PERSONS_Kidney_disease_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Lung_cond_0_14
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Lung_cond_15_24
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Lung_cond_25_34
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Lung_cond_35_44
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Lung_cond_45_54
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Lung_cond_55_64
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Lung_cond_65_74
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Lung_cond_75_84
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Lung_cond_85_over
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Lung_cond_Tot
+    title: "PERSONS_Lung_condition_including_COPD_or_emphysema_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Mental_health_cond_0_14
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Mental_health_cond_15_24
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Mental_health_cond_25_34
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Mental_health_cond_35_44
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Mental_health_cond_45_54
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Mental_health_cond_55_64
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Mental_health_cond_65_74
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Mental_health_cond_75_84
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Mental_health_cond_85_over
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Mental_health_cond_Tot
+    title: "PERSONS_Mental_health_condition_including_depression_or_anxiety_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Stroke_0_14
+    title: "PERSONS_Stroke_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Stroke_15_24
+    title: "PERSONS_Stroke_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Stroke_25_34
+    title: "PERSONS_Stroke_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Stroke_35_44
+    title: "PERSONS_Stroke_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Stroke_45_54
+    title: "PERSONS_Stroke_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Stroke_55_64
+    title: "PERSONS_Stroke_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Stroke_65_74
+    title: "PERSONS_Stroke_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Stroke_75_84
+    title: "PERSONS_Stroke_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Stroke_85_over
+    title: "PERSONS_Stroke_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Stroke_Tot
+    title: "PERSONS_Stroke_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Other_0_14
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Other_15_24
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Other_25_34
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Other_35_44
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Other_45_54
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Other_55_64
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Other_65_74
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Other_75_84
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Other_85_over
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Other_Tot
+    title: "PERSONS_Any_other_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_None_0_14
+    title: "PERSONS_No_long_term_health_conditions_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_None_15_24
+    title: "PERSONS_No_long_term_health_conditions_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_None_25_34
+    title: "PERSONS_No_long_term_health_conditions_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_None_35_44
+    title: "PERSONS_No_long_term_health_conditions_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_None_45_54
+    title: "PERSONS_No_long_term_health_conditions_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_None_55_64
+    title: "PERSONS_No_long_term_health_conditions_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_None_65_74
+    title: "PERSONS_No_long_term_health_conditions_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_None_75_84
+    title: "PERSONS_No_long_term_health_conditions_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_None_85_over
+    title: "PERSONS_No_long_term_health_conditions_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_None_Tot
+    title: "PERSONS_No_long_term_health_conditions_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_NS_0_14
+    title: "PERSONS_Not_stated_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_NS_15_24
+    title: "PERSONS_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_NS_25_34
+    title: "PERSONS_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_NS_35_44
+    title: "PERSONS_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_NS_45_54
+    title: "PERSONS_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_NS_55_64
+    title: "PERSONS_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_NS_65_74
+    title: "PERSONS_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_NS_75_84
+    title: "PERSONS_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_NS_85_over
+    title: "PERSONS_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_NS_Tot
+    title: "PERSONS_Not_stated_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"
+  - name: P_Tot_0_14
+    title: "PERSONS_Total_persons_Age_0_14_years"
+    description: "Age: 0-14 years|PERSONS"
+  - name: P_Tot_15_24
+    title: "PERSONS_Total_persons_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_25_34
+    title: "PERSONS_Total_persons_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_35_44
+    title: "PERSONS_Total_persons_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_45_54
+    title: "PERSONS_Total_persons_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64
+    title: "PERSONS_Total_persons_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74
+    title: "PERSONS_Total_persons_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84
+    title: "PERSONS_Total_persons_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85_over
+    title: "PERSONS_Total_persons_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_persons_Age_Total_responses"
+    description: "Age: Total responses|PERSONS"

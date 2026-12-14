@@ -1,0 +1,915 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G60 Occupation by age by Sex"
+description: |-
+  G60 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M15_19_Managers
+    title: "MALES_15_19_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M15_19_Professionals
+    title: "MALES_15_19_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M15_19_TechnicTrades_Wrs
+    title: "MALES_15_19_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M15_19_CommunPersnlSvc_W
+    title: "MALES_15_19_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M15_19_ClericalAdminis_W
+    title: "MALES_15_19_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M15_19_Sales_W
+    title: "MALES_15_19_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M15_19_Mach_oper_drivers
+    title: "MALES_15_19_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M15_19_Labourers
+    title: "MALES_15_19_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M15_19_Occu_ID_NS
+    title: "MALES_15_19_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M15_19_Tot
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M20_24_Managers
+    title: "MALES_20_24_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M20_24_Professionals
+    title: "MALES_20_24_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M20_24_TechnicTrades_W
+    title: "MALES_20_24_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M20_24_CommunPersnlSvc_W
+    title: "MALES_20_24_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M20_24_ClericalAdminis_W
+    title: "MALES_20_24_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M20_24_Sales_W
+    title: "MALES_20_24_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M20_24_Mach_oper_drivers
+    title: "MALES_20_24_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M20_24_Labourers
+    title: "MALES_20_24_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M20_24_Occu_ID_NS
+    title: "MALES_20_24_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M20_24_Tot
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M25_34_Managers
+    title: "MALES_25_34_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M25_34_Professionals
+    title: "MALES_25_34_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M25_34_TechnicTrades_W
+    title: "MALES_25_34_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M25_34_CommunPersnlSvc_W
+    title: "MALES_25_34_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M25_34_ClericalAdminis_W
+    title: "MALES_25_34_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M25_34_Sales_W
+    title: "MALES_25_34_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M25_34_Mach_oper_drivers
+    title: "MALES_25_34_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M25_34_Labourers
+    title: "MALES_25_34_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M25_34_Occu_ID_NS
+    title: "MALES_25_34_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M25_34_Tot
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M35_44_Managers
+    title: "MALES_35_44_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M35_44_Professionals
+    title: "MALES_35_44_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M35_44_TechnicTrades_W
+    title: "MALES_35_44_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M35_44_CommunPersnlSvc_W
+    title: "MALES_35_44_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M35_44_ClericalAdminis_W
+    title: "MALES_35_44_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M35_44_Sales_W
+    title: "MALES_35_44_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M35_44_Mach_oper_drivers
+    title: "MALES_35_44_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M35_44_Labourers
+    title: "MALES_35_44_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M35_44_Occu_ID_NS
+    title: "MALES_35_44_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M35_44_Tot
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M45_54_Managers
+    title: "MALES_45_54_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M45_54_Professionals
+    title: "MALES_45_54_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M45_54_TechnicTrades_W
+    title: "MALES_45_54_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M45_54_CommunPersnlSvc_W
+    title: "MALES_45_54_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M45_54_ClericalAdminis_W
+    title: "MALES_45_54_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M45_54_Sales_W
+    title: "MALES_45_54_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M45_54_Mach_oper_drivers
+    title: "MALES_45_54_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M45_54_Labourers
+    title: "MALES_45_54_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M45_54_Occu_ID_NS
+    title: "MALES_45_54_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M45_54_Tot
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M55_64_Managers
+    title: "MALES_55_64_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M55_64_Professionals
+    title: "MALES_55_64_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M55_64_TechnicTrades_W
+    title: "MALES_55_64_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M55_64_CommunPersnlSvc_W
+    title: "MALES_55_64_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M55_64_ClericalAdminis_W
+    title: "MALES_55_64_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M55_64_Sales_W
+    title: "MALES_55_64_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M55_64_Mach_oper_drivers
+    title: "MALES_55_64_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M55_64_Labourers
+    title: "MALES_55_64_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M55_64_Occu_ID_NS
+    title: "MALES_55_64_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M55_64_Tot
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M65_74_Managers
+    title: "MALES_65_74_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M65_74_Professionals
+    title: "MALES_65_74_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M65_74_TechnicTrades_W
+    title: "MALES_65_74_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M65_74_CommunPersnlSvc_W
+    title: "MALES_65_74_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M65_74_ClericalAdminis_W
+    title: "MALES_65_74_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M65_74_Sales_W
+    title: "MALES_65_74_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M65_74_Mach_oper_drivers
+    title: "MALES_65_74_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M65_74_Labourers
+    title: "MALES_65_74_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M65_74_Occu_ID_NS
+    title: "MALES_65_74_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M65_74_Tot
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M75_84_Managers
+    title: "MALES_75_84_years_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M75_84_Professionals
+    title: "MALES_75_84_years_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M75_84_TechnicTrades_W
+    title: "MALES_75_84_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M75_84_CommunPersnlSvc_W
+    title: "MALES_75_84_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M75_84_ClericalAdminis_W
+    title: "MALES_75_84_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M75_84_Sales_W
+    title: "MALES_75_84_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M75_84_Mach_oper_drivers
+    title: "MALES_75_84_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M75_84_Labourers
+    title: "MALES_75_84_years_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M75_84_Occu_ID_NS
+    title: "MALES_75_84_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M75_84_Tot
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M85_ov_Managers
+    title: "MALES_85_years_and_over_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M85_ov_Professionals
+    title: "MALES_85_years_and_over_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M85_ov_TechnicTrades_W
+    title: "MALES_85_years_and_over_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M85_ov_CommunPersnlSvc_W
+    title: "MALES_85_years_and_over_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M85_ov_ClericalAdminis_W
+    title: "MALES_85_years_and_over_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M85_ov_Sales_W
+    title: "MALES_85_years_and_over_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M85_ov_Mach_oper_drivers
+    title: "MALES_85_years_and_over_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M85_ov_Labourers
+    title: "MALES_85_years_and_over_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M85_ov_Occu_ID_NS
+    title: "MALES_85_years_and_over_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M85_ov_Tot
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Managers
+    title: "MALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Tot_Professionals
+    title: "MALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Tot_TechnicTrades_W
+    title: "MALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|MALES"
+  - name: M_Tot_CommunPersnlSvc_W
+    title: "MALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|MALES"
+  - name: M_Tot_ClericalAdminis_W
+    title: "MALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|MALES"
+  - name: M_Tot_Sales_W
+    title: "MALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Tot_Mach_oper_drivers
+    title: "MALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|MALES"
+  - name: M_Tot_Labourers
+    title: "MALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Tot_Occu_ID_NS
+    title: "MALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F15_19_Managers
+    title: "FEMALES_15_19_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F15_19_Professionals
+    title: "FEMALES_15_19_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F15_19_TechnicTrades_Wrs
+    title: "FEMALES_15_19_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F15_19_CommunPersnlSvc_W
+    title: "FEMALES_15_19_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F15_19_ClericalAdminis_W
+    title: "FEMALES_15_19_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F15_19_Sales_W
+    title: "FEMALES_15_19_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F15_19_Mach_oper_drivers
+    title: "FEMALES_15_19_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F15_19_Labourers
+    title: "FEMALES_15_19_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F15_19_Occu_ID_NS
+    title: "FEMALES_15_19_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F15_19_Tot
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F20_24_Managers
+    title: "FEMALES_20_24_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F20_24_Professionals
+    title: "FEMALES_20_24_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F20_24_TechnicTrades_W
+    title: "FEMALES_20_24_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F20_24_CommunPersnlSvc_W
+    title: "FEMALES_20_24_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F20_24_ClericalAdminis_W
+    title: "FEMALES_20_24_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F20_24_Sales_W
+    title: "FEMALES_20_24_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F20_24_Mach_oper_drivers
+    title: "FEMALES_20_24_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F20_24_Labourers
+    title: "FEMALES_20_24_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F20_24_Occu_ID_NS
+    title: "FEMALES_20_24_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F20_24_Tot
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F25_34_Managers
+    title: "FEMALES_25_34_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F25_34_Professionals
+    title: "FEMALES_25_34_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F25_34_TechnicTrades_W
+    title: "FEMALES_25_34_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F25_34_CommunPersnlSvc_W
+    title: "FEMALES_25_34_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F25_34_ClericalAdminis_W
+    title: "FEMALES_25_34_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F25_34_Sales_W
+    title: "FEMALES_25_34_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F25_34_Mach_oper_drivers
+    title: "FEMALES_25_34_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F25_34_Labourers
+    title: "FEMALES_25_34_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F25_34_Occu_ID_NS
+    title: "FEMALES_25_34_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F25_34_Tot
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F35_44_Managers
+    title: "FEMALES_35_44_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F35_44_Professionals
+    title: "FEMALES_35_44_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F35_44_TechnicTrades_W
+    title: "FEMALES_35_44_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F35_44_CommunPersnlSvc_W
+    title: "FEMALES_35_44_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F35_44_ClericalAdminis_W
+    title: "FEMALES_35_44_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F35_44_Sales_W
+    title: "FEMALES_35_44_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F35_44_Mach_oper_drivers
+    title: "FEMALES_35_44_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F35_44_Labourers
+    title: "FEMALES_35_44_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F35_44_Occu_ID_NS
+    title: "FEMALES_35_44_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F35_44_Tot
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F45_54_Managers
+    title: "FEMALES_45_54_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F45_54_Professionals
+    title: "FEMALES_45_54_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F45_54_TechnicTrades_W
+    title: "FEMALES_45_54_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F45_54_CommunPersnlSvc_W
+    title: "FEMALES_45_54_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F45_54_ClericalAdminis_W
+    title: "FEMALES_45_54_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F45_54_Sales_W
+    title: "FEMALES_45_54_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F45_54_Mach_oper_drivers
+    title: "FEMALES_45_54_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F45_54_Labourers
+    title: "FEMALES_45_54_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F45_54_Occu_ID_NS
+    title: "FEMALES_45_54_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F45_54_Tot
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F55_64_Managers
+    title: "FEMALES_55_64_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F55_64_Professionals
+    title: "FEMALES_55_64_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F55_64_TechnicTrades_W
+    title: "FEMALES_55_64_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F55_64_CommunPersnlSvc_W
+    title: "FEMALES_55_64_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F55_64_ClericalAdminis_W
+    title: "FEMALES_55_64_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F55_64_Sales_W
+    title: "FEMALES_55_64_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F55_64_Mach_oper_drivers
+    title: "FEMALES_55_64_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F55_64_Labourers
+    title: "FEMALES_55_64_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F55_64_Occu_ID_NS
+    title: "FEMALES_55_64_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F55_64_Tot
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F65_74_Managers
+    title: "FEMALES_65_74_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F65_74_Professionals
+    title: "FEMALES_65_74_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F65_74_TechnicTrades_W
+    title: "FEMALES_65_74_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F65_74_CommunPersnlSvc_W
+    title: "FEMALES_65_74_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F65_74_ClericalAdminis_W
+    title: "FEMALES_65_74_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F65_74_Sales_W
+    title: "FEMALES_65_74_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F65_74_Mach_oper_drivers
+    title: "FEMALES_65_74_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F65_74_Labourers
+    title: "FEMALES_65_74_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F65_74_Occu_ID_NS
+    title: "FEMALES_65_74_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F65_74_Tot
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F75_84_Managers
+    title: "FEMALES_75_84_years_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F75_84_Professionals
+    title: "FEMALES_75_84_years_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F75_84_TechnicTrades_W
+    title: "FEMALES_75_84_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F75_84_CommunPersnlSvc_W
+    title: "FEMALES_75_84_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F75_84_ClericalAdminis_W
+    title: "FEMALES_75_84_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F75_84_Sales_W
+    title: "FEMALES_75_84_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F75_84_Mach_oper_drivers
+    title: "FEMALES_75_84_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F75_84_Labourers
+    title: "FEMALES_75_84_years_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F75_84_Occu_ID_NS
+    title: "FEMALES_75_84_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F75_84_Tot
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F85ov_Managers
+    title: "FEMALES_85_years_and_over_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F85ov_Professionals
+    title: "FEMALES_85_years_and_over_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F85ov_TechnicTrades_W
+    title: "FEMALES_85_years_and_over_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F85ov_CommunPersnlSvc_W
+    title: "FEMALES_85_years_and_over_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F85ov_ClericalAdminis_W
+    title: "FEMALES_85_years_and_over_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F85ov_Sales_W
+    title: "FEMALES_85_years_and_over_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F85ov_Mach_oper_drivers
+    title: "FEMALES_85_years_and_over_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F85ov_Labourers
+    title: "FEMALES_85_years_and_over_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F85ov_Occu_ID_NS
+    title: "FEMALES_85_years_and_over_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F85ov_Tot
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Managers
+    title: "FEMALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Tot_Professionals
+    title: "FEMALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Tot_TechnicTrades_W
+    title: "FEMALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|FEMALES"
+  - name: F_Tot_CommunPersnlSvc_W
+    title: "FEMALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|FEMALES"
+  - name: F_Tot_ClericalAdminis_W
+    title: "FEMALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|FEMALES"
+  - name: F_Tot_Sales_W
+    title: "FEMALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Tot_Mach_oper_drivers
+    title: "FEMALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|FEMALES"
+  - name: F_Tot_Labourers
+    title: "FEMALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Tot_Occu_ID_NS
+    title: "FEMALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Occupation Inadequately described/ Not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P15_19_Managers
+    title: "PERSONS_15_19_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P15_19_Professionals
+    title: "PERSONS_15_19_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P15_19_TechnicTrades_Wrs
+    title: "PERSONS_15_19_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P15_19_CommunPersnlSvc_W
+    title: "PERSONS_15_19_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P15_19_ClericalAdminis_W
+    title: "PERSONS_15_19_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P15_19_Sales_W
+    title: "PERSONS_15_19_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P15_19_Mach_oper_drivers
+    title: "PERSONS_15_19_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P15_19_Labourers
+    title: "PERSONS_15_19_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P15_19_Occu_ID_NS
+    title: "PERSONS_15_19_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P15_19_Tot
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P20_24_Managers
+    title: "PERSONS_20_24_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P20_24_Professionals
+    title: "PERSONS_20_24_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P20_24_TechnicTrades_W
+    title: "PERSONS_20_24_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P20_24_CommunPersnlSvc_W
+    title: "PERSONS_20_24_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P20_24_ClericalAdminis_W
+    title: "PERSONS_20_24_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P20_24_Sales_W
+    title: "PERSONS_20_24_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P20_24_Mach_oper_drivers
+    title: "PERSONS_20_24_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P20_24_Labourers
+    title: "PERSONS_20_24_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P20_24_Occu_ID_NS
+    title: "PERSONS_20_24_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P20_24_Tot
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P25_34_Managers
+    title: "PERSONS_25_34_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P25_34_Professionals
+    title: "PERSONS_25_34_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P25_34_TechnicTrades_W
+    title: "PERSONS_25_34_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P25_34_CommunPersnlSvc_W
+    title: "PERSONS_25_34_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P25_34_ClericalAdminis_W
+    title: "PERSONS_25_34_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P25_34_Sales_W
+    title: "PERSONS_25_34_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P25_34_Mach_oper_drivers
+    title: "PERSONS_25_34_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P25_34_Labourers
+    title: "PERSONS_25_34_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P25_34_Occu_ID_NS
+    title: "PERSONS_25_34_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P25_34_Tot
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P35_44_Managers
+    title: "PERSONS_35_44_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P35_44_Professionals
+    title: "PERSONS_35_44_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P35_44_TechnicTrades_W
+    title: "PERSONS_35_44_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P35_44_CommunPersnlSvc_W
+    title: "PERSONS_35_44_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P35_44_ClericalAdminis_W
+    title: "PERSONS_35_44_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P35_44_Sales_W
+    title: "PERSONS_35_44_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P35_44_Mach_oper_drivers
+    title: "PERSONS_35_44_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P35_44_Labourers
+    title: "PERSONS_35_44_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P35_44_Occu_ID_NS
+    title: "PERSONS_35_44_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P35_44_Tot
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P45_54_Managers
+    title: "PERSONS_45_54_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P45_54_Professionals
+    title: "PERSONS_45_54_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P45_54_TechnicTrades_W
+    title: "PERSONS_45_54_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P45_54_CommunPersnlSvc_W
+    title: "PERSONS_45_54_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P45_54_ClericalAdminis_W
+    title: "PERSONS_45_54_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P45_54_Sales_W
+    title: "PERSONS_45_54_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P45_54_Mach_oper_drivers
+    title: "PERSONS_45_54_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P45_54_Labourers
+    title: "PERSONS_45_54_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P45_54_Occu_ID_NS
+    title: "PERSONS_45_54_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P45_54_Tot
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P55_64_Managers
+    title: "PERSONS_55_64_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P55_64_Professionals
+    title: "PERSONS_55_64_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P55_64_TechnicTrades_W
+    title: "PERSONS_55_64_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P55_64_CommunPersnlSvc_W
+    title: "PERSONS_55_64_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P55_64_ClericalAdminis_W
+    title: "PERSONS_55_64_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P55_64_Sales_W
+    title: "PERSONS_55_64_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P55_64_Mach_oper_drivers
+    title: "PERSONS_55_64_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P55_64_Labourers
+    title: "PERSONS_55_64_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P55_64_Occu_ID_NS
+    title: "PERSONS_55_64_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P55_64_Tot
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P65_74_Managers
+    title: "PERSONS_65_74_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P65_74_Professionals
+    title: "PERSONS_65_74_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P65_74_TechnicTrades_W
+    title: "PERSONS_65_74_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P65_74_CommunPersnlSvc_W
+    title: "PERSONS_65_74_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P65_74_ClericalAdminis_W
+    title: "PERSONS_65_74_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P65_74_Sales_W
+    title: "PERSONS_65_74_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P65_74_Mach_oper_drivers
+    title: "PERSONS_65_74_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P65_74_Labourers
+    title: "PERSONS_65_74_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P65_74_Occu_ID_NS
+    title: "PERSONS_65_74_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P65_74_Tot
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P75_84_Managers
+    title: "PERSONS_75_84_years_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P75_84_Professionals
+    title: "PERSONS_75_84_years_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P75_84_TechnicTrades_W
+    title: "PERSONS_75_84_years_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P75_84_CommunPersnlSvc_W
+    title: "PERSONS_75_84_years_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P75_84_ClericalAdminis_W
+    title: "PERSONS_75_84_years_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P75_84_Sales_W
+    title: "PERSONS_75_84_years_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P75_84_Mach_oper_drivers
+    title: "PERSONS_75_84_years_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P75_84_Labourers
+    title: "PERSONS_75_84_years_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P75_84_Occu_ID_NS
+    title: "PERSONS_75_84_years_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P75_84_Tot
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P85_ov_Managers
+    title: "PERSONS_85_years_and_over_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P85_ov_Professionals
+    title: "PERSONS_85_years_and_over_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P85_ov_TechnicTrades_W
+    title: "PERSONS_85_years_and_over_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P85_ov_CommunPersnlSvc_W
+    title: "PERSONS_85_years_and_over_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P85_ov_ClericalAdminis_W
+    title: "PERSONS_85_years_and_over_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P85_ov_Sales_W
+    title: "PERSONS_85_years_and_over_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P85_ov_Mach_oper_drivers
+    title: "PERSONS_85_years_and_over_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P85_ov_Labourers
+    title: "PERSONS_85_years_and_over_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P85_ov_Occu_ID_NS
+    title: "PERSONS_85_years_and_over_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P85_ov_Tot
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Managers
+    title: "PERSONS_Total_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Tot_Professionals
+    title: "PERSONS_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Tot_TechnicTrades_W
+    title: "PERSONS_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians and trades workers|PERSONS"
+  - name: P_Tot_CommunPersnlSvc_W
+    title: "PERSONS_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community and personal service workers|PERSONS"
+  - name: P_Tot_ClericalAdminis_W
+    title: "PERSONS_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical and administrative workers|PERSONS"
+  - name: P_Tot_Sales_W
+    title: "PERSONS_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Tot_Mach_oper_drivers
+    title: "PERSONS_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators and drivers|PERSONS"
+  - name: P_Tot_Labourers
+    title: "PERSONS_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Tot_Occu_ID_NS
+    title: "PERSONS_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

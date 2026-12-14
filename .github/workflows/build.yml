@@ -24,11 +24,13 @@ jobs:
       - run: uv run python -c "import main; main.fetch()"
       - run: du -sh data/abs/* && df -h .
       - run: uv run python tools/generate_census.py
+      # コミットしたモデルが今のデータから作ったものと同じか。違えば成果物を見て差し替える
       - run: git status --short models/census_2021 | head -20
       - uses: actions/upload-artifact@v4
         with:
           name: census-models
           path: models/census_2021
+      - run: test -z "$(git status --porcelain models/census_2021)"
       - run: uv run dbt build --profiles-dir ci
       # 出来たテーブルの形を確かめる
       - run: |
@@ -37,7 +39,7 @@ jobs:
           con = duckdb.connect("target/abs.duckdb", read_only=True)
           con.execute("LOAD spatial")
           for sql in [
-              "SELECT table_schema, table_name, estimated_size, column_count FROM duckdb_tables() ORDER BY 1, 2",
+              "SELECT schema_name, table_name, estimated_size, column_count FROM duckdb_tables() ORDER BY 1, 2",
               "SELECT * FROM census_2021.tables LIMIT 70",
               "SELECT count(*) AS cells, count(DISTINCT table_id) AS tables FROM census_2021.cells",
               "SELECT * FROM census_2021.cells LIMIT 5",

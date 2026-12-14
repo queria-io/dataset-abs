@@ -1,0 +1,1455 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G52 Highest Non-School Qualification: Level of Education by Occupation by Sex"
+description: |-
+  G52 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over with a non-school qualification.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_PoDe_PoDe_NFD_Mng
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_PoDe_PoDe_NFD_Pro
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_PoDe_PoDe_NFD_TTW
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_PoDe_PoDe_NFD_CPS
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_PoDe_PoDe_NFD_CA
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_PoDe_PoDe_NFD_Sal
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_PoDe_PoDe_NFD_MOD
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_PoDe_PoDe_NFD_Lab
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_PoDe_PoDe_NFD_IDNS
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_PoDe_PoDe_NFD_Tot
+    title: "MALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Total"
+    description: "Total|MALES"
+  - name: M_PoDe_DoctDe_Mng
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_PoDe_DoctDe_Pro
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_PoDe_DoctDe_TTW
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_PoDe_DoctDe_CPS
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_PoDe_DoctDe_CA
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_PoDe_DoctDe_Sal
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_PoDe_DoctDe_MOD
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_PoDe_DoctDe_Lab
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_PoDe_DoctDe_IDNS
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_PoDe_DoctDe_Tot
+    title: "MALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_PoDe_MasDe_Mng
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_PoDe_MasDe_Pro
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_PoDe_MasDe_TTW
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_PoDe_MasDe_CPS
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_PoDe_MasDe_CA
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_PoDe_MasDe_Sal
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_PoDe_MasDe_MOD
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_PoDe_MasDe_Lab
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_PoDe_MasDe_IDNS
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_PoDe_MasDe_Tot
+    title: "MALES_Postgraduate_Degree_Level_Master_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_Mng
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_Pro
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_TTW
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_CPS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_CA
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_Sal
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_MOD
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_Lab
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_IDNS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_GrDiGrCer_GrDiGrCerNFD_Tot
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Total"
+    description: "Total|MALES"
+  - name: M_GrDi_GrCer_GrDi_Mng
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_GrDi_GrCer_GrDi_Pro
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_GrDi_GrCer_GrDi_TTW
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_GrDi_GrCer_GrDi_CPS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_GrDi_GrCer_GrDi_CA
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_GrDi_GrCer_GrDi_Sal
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_GrDi_GrCer_GrDi_MOD
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_GrDi_GrCer_GrDi_Lab
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_GrDi_GrCer_GrDi_IDNS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_GrDi_GrCer_GrDi_Tot
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Total"
+    description: "Total|MALES"
+  - name: M_GrDi_GrCer_GradCer_Mng
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_GrDi_GrCer_GradCer_Pro
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_GrDi_GrCer_GradCer_TTW
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_GrDi_GrCer_GradCer_CPS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_GrDi_GrCer_GradCer_CA
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_GrDi_GrCer_GradCer_Sal
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_GrDi_GrCer_GradCer_MOD
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_GrDi_GrCer_GradCer_Lab
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_GrDi_GrCer_GradCer_IDNS
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_GrDi_GrCer_GradCer_Tot
+    title: "MALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Total"
+    description: "Total|MALES"
+  - name: M_BaDe_BaDe_Mng
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_BaDe_BaDe_Pro
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_BaDe_BaDe_TTW
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_BaDe_BaDe_CPS
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_BaDe_BaDe_CA
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_BaDe_BaDe_Sal
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_BaDe_BaDe_MOD
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_BaDe_BaDe_Lab
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_BaDe_BaDe_IDNS
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_BaDe_BaDe_Tot
+    title: "MALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_Mng
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_Pro
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_TTW
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_CPS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_CA
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_Sal
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_MOD
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_Lab
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_IDNS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_AdvDi_Di_AdvDi_Di_NFD_Tot
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Total"
+    description: "Total|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_Mng
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_Pro
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_TTW
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_CPS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_CA
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_Sal
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_MOD
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_Lab
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_IDNS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_AdvDi_Di_AdvDi_AsDe_Tot
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Total"
+    description: "Total|MALES"
+  - name: M_AdvDi_Di_Dip_Mng
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_AdvDi_Di_Dip_Pro
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_AdvDi_Di_Dip_TTW
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_AdvDi_Di_Dip_CPS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_AdvDi_Di_Dip_CA
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_AdvDi_Di_Dip_Sal
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_AdvDi_Di_Dip_MOD
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_AdvDi_Di_Dip_Lab
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_AdvDi_Di_Dip_IDNS
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_AdvDi_Di_Dip_Tot
+    title: "MALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_CertIII_IV_Mng
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Cert_CertIII_IV_Pro
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Cert_CertIII_IV_TTW
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Cert_CertIII_IV_CPS
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Cert_CertIII_IV_CA
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Cert_CertIII_IV_Sal
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Cert_CertIII_IV_MOD
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Cert_CertIII_IV_Lab
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Cert_CertIII_IV_IDNS
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Cert_CertIII_IV_Tot
+    title: "MALES_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_CertI_II_Mng
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Cert_CertI_II_Pro
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Cert_CertI_II_TTW
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Cert_CertI_II_CPS
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Cert_CertI_II_CA
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Cert_CertI_II_Sal
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Cert_CertI_II_MOD
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Cert_CertI_II_Lab
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Cert_CertI_II_IDNS
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Cert_CertI_II_Tot
+    title: "MALES_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|MALES"
+  - name: M_Cert_Cert_nfd_Mng
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Cert_Cert_nfd_Pro
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Cert_Cert_nfd_TTW
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Cert_Cert_nfd_CPS
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Cert_Cert_nfd_CA
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Cert_Cert_nfd_Sal
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Cert_Cert_nfd_MOD
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Cert_Cert_nfd_Lab
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Cert_Cert_nfd_IDNS
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Cert_Cert_nfd_Tot
+    title: "MALES_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|MALES"
+  - name: M_LE_ID_Mng
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_LE_ID_Pro
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_LE_ID_TTW
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_LE_ID_CPS
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_LE_ID_CA
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_LE_ID_Sal
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_LE_ID_MOD
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_LE_ID_Lab
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_LE_ID_IDNS
+    title: "MALES_Level_of_education_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_LE_ID_Tot
+    title: "MALES_Level_of_education_inadequately_described_Total"
+    description: "Total|MALES"
+  - name: M_LE_NS_Mng
+    title: "MALES_Level_of_education_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_LE_NS_Pro
+    title: "MALES_Level_of_education_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_LE_NS_TTW
+    title: "MALES_Level_of_education_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_LE_NS_CPS
+    title: "MALES_Level_of_education_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_LE_NS_CA
+    title: "MALES_Level_of_education_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_LE_NS_Sal
+    title: "MALES_Level_of_education_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_LE_NS_MOD
+    title: "MALES_Level_of_education_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_LE_NS_Lab
+    title: "MALES_Level_of_education_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_LE_NS_IDNS
+    title: "MALES_Level_of_education_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_LE_NS_Tot
+    title: "MALES_Level_of_education_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Mng
+    title: "MALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|MALES"
+  - name: M_Tot_Pro
+    title: "MALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|MALES"
+  - name: M_Tot_TTW
+    title: "MALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|MALES"
+  - name: M_Tot_CPS
+    title: "MALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|MALES"
+  - name: M_Tot_CA
+    title: "MALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|MALES"
+  - name: M_Tot_Sal
+    title: "MALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|MALES"
+  - name: M_Tot_MOD
+    title: "MALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|MALES"
+  - name: M_Tot_Lab
+    title: "MALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|MALES"
+  - name: M_Tot_IDNS
+    title: "MALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_PoDe_PoDe_NFD_Mng
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_Pro
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_PoDe_PoDe_NFD_TTW
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_CPS
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_CA
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_Sal
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_MOD
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_Lab
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_PoDe_PoDe_NFD_IDNS
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_PoDe_PoDe_NFD_Tot
+    title: "FEMALES_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Total"
+    description: "Total|FEMALES"
+  - name: F_PoDe_DoctDe_Mng
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_PoDe_DoctDe_Pro
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_PoDe_DoctDe_TTW
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_PoDe_DoctDe_CPS
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_PoDe_DoctDe_CA
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_PoDe_DoctDe_Sal
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_PoDe_DoctDe_MOD
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_PoDe_DoctDe_Lab
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_PoDe_DoctDe_IDNS
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_PoDe_DoctDe_Tot
+    title: "FEMALES_Postgraduate_Degree_Level_Doctoral_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_PoDe_MasDe_Mng
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_PoDe_MasDe_Pro
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_PoDe_MasDe_TTW
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_PoDe_MasDe_CPS
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_PoDe_MasDe_CA
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_PoDe_MasDe_Sal
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_PoDe_MasDe_MOD
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_PoDe_MasDe_Lab
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_PoDe_MasDe_IDNS
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_PoDe_MasDe_Tot
+    title: "FEMALES_Postgraduate_Degree_Level_Master_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_Mng
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_Pro
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_TTW
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_CPS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_CA
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_Sal
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_MOD
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_Lab
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_IDNS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_GrDiGrCer_GrDiGrCerNFD_Tot
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Total"
+    description: "Total|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_Mng
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_Pro
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_TTW
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_CPS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_CA
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_Sal
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_MOD
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_Lab
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_IDNS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_GrDi_GrCer_GrDi_Tot
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_Mng
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_Pro
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_TTW
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_CPS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_CA
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_Sal
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_MOD
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_Lab
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_IDNS
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_GrDi_GrCer_GradCer_Tot
+    title: "FEMALES_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_BaDe_BaDe_Mng
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_BaDe_BaDe_Pro
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_BaDe_BaDe_TTW
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_BaDe_BaDe_CPS
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_BaDe_BaDe_CA
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_BaDe_BaDe_Sal
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_BaDe_BaDe_MOD
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_BaDe_BaDe_Lab
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_BaDe_BaDe_IDNS
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_BaDe_BaDe_Tot
+    title: "FEMALES_Bachelor_Degree_Level_Bachelor_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_Mng
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_Pro
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_TTW
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_CPS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_CA
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_Sal
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_MOD
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_Lab
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_IDNS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_Di_NFD_Tot
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Total"
+    description: "Total|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_Mng
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_Pro
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_TTW
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_CPS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_CA
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_Sal
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_MOD
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_Lab
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_IDNS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_AdvDi_Di_AdvDi_AsDe_Tot
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Associate_Degree_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_AdvDi_Di_Dip_Mng
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_AdvDi_Di_Dip_Pro
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_AdvDi_Di_Dip_TTW
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_AdvDi_Di_Dip_CPS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_AdvDi_Di_Dip_CA
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_AdvDi_Di_Dip_Sal
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_AdvDi_Di_Dip_MOD
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_AdvDi_Di_Dip_Lab
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_AdvDi_Di_Dip_IDNS
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_AdvDi_Di_Dip_Tot
+    title: "FEMALES_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_CertIII_IV_Mng
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Cert_CertIII_IV_Pro
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Cert_CertIII_IV_TTW
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Cert_CertIII_IV_CPS
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Cert_CertIII_IV_CA
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Cert_CertIII_IV_Sal
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Cert_CertIII_IV_MOD
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Cert_CertIII_IV_Lab
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Cert_CertIII_IV_IDNS
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Cert_CertIII_IV_Tot
+    title: "FEMALES_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_CertI_II_Mng
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Cert_CertI_II_Pro
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Cert_CertI_II_TTW
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Cert_CertI_II_CPS
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Cert_CertI_II_CA
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Cert_CertI_II_Sal
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Cert_CertI_II_MOD
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Cert_CertI_II_Lab
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Cert_CertI_II_IDNS
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Cert_CertI_II_Tot
+    title: "FEMALES_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|FEMALES"
+  - name: F_Cert_Cert_nfd_Mng
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Cert_Cert_nfd_Pro
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Cert_Cert_nfd_TTW
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Cert_Cert_nfd_CPS
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Cert_Cert_nfd_CA
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Cert_Cert_nfd_Sal
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Cert_Cert_nfd_MOD
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Cert_Cert_nfd_Lab
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Cert_Cert_nfd_IDNS
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Cert_Cert_nfd_Tot
+    title: "FEMALES_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|FEMALES"
+  - name: F_LE_ID_Mng
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_LE_ID_Pro
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_LE_ID_TTW
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_LE_ID_CPS
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_LE_ID_CA
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_LE_ID_Sal
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_LE_ID_MOD
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_LE_ID_Lab
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_LE_ID_IDNS
+    title: "FEMALES_Level_of_education_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_LE_ID_Tot
+    title: "FEMALES_Level_of_education_inadequately_described_Total"
+    description: "Total|FEMALES"
+  - name: F_LE_NS_Mng
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_LE_NS_Pro
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_LE_NS_TTW
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_LE_NS_CPS
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_LE_NS_CA
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_LE_NS_Sal
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_LE_NS_MOD
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_LE_NS_Lab
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_LE_NS_IDNS
+    title: "FEMALES_Level_of_education_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_LE_NS_Tot
+    title: "FEMALES_Level_of_education_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Mng
+    title: "FEMALES_Total_Occupation_Managers"
+    description: "Occupation: Managers|FEMALES"
+  - name: F_Tot_Pro
+    title: "FEMALES_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|FEMALES"
+  - name: F_Tot_TTW
+    title: "FEMALES_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|FEMALES"
+  - name: F_Tot_CPS
+    title: "FEMALES_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|FEMALES"
+  - name: F_Tot_CA
+    title: "FEMALES_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|FEMALES"
+  - name: F_Tot_Sal
+    title: "FEMALES_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|FEMALES"
+  - name: F_Tot_MOD
+    title: "FEMALES_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|FEMALES"
+  - name: F_Tot_Lab
+    title: "FEMALES_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|FEMALES"
+  - name: F_Tot_IDNS
+    title: "FEMALES_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_PoDe_PoDe_NFD_Mng
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_Pro
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_PoDe_PoDe_NFD_TTW
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_CPS
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_CA
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_Sal
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_MOD
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_Lab
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_PoDe_PoDe_NFD_IDNS
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_PoDe_PoDe_NFD_Tot
+    title: "PERSONS_Postgraduate_Degree_Level_Postgraduate_Degree_Level_nfd_Total"
+    description: "Total|PERSONS"
+  - name: P_PoDe_DoctDe_Mng
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_PoDe_DoctDe_Pro
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_PoDe_DoctDe_TTW
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_PoDe_DoctDe_CPS
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_PoDe_DoctDe_CA
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_PoDe_DoctDe_Sal
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_PoDe_DoctDe_MOD
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_PoDe_DoctDe_Lab
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_PoDe_DoctDe_IDNS
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_PoDe_DoctDe_Tot
+    title: "PERSONS_Postgraduate_Degree_Level_Doctoral_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_PoDe_MasDe_Mng
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_PoDe_MasDe_Pro
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_PoDe_MasDe_TTW
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_PoDe_MasDe_CPS
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_PoDe_MasDe_CA
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_PoDe_MasDe_Sal
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_PoDe_MasDe_MOD
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_PoDe_MasDe_Lab
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_PoDe_MasDe_IDNS
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_PoDe_MasDe_Tot
+    title: "PERSONS_Postgraduate_Degree_Level_Master_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_Mng
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_Pro
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_TTW
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_CPS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_CA
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_Sal
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_MOD
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_Lab
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_IDNS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_GrDiGrCer_GrDiGrCerNFD_Tot
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_and_Graduate_Certificate_Level_nfd_Total"
+    description: "Total|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_Mng
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_Pro
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_TTW
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_CPS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_CA
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_Sal
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_MOD
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_Lab
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_IDNS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_GrDi_GrCer_GrDi_Tot
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Diploma_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_Mng
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_Pro
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_TTW
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_CPS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_CA
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_Sal
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_MOD
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_Lab
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_IDNS
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_GrDi_GrCer_GradCer_Tot
+    title: "PERSONS_Graduate_Diploma_and_Graduate_Certificate_Level_Graduate_Certificate_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_BaDe_BaDe_Mng
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_BaDe_BaDe_Pro
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_BaDe_BaDe_TTW
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_BaDe_BaDe_CPS
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_BaDe_BaDe_CA
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_BaDe_BaDe_Sal
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_BaDe_BaDe_MOD
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_BaDe_BaDe_Lab
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_BaDe_BaDe_IDNS
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_BaDe_BaDe_Tot
+    title: "PERSONS_Bachelor_Degree_Level_Bachelor_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_Mng
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_Pro
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_TTW
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_CPS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_CA
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_Sal
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_MOD
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_Lab
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_IDNS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_Di_NFD_Tot
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Advanced_Diploma_and_Diploma_Level_nfd_Total"
+    description: "Total|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_Mng
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_Pro
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_TTW
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_CPS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_CA
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_Sal
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_MOD
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_Lab
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_IDNS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_AdvDi_Di_AdvDi_AsDe_Tot
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Advanced_Diploma_and_Associate_Degree_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_AdvDi_Di_Dip_Mng
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_AdvDi_Di_Dip_Pro
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_AdvDi_Di_Dip_TTW
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_AdvDi_Di_Dip_CPS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_AdvDi_Di_Dip_CA
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_AdvDi_Di_Dip_Sal
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_AdvDi_Di_Dip_MOD
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_AdvDi_Di_Dip_Lab
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_AdvDi_Di_Dip_IDNS
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_AdvDi_Di_Dip_Tot
+    title: "PERSONS_Advanced_Diploma_and_Diploma_Level_Diploma_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_CertIII_IV_Mng
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Cert_CertIII_IV_Pro
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Cert_CertIII_IV_TTW
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Cert_CertIII_IV_CPS
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Cert_CertIII_IV_CA
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Cert_CertIII_IV_Sal
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Cert_CertIII_IV_MOD
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Cert_CertIII_IV_Lab
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Cert_CertIII_IV_IDNS
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Cert_CertIII_IV_Tot
+    title: "PERSONS_Certificate_Level_Certificate_III_and_IV_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_CertI_II_Mng
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Cert_CertI_II_Pro
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Cert_CertI_II_TTW
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Cert_CertI_II_CPS
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Cert_CertI_II_CA
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Cert_CertI_II_Sal
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Cert_CertI_II_MOD
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Cert_CertI_II_Lab
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Cert_CertI_II_IDNS
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Cert_CertI_II_Tot
+    title: "PERSONS_Certificate_Level_Certificate_I_and_II_Level_Total"
+    description: "Total|PERSONS"
+  - name: P_Cert_Cert_nfd_Mng
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Cert_Cert_nfd_Pro
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Cert_Cert_nfd_TTW
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Cert_Cert_nfd_CPS
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Cert_Cert_nfd_CA
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Cert_Cert_nfd_Sal
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Cert_Cert_nfd_MOD
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Cert_Cert_nfd_Lab
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Cert_Cert_nfd_IDNS
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Cert_Cert_nfd_Tot
+    title: "PERSONS_Certificate_Level_Certificate_Level_nfd_Total"
+    description: "Total|PERSONS"
+  - name: P_LE_ID_Mng
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_LE_ID_Pro
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_LE_ID_TTW
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_LE_ID_CPS
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_LE_ID_CA
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_LE_ID_Sal
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_LE_ID_MOD
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_LE_ID_Lab
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_LE_ID_IDNS
+    title: "PERSONS_Level_of_education_inadequately_described_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_LE_ID_Tot
+    title: "PERSONS_Level_of_education_inadequately_described_Total"
+    description: "Total|PERSONS"
+  - name: P_LE_NS_Mng
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_LE_NS_Pro
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_LE_NS_TTW
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_LE_NS_CPS
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_LE_NS_CA
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_LE_NS_Sal
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_LE_NS_MOD
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_LE_NS_Lab
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_LE_NS_IDNS
+    title: "PERSONS_Level_of_education_not_stated_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_LE_NS_Tot
+    title: "PERSONS_Level_of_education_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Mng
+    title: "PERSONS_Total_Occupation_Managers"
+    description: "Occupation: Managers|PERSONS"
+  - name: P_Tot_Pro
+    title: "PERSONS_Total_Occupation_Professionals"
+    description: "Occupation: Professionals|PERSONS"
+  - name: P_Tot_TTW
+    title: "PERSONS_Total_Occupation_Technicians_and_trades_workers"
+    description: "Occupation: Technicians & trades workers|PERSONS"
+  - name: P_Tot_CPS
+    title: "PERSONS_Total_Occupation_Community_and_personal_service_workers"
+    description: "Occupation: Community & personal service workers|PERSONS"
+  - name: P_Tot_CA
+    title: "PERSONS_Total_Occupation_Clerical_and_administrative_workers"
+    description: "Occupation: Clerical & administrative workers|PERSONS"
+  - name: P_Tot_Sal
+    title: "PERSONS_Total_Occupation_Sales_workers"
+    description: "Occupation: Sales workers|PERSONS"
+  - name: P_Tot_MOD
+    title: "PERSONS_Total_Occupation_Machinery_operators_and_drivers"
+    description: "Occupation: Machinery operators & drivers|PERSONS"
+  - name: P_Tot_Lab
+    title: "PERSONS_Total_Occupation_Labourers"
+    description: "Occupation: Labourers|PERSONS"
+  - name: P_Tot_IDNS
+    title: "PERSONS_Total_Occupation_Inadequately_described_Not_stated"
+    description: "Occupation: Inadequately described/ Not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

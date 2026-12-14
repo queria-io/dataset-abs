@@ -1,0 +1,555 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G07 Indigenous Status by Age by Sex"
+description: |-
+  G07 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: A_0_4_y_Indigenous_M
+    title: "0_4_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_0_4_y_Indigenous_F
+    title: "0_4_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_0_4_y_Indigenous_P
+    title: "0_4_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_0_4_y_Non_Indigenous_M
+    title: "0_4_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_0_4_y_Non_Indigenous_F
+    title: "0_4_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_0_4_y_Non_Indigenous_P
+    title: "0_4_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_0_4_y_Indig_stat_ns_M
+    title: "0_4_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_0_4_y_Indig_stat_ns_F
+    title: "0_4_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_0_4_y_Indig_stat_ns_P
+    title: "0_4_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_0_4_y_Tot_M
+    title: "0_4_years_Total_Males"
+    description: "Total: Males"
+  - name: A_0_4_y_Tot_F
+    title: "0_4_years_Total_Females"
+    description: "Total: Females"
+  - name: A_0_4_y_Tot_P
+    title: "0_4_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_5_9_y_Indigenous_M
+    title: "5_9_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_5_9_y_Indigenous_F
+    title: "5_9_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_5_9_y_Indigenous_P
+    title: "5_9_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_5_9_y_Non_Indigenous_M
+    title: "5_9_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_5_9_y_Non_Indigenous_F
+    title: "5_9_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_5_9_y_Non_Indigenous_P
+    title: "5_9_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_5_9_y_Indig_stat_ns_M
+    title: "5_9_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_5_9_y_Indig_stat_ns_F
+    title: "5_9_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_5_9_y_Indig_stat_ns_P
+    title: "5_9_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_5_9_y_Tot_M
+    title: "5_9_years_Total_Males"
+    description: "Total: Males"
+  - name: A_5_9_y_Tot_F
+    title: "5_9_years_Total_Females"
+    description: "Total: Females"
+  - name: A_5_9_y_Tot_P
+    title: "5_9_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_10_14_y_Indigenous_M
+    title: "10_14_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_10_14_y_Indigenous_F
+    title: "10_14_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_10_14_y_Indigenous_P
+    title: "10_14_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_10_14_y_Non_Indig_M
+    title: "10_14_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_10_14_y_Non_Indig_F
+    title: "10_14_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_10_14_y_Non_Indig_P
+    title: "10_14_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_10_14_y_Indig_stat_ns_M
+    title: "10_14_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_10_14_y_Indig_stat_ns_F
+    title: "10_14_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_10_14_y_Indig_stat_ns_P
+    title: "10_14_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_10_14_y_Tot_M
+    title: "10_14_years_Total_Males"
+    description: "Total: Males"
+  - name: A_10_14_y_Tot_F
+    title: "10_14_years_Total_Females"
+    description: "Total: Females"
+  - name: A_10_14_y_Tot_P
+    title: "10_14_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_15_19_y_Indigenous_M
+    title: "15_19_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_15_19_y_Indigenous_F
+    title: "15_19_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_15_19_y_Indigenous_P
+    title: "15_19_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_15_19_y_Non_Indig_M
+    title: "15_19_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_15_19_y_Non_Indig_F
+    title: "15_19_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_15_19_y_Non_Indig_P
+    title: "15_19_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_15_19_y_Indig_stat_ns_M
+    title: "15_19_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_15_19_y_Indig_stat_ns_F
+    title: "15_19_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_15_19_y_Indig_stat_ns_P
+    title: "15_19_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_15_19_y_Tot_M
+    title: "15_19_years_Total_Males"
+    description: "Total: Males"
+  - name: A_15_19_y_Tot_F
+    title: "15_19_years_Total_Females"
+    description: "Total: Females"
+  - name: A_15_19_y_Tot_P
+    title: "15_19_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_20_24_y_Indigenous_M
+    title: "20_24_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_20_24_y_Indigenous_F
+    title: "20_24_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_20_24_y_Indigenous_P
+    title: "20_24_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_20_24_y_Non_Indig_M
+    title: "20_24_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_20_24_y_Non_Indig_F
+    title: "20_24_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_20_24_y_Non_Indig_P
+    title: "20_24_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_20_24_y_Indig_stat_ns_M
+    title: "20_24_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_20_24_y_Indig_stat_ns_F
+    title: "20_24_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_20_24_y_Indig_stat_ns_P
+    title: "20_24_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_20_24_y_Tot_M
+    title: "20_24_years_Total_Males"
+    description: "Total: Males"
+  - name: A_20_24_y_Tot_F
+    title: "20_24_years_Total_Females"
+    description: "Total: Females"
+  - name: A_20_24_y_Tot_P
+    title: "20_24_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_25_29_y_Indigenous_M
+    title: "25_29_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_25_29_y_Indigenous_F
+    title: "25_29_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_25_29_y_Indigenous_P
+    title: "25_29_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_25_29_y_Non_Indig_M
+    title: "25_29_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_25_29_y_Non_Indig_F
+    title: "25_29_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_25_29_y_Non_Indig_P
+    title: "25_29_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_25_29_y_Indig_stat_ns_M
+    title: "25_29_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_25_29_y_Indig_stat_ns_F
+    title: "25_29_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_25_29_y_Indig_stat_ns_P
+    title: "25_29_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_25_29_y_Tot_M
+    title: "25_29_years_Total_Males"
+    description: "Total: Males"
+  - name: A_25_29_y_Tot_F
+    title: "25_29_years_Total_Females"
+    description: "Total: Females"
+  - name: A_25_29_y_Tot_P
+    title: "25_29_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_30_34_y_Indigenous_M
+    title: "30_34_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_30_34_y_Indigenous_F
+    title: "30_34_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_30_34_y_Indigenous_P
+    title: "30_34_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_30_34_y_Non_Indig_M
+    title: "30_34_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_30_34_y_Non_Indig_F
+    title: "30_34_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_30_34_y_Non_Indig_P
+    title: "30_34_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_30_34_y_Indig_stat_ns_M
+    title: "30_34_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_30_34_y_Indig_stat_ns_F
+    title: "30_34_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_30_34_y_Indig_stat_ns_P
+    title: "30_34_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_30_34_y_Tot_M
+    title: "30_34_years_Total_Males"
+    description: "Total: Males"
+  - name: A_30_34_y_Tot_F
+    title: "30_34_years_Total_Females"
+    description: "Total: Females"
+  - name: A_30_34_y_Tot_P
+    title: "30_34_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_35_39_y_Indigenous_M
+    title: "35_39_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_35_39_y_Indigenous_F
+    title: "35_39_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_35_39_y_Indigenous_P
+    title: "35_39_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_35_39_y_Non_Indig_M
+    title: "35_39_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_35_39_y_Non_Indig_F
+    title: "35_39_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_35_39_y_Non_Indig_P
+    title: "35_39_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_35_39_y_Indig_stat_ns_M
+    title: "35_39_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_35_39_y_Indig_stat_ns_F
+    title: "35_39_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_35_39_y_Indig_stat_ns_P
+    title: "35_39_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_35_39_y_Tot_M
+    title: "35_39_years_Total_Males"
+    description: "Total: Males"
+  - name: A_35_39_y_Tot_F
+    title: "35_39_years_Total_Females"
+    description: "Total: Females"
+  - name: A_35_39_y_Tot_P
+    title: "35_39_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_40_44_y_Indigenous_M
+    title: "40_44_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_40_44_y_Indigenous_F
+    title: "40_44_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_40_44_y_Indigenous_P
+    title: "40_44_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_40_44_y_Non_Indig_M
+    title: "40_44_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_40_44_y_Non_Indig_F
+    title: "40_44_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_40_44_y_Non_Indig_P
+    title: "40_44_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_40_44_y_Indig_stat_ns_M
+    title: "40_44_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_40_44_y_Indig_stat_ns_F
+    title: "40_44_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_40_44_y_Indig_stat_ns_P
+    title: "40_44_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_40_44_y_Tot_M
+    title: "40_44_years_Total_Males"
+    description: "Total: Males"
+  - name: A_40_44_y_Tot_F
+    title: "40_44_years_Total_Females"
+    description: "Total: Females"
+  - name: A_40_44_y_Tot_P
+    title: "40_44_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_45_49_y_Indigenous_M
+    title: "45_49_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_45_49_y_Indigenous_F
+    title: "45_49_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_45_49_y_Indigenous_P
+    title: "45_49_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_45_49_y_Non_Indig_M
+    title: "45_49_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_45_49_y_Non_Indig_F
+    title: "45_49_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_45_49_y_Non_Indig_P
+    title: "45_49_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_45_49_y_Indig_stat_ns_M
+    title: "45_49_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_45_49_y_Indig_stat_ns_F
+    title: "45_49_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_45_49_y_Indig_stat_ns_P
+    title: "45_49_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_45_49_y_Tot_M
+    title: "45_49_years_Total_Males"
+    description: "Total: Males"
+  - name: A_45_49_y_Tot_F
+    title: "45_49_years_Total_Females"
+    description: "Total: Females"
+  - name: A_45_49_y_Tot_P
+    title: "45_49_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_50_54_y_Indigenous_M
+    title: "50_54_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_50_54_y_Indigenous_F
+    title: "50_54_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_50_54_y_Indigenous_P
+    title: "50_54_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_50_54_y_Non_Indig_M
+    title: "50_54_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_50_54_y_Non_Indig_F
+    title: "50_54_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_50_54_y_Non_Indig_P
+    title: "50_54_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_50_54_y_Indig_stat_ns_M
+    title: "50_54_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_50_54_y_Indig_stat_ns_F
+    title: "50_54_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_50_54_y_Indig_stat_ns_P
+    title: "50_54_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_50_54_y_Tot_M
+    title: "50_54_years_Total_Males"
+    description: "Total: Males"
+  - name: A_50_54_y_Tot_F
+    title: "50_54_years_Total_Females"
+    description: "Total: Females"
+  - name: A_50_54_y_Tot_P
+    title: "50_54_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_55_59_y_Indigenous_M
+    title: "55_59_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_55_59_y_Indigenous_F
+    title: "55_59_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_55_59_y_Indigenous_P
+    title: "55_59_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_55_59_y_Non_Indig_M
+    title: "55_59_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_55_59_y_Non_Indig_F
+    title: "55_59_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_55_59_y_Non_Indig_P
+    title: "55_59_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_55_59_y_Indig_stat_ns_M
+    title: "55_59_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_55_59_y_Indig_stat_ns_F
+    title: "55_59_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_55_59_y_Indig_stat_ns_P
+    title: "55_59_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_55_59_y_Tot_M
+    title: "55_59_years_Total_Males"
+    description: "Total: Males"
+  - name: A_55_59_y_Tot_F
+    title: "55_59_years_Total_Females"
+    description: "Total: Females"
+  - name: A_55_59_y_Tot_P
+    title: "55_59_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_60_64_y_Indigenous_M
+    title: "60_64_years_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_60_64_y_Indigenous_F
+    title: "60_64_years_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_60_64_y_Indigenous_P
+    title: "60_64_years_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_60_64_y_Non_Indig_M
+    title: "60_64_years_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_60_64_y_Non_Indig_F
+    title: "60_64_years_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_60_64_y_Non_Indig_P
+    title: "60_64_years_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_60_64_y_Indig_stat_ns_M
+    title: "60_64_years_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_60_64_y_Indig_stat_ns_F
+    title: "60_64_years_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_60_64_y_Indig_stat_ns_P
+    title: "60_64_years_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_60_64_y_Tot_M
+    title: "60_64_years_Total_Males"
+    description: "Total: Males"
+  - name: A_60_64_y_Tot_F
+    title: "60_64_years_Total_Females"
+    description: "Total: Females"
+  - name: A_60_64_y_Tot_P
+    title: "60_64_years_Total_Persons"
+    description: "Total: Persons"
+  - name: A_65_y_ov_Indigenous_M
+    title: "65_years_and_over_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: A_65_y_ov_Indigenous_F
+    title: "65_years_and_over_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: A_65_y_ov_Indigenous_P
+    title: "65_years_and_over_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: A_65_y_ov_Non_Indig_M
+    title: "65_years_and_over_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: A_65_y_ov_Non_Indig_F
+    title: "65_years_and_over_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: A_65_y_ov_Non_Indig_P
+    title: "65_years_and_over_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: A_65_y_ov_Indig_stat_ns_M
+    title: "65_years_and_over_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: A_65_y_ov_Indig_stat_ns_F
+    title: "65_years_and_over_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: A_65_y_ov_Indig_stat_ns_P
+    title: "65_years_and_over_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: A_65_y_ov_Tot_M
+    title: "65_years_and_over_Total_Males"
+    description: "Total: Males"
+  - name: A_65_y_ov_Tot_F
+    title: "65_years_and_over_Total_Females"
+    description: "Total: Females"
+  - name: A_65_y_ov_Tot_P
+    title: "65_years_and_over_Total_Persons"
+    description: "Total: Persons"
+  - name: Tot_Indigenous_M
+    title: "Total_Aboriginal_and_or_Torres_Strait_Islander_Males"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Males"
+  - name: Tot_Indigenous_F
+    title: "Total_Aboriginal_and_or_Torres_Strait_Islander_Females"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Females"
+  - name: Tot_Indigenous_P
+    title: "Total_Aboriginal_and_or_Torres_Strait_Islander_Persons"
+    description: "Aboriginal_and_or_Torres_Strait_Islander: Persons"
+  - name: Tot_Non_Indigenous_M
+    title: "Total_Non_Indigenous_Males"
+    description: "Non-Indigenous: Males"
+  - name: Tot_Non_Indigenous_F
+    title: "Total_Non_Indigenous_Females"
+    description: "Non-Indigenous: Females"
+  - name: Tot_Non_Indigenous_P
+    title: "Total_Non_Indigenous_Persons"
+    description: "Non-Indigenous: Persons"
+  - name: Tot_Indig_status_ns_M
+    title: "Total_Indigenous_status_not_stated_Males"
+    description: "Indigenous status not stated: Males"
+  - name: Tot_Indig_status_ns_F
+    title: "Total_Indigenous_status_not_stated_Females"
+    description: "Indigenous status not stated: Females"
+  - name: Tot_Indig_status_ns_P
+    title: "Total_Indigenous_status_not_stated_Persons"
+    description: "Indigenous status not stated: Persons"
+  - name: Tot_Tot_M
+    title: "Total_Total_Males"
+    description: "Total: Males"
+  - name: Tot_Tot_F
+    title: "Total_Total_Females"
+    description: "Total: Females"
+  - name: Tot_Tot_P
+    title: "Total_Total_Persons"
+    description: "Total: Persons"

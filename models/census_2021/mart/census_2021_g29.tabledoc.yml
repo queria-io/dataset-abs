@@ -1,0 +1,153 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G29 Family Composition"
+description: |-
+  G29 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Families and persons in families in occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: CF_no_children_F
+    title: "Couple_family_with_no_children_Families"
+    description: "Families"
+  - name: CF_no_children_P
+    title: "Couple_family_with_no_children_Persons"
+    description: "Persons"
+  - name: CF_ChU15_a_DSs_a_NdCh_F
+    title: "Couple_family_with_children_under_15_and_dependent_students_and_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_ChU15_a_DSs_a_NdCh_P
+    title: "Couple_family_with_children_under_15_and_dependent_students_and_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_ChU15_a_DSs_a_no_NdCh_F
+    title: "Couple_family_with_children_under_15_and_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_ChU15_a_DSs_a_no_NdCh_P
+    title: "Couple_family_with_children_under_15_and_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_ChU15_a_no_DSs_a_NdCh_F
+    title: "Couple_family_with_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_ChU15_a_no_DSs_a_NdCh_P
+    title: "Couple_family_with_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_ChU15_a_no_DSs_a_no_NdCh_F
+    title: "Couple_family_with_children_under_15_and_no_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_ChU15_a_no_DSs_a_no_NdCh_P
+    title: "Couple_family_with_children_under_15_and_no_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_ChU15_a_Total_F
+    title: "Couple_family_with_children_under_15_and_Total_Families"
+    description: "Families"
+  - name: CF_ChU15_a_Total_P
+    title: "Couple_family_with_children_under_15_and_Total_Persons"
+    description: "Persons"
+  - name: CF_no_ChU15_a_DSs_a_NdCh_F
+    title: "Couple_family_with_no_children_under_15_and_with_dependent_students_and_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_no_ChU15_a_DSs_a_NdCh_P
+    title: "Couple_family_with_no_children_under_15_and_with_dependent_students_and_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_no_ChU15_a_DSs_a_no_NdCh_F
+    title: "Couple_family_with_no_children_under_15_and_with_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_no_ChU15_a_DSs_a_no_NdCh_P
+    title: "Couple_family_with_no_children_under_15_and_with_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_no_ChU15_a_no_DSs_a_NdCh_F
+    title: "Couple_family_with_no_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Families"
+    description: "Families"
+  - name: CF_no_ChU15_a_no_DSs_a_NdCh_P
+    title: "Couple_family_with_no_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Persons"
+    description: "Persons"
+  - name: CF_no_ChU15_a_Total_F
+    title: "Couple_family_with_no_children_under_15_and_Total_Families"
+    description: "Families"
+  - name: CF_no_ChU15_a_Total_P
+    title: "Couple_family_with_no_children_under_15_and_Total_Persons"
+    description: "Persons"
+  - name: CF_Total_F
+    title: "Couple_family_with_Total_Families"
+    description: "Families"
+  - name: CF_Total_P
+    title: "Couple_family_with_Total_Persons"
+    description: "Persons"
+  - name: OPF_ChU15_a_DSs_a_NdCh_F
+    title: "One_parent_family_with_children_under_15_and_dependent_students_and_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_ChU15_a_DSs_a_NdCh_P
+    title: "One_parent_family_with_children_under_15_and_dependent_students_and_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_ChU15_a_DSs_a_no_NdCh_F
+    title: "One_parent_family_with_children_under_15_and_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_ChU15_a_DSs_a_no_NdCh_P
+    title: "One_parent_family_with_children_under_15_and_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_ChU15_a_no_DSs_a_NdCh_F
+    title: "One_parent_family_with_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_ChU15_a_no_DSs_a_NdCh_P
+    title: "One_parent_family_with_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_ChU15_a_no_DSs_no_NdCh_F
+    title: "One_parent_family_with_children_under_15_and_no_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_ChU15_a_no_DSs_no_NdCh_P
+    title: "One_parent_family_with_children_under_15_and_no_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_ChU15_a_Total_F
+    title: "One_parent_family_with_children_under_15_and_Total_Families"
+    description: "Families"
+  - name: OPF_ChU15_a_Total_P
+    title: "One_parent_family_with_children_under_15_and_Total_Persons"
+    description: "Persons"
+  - name: OPF_no_ChU15_a_DSs_a_NdCh_F
+    title: "One_parent_family_with_no_children_under_15_and_with_dependent_students_and_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_no_ChU15_a_DSs_a_NdCh_P
+    title: "One_parent_family_with_no_children_under_15_and_with_dependent_students_and_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_no_ChU15_a_DSs_no_NdCh_F
+    title: "One_parent_family_with_no_children_under_15_and_with_dependent_students_and_no_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_no_ChU15_a_DSs_no_NdCh_P
+    title: "One_parent_family_with_no_children_under_15_and_with_dependent_students_and_no_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_no_ChU15_no_DSs_a_NdCh_F
+    title: "One_parent_family_with_no_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Families"
+    description: "Families"
+  - name: OPF_no_ChU15_no_DSs_a_NdCh_P
+    title: "One_parent_family_with_no_children_under_15_and_no_dependent_students_and_with_non_dependent_children_Persons"
+    description: "Persons"
+  - name: OPF_no_ChU15_a_Total_F
+    title: "One_parent_family_with_no_children_under_15_and_Total_Families"
+    description: "Families"
+  - name: OPF_no_ChU15_a_Total_P
+    title: "One_parent_family_with_no_children_under_15_and_Total_Persons"
+    description: "Persons"
+  - name: OPF_Total_F
+    title: "One_parent_family_with_Total_Families"
+    description: "Families"
+  - name: OPF_Total_P
+    title: "One_parent_family_with_Total_Persons"
+    description: "Persons"
+  - name: Other_family_F
+    title: "Other_family_Families"
+    description: "Families"
+  - name: Other_family_P
+    title: "Other_family_Persons"
+    description: "Persons"
+  - name: Total_F
+    title: "Total_Families"
+    description: "Families"
+  - name: Total_P
+    title: "Total_Persons"
+    description: "Persons"

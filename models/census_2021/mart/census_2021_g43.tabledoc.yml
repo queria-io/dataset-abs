@@ -1,0 +1,213 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G43 Selected Labour Force Education and Migration Characteristics by Sex"
+description: |-
+  G43 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: P_15_yrs_over_M
+    title: "Persons_aged_15_years_and_over_Males"
+    description: "Males"
+  - name: P_15_yrs_over_F
+    title: "Persons_aged_15_years_and_over_Females"
+    description: "Females"
+  - name: P_15_yrs_over_P
+    title: "Persons_aged_15_years_and_over_Persons"
+    description: "Persons"
+  - name: lfs_Emplyed_wrked_full_time_M
+    title: "Labour_force_status_Employed_worked_full_time_Males"
+    description: "Males"
+  - name: lfs_Emplyed_wrked_full_time_F
+    title: "Labour_force_status_Employed_worked_full_time_Females"
+    description: "Females"
+  - name: lfs_Emplyed_wrked_full_time_P
+    title: "Labour_force_status_Employed_worked_full_time_Persons"
+    description: "Persons"
+  - name: lfs_Emplyed_wrked_part_time_M
+    title: "Labour_force_status_Employed_worked_part_time_Males"
+    description: "Males"
+  - name: lfs_Emplyed_wrked_part_time_F
+    title: "Labour_force_status_Employed_worked_part_time_Females"
+    description: "Females"
+  - name: lfs_Emplyed_wrked_part_time_P
+    title: "Labour_force_status_Employed_worked_part_time_Persons"
+    description: "Persons"
+  - name: lfs_Employed_away_from_work_M
+    title: "Labour_force_status_Employed_away_from_work_Males"
+    description: "Males"
+  - name: lfs_Employed_away_from_work_F
+    title: "Labour_force_status_Employed_away_from_work_Females"
+    description: "Females"
+  - name: lfs_Employed_away_from_work_P
+    title: "Labour_force_status_Employed_away_from_work_Persons"
+    description: "Persons"
+  - name: lfs_Unmplyed_lookng_for_wrk_M
+    title: "Labour_force_status_Unemployed_looking_for_work_Males"
+    description: "Males"
+  - name: lfs_Unmplyed_lookng_for_wrk_F
+    title: "Labour_force_status_Unemployed_looking_for_work_Females"
+    description: "Females"
+  - name: lfs_Unmplyed_lookng_for_wrk_P
+    title: "Labour_force_status_Unemployed_looking_for_work_Persons"
+    description: "Persons"
+  - name: lfs_Tot_LF_M
+    title: "Labour_force_status_Total_labour_force_Males"
+    description: "Males"
+  - name: lfs_Tot_LF_F
+    title: "Labour_force_status_Total_labour_force_Females"
+    description: "Females"
+  - name: lfs_Tot_LF_P
+    title: "Labour_force_status_Total_labour_force_Persons"
+    description: "Persons"
+  - name: lfs_N_the_labour_force_M
+    title: "Labour_force_status_Not_in_the_labour_force_Males"
+    description: "Males"
+  - name: lfs_N_the_labour_force_F
+    title: "Labour_force_status_Not_in_the_labour_force_Females"
+    description: "Females"
+  - name: lfs_N_the_labour_force_P
+    title: "Labour_force_status_Not_in_the_labour_force_Persons"
+    description: "Persons"
+  - name: Percent_Unem_loyment_M
+    title: "Labour_force_status_Percent_Unemployment_Males"
+    description: "Males"
+  - name: Percent_Unem_loyment_F
+    title: "Labour_force_status_Percent_Unemployment_Females"
+    description: "Females"
+  - name: Percent_Unem_loyment_P
+    title: "Labour_force_status_Percent_Unemployment_Persons"
+    description: "Persons"
+  - name: Percnt_LabForc_prticipation_M
+    title: "Labour_force_status_Percent_Labour_force_participation_Males"
+    description: "Males"
+  - name: Percnt_LabForc_prticipation_F
+    title: "Labour_force_status_Percent_Labour_force_participation_Females"
+    description: "Females"
+  - name: Percnt_LabForc_prticipation_P
+    title: "Labour_force_status_Percent_Labour_force_participation_Persons"
+    description: "Persons"
+  - name: Percnt_Employment_to_populn_M
+    title: "Labour_force_status_Percent_Employment_to_population_Males"
+    description: "Males"
+  - name: Percnt_Employment_to_populn_F
+    title: "Labour_force_status_Percent_Employment_to_population_Females"
+    description: "Females"
+  - name: Percnt_Employment_to_populn_P
+    title: "Labour_force_status_Percent_Employment_to_population_Persons"
+    description: "Persons"
+  - name: non_sch_qual_PostGrad_Dgre_M
+    title: "Highest_non_school_qualifications_Postgraduate_Degree_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_PostGrad_Dgre_F
+    title: "Highest_non_school_qualifications_Postgraduate_Degree_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_PostGrad_Dgre_P
+    title: "Highest_non_school_qualifications_Postgraduate_Degree_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Gr_Dip_Gr_Crt_M
+    title: "Highest_non_school_qualifications_Graduate_Diploma_and_Graduate_Certificate_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_Gr_Dip_Gr_Crt_F
+    title: "Highest_non_school_qualifications_Graduate_Diploma_and_Graduate_Certificate_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_Gr_Dip_Gr_Crt_P
+    title: "Highest_non_school_qualifications_Graduate_Diploma_and_Graduate_Certificate_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Bchelr_Degree_M
+    title: "Highest_non_school_qualifications_Bachelor_Degree_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_Bchelr_Degree_F
+    title: "Highest_non_school_qualifications_Bachelor_Degree_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_Bchelr_Degree_P
+    title: "Highest_non_school_qualifications_Bachelor_Degree_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Advnd_Dip_Dip_M
+    title: "Highest_non_school_qualifications_Advanced_Diploma_and_Diploma_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_Advnd_Dip_Dip_F
+    title: "Highest_non_school_qualifications_Advanced_Diploma_and_Diploma_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_Advnd_Dip_Dip_P
+    title: "Highest_non_school_qualifications_Advanced_Diploma_and_Diploma_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Cert3a4_Level_M
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_III_and_IV_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_Cert3a4_Level_F
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_III_and_IV_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_Cert3a4_Level_P
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_III_and_IV_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Cert1a2_Level_M
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_I_and_II_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_Cert1a2_Level_F
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_I_and_II_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_Cert1a2_Level_P
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_I_and_II_Level_Persons"
+    description: "Persons"
+  - name: non_sch_qual_Certnfd_Level_M
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_Level_nfd_Males"
+    description: "Males"
+  - name: non_sch_qual_Certnfd_Level_F
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_Level_nfd_Females"
+    description: "Females"
+  - name: non_sch_qual_Certnfd_Level_P
+    title: "Highest_non_school_qualifications_Certificate_Level_Certificate_Level_nfd_Persons"
+    description: "Persons"
+  - name: non_sch_qual_CertTot_Level_M
+    title: "Highest_non_school_qualifications_Certificate_Level_Total_Certificate_Level_Males"
+    description: "Males"
+  - name: non_sch_qual_CertTot_Level_F
+    title: "Highest_non_school_qualifications_Certificate_Level_Total_Certificate_Level_Females"
+    description: "Females"
+  - name: non_sch_qual_CertTot_Level_P
+    title: "Highest_non_school_qualifications_Certificate_Level_Total_Certificate_Level_Persons"
+    description: "Persons"
+  - name: Migtn_Lvd_same_add_1_yr_ago_M
+    title: "Migration_Lived_at_same_address_1_year_ago_Males"
+    description: "Males"
+  - name: Migtn_Lvd_same_add_1_yr_ago_F
+    title: "Migration_Lived_at_same_address_1_year_ago_Females"
+    description: "Females"
+  - name: Migtn_Lvd_same_add_1_yr_ago_P
+    title: "Migration_Lived_at_same_address_1_year_ago_Persons"
+    description: "Persons"
+  - name: Migtn_Lvd_Diff_add_1_yr_ago_M
+    title: "Migration_Lived_at_different_address_1_year_ago_Males"
+    description: "Males"
+  - name: Migtn_Lvd_Diff_add_1_yr_ago_F
+    title: "Migration_Lived_at_different_address_1_year_ago_Females"
+    description: "Females"
+  - name: Migtn_Lvd_Diff_add_1_yr_ago_P
+    title: "Migration_Lived_at_different_address_1_year_ago_Persons"
+    description: "Persons"
+  - name: Migtn_Lvd_sme_add_5_yrs_ago_M
+    title: "Migration_Lived_at_same_address_5_years_ago_Males"
+    description: "Males"
+  - name: Migtn_Lvd_sme_add_5_yrs_ago_F
+    title: "Migration_Lived_at_same_address_5_years_ago_Females"
+    description: "Females"
+  - name: Migtn_Lvd_sme_add_5_yrs_ago_P
+    title: "Migration_Lived_at_same_address_5_years_ago_Persons"
+    description: "Persons"
+  - name: Mign_Lvd_Diff_add_5_yrs_ago_M
+    title: "Migration_Lived_at_different_address_5_years_ago_Males"
+    description: "Males"
+  - name: Mign_Lvd_Diff_add_5_yrs_ago_F
+    title: "Migration_Lived_at_different_address_5_years_ago_Females"
+    description: "Females"
+  - name: Mign_Lvd_Diff_add_5_yrs_ago_P
+    title: "Migration_Lived_at_different_address_5_years_ago_Persons"
+    description: "Persons"

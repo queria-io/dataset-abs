@@ -1,0 +1,2553 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G13 Language Used at Home by Proficiency in Spoken English by Sex"
+description: |-
+  G13 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: MSEO_SEO
+    title: "MALES_Speaks_English_only_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MSEO_UOLSE_VWorW
+    title: "MALES_Speaks_English_only_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MSEO_UOLSE_NWorNAA
+    title: "MALES_Speaks_English_only_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MSEO_UOLSE_Tot
+    title: "MALES_Speaks_English_only_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MSEO_NS
+    title: "MALES_Speaks_English_only_Not_stated"
+    description: "Not stated|MALES"
+  - name: MSEO_Tot
+    title: "MALES_Speaks_English_only_Total"
+    description: "Total|MALES"
+  - name: MOL_Afrikaans_SEO
+    title: "MALES_Uses_other_language_Afrikaans_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Afrikaans_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Afrikaans_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Afrikaans_UOLSE_Tot
+    title: "MALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Afrikaans_NS
+    title: "MALES_Uses_other_language_Afrikaans_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Afrikaans_Tot
+    title: "MALES_Uses_other_language_Afrikaans_Total"
+    description: "Total|MALES"
+  - name: MOL_Arabic_SEO
+    title: "MALES_Uses_other_language_Arabic_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Arabic_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Arabic_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Arabic_UOLSE_Tot
+    title: "MALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Arabic_NS
+    title: "MALES_Uses_other_language_Arabic_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Arabic_Tot
+    title: "MALES_Uses_other_language_Arabic_Total"
+    description: "Total|MALES"
+  - name: MOL_AIndLng_SEO
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_AIndLng_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_AIndLng_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_AIndLng_UOLSE_Tot
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_AIndLng_NS
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_AIndLng_Tot
+    title: "MALES_Uses_other_language_Australian_Indigenous_Languages_Total"
+    description: "Total|MALES"
+  - name: MOL_CL_Canton_SEO
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_CL_Canton_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_CL_Canton_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_CL_Canton_UOLSE_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_CL_Canton_NS
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_CL_Canton_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Cantonese_Total"
+    description: "Total|MALES"
+  - name: MOL_CL_Mandarin_SEO
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_CL_Mandarin_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_CL_Mandarin_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_CL_Mandarin_UOLSE_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_CL_Mandarin_NS
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_CL_Mandarin_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Mandarin_Total"
+    description: "Total|MALES"
+  - name: MOL_CL_Oth_SEO
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_CL_Oth_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_CL_Oth_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_CL_Oth_UOLSE_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_CL_Oth_NS
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_CL_Oth_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Other_Total"
+    description: "Total|MALES"
+  - name: MOL_CL_Tot_SEO
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_CL_Tot_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_CL_Tot_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_CL_Tot_UOLSE_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_CL_Tot_NS
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_CL_Tot_Tot
+    title: "MALES_Uses_other_language_Chinese_languages_Total_Total"
+    description: "Total|MALES"
+  - name: MOL_Croatian_SEO
+    title: "MALES_Uses_other_language_Croatian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Croatian_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Croatian_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Croatian_UOLSE_Tot
+    title: "MALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Croatian_NS
+    title: "MALES_Uses_other_language_Croatian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Croatian_Tot
+    title: "MALES_Uses_other_language_Croatian_Total"
+    description: "Total|MALES"
+  - name: MOL_French_SEO
+    title: "MALES_Uses_other_language_French_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_French_UOLSE_VWorW
+    title: "MALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_French_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_French_UOLSE_Tot
+    title: "MALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_French_NS
+    title: "MALES_Uses_other_language_French_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_French_Tot
+    title: "MALES_Uses_other_language_French_Total"
+    description: "Total|MALES"
+  - name: MOL_German_SEO
+    title: "MALES_Uses_other_language_German_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_German_UOLSE_VWorW
+    title: "MALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_German_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_German_UOLSE_Tot
+    title: "MALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_German_NS
+    title: "MALES_Uses_other_language_German_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_German_Tot
+    title: "MALES_Uses_other_language_German_Total"
+    description: "Total|MALES"
+  - name: MOL_Greek_SEO
+    title: "MALES_Uses_other_language_Greek_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Greek_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Greek_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Greek_UOLSE_Tot
+    title: "MALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Greek_NS
+    title: "MALES_Uses_other_language_Greek_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Greek_Tot
+    title: "MALES_Uses_other_language_Greek_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Bengali_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Bengali_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Bengali_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Bengali_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Bengali_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Bengali_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Bengali_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Guj_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Guj_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Guj_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Guj_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Guj_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Guj_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Hindi_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Hindi_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Hindi_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Hindi_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Hindi_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Hindi_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Hindi_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Nepali_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Nepali_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Nepali_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Nepali_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Nepali_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Nepali_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Nepali_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Punjabi_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Punjabi_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Punjabi_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Punjabi_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Punjabi_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Punjabi_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Sinhal_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Sinhal_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Sinhal_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Sinhal_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Sinhal_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Sinhal_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Urdu_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Urdu_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Urdu_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Urdu_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Urdu_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Urdu_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Urdu_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Oth_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Oth_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Oth_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Oth_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Oth_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Oth_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Other_Total"
+    description: "Total|MALES"
+  - name: MOL_IAL_Tot_SEO
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_IAL_Tot_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_IAL_Tot_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_IAL_Tot_UOLSE_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_IAL_Tot_NS
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_IAL_Tot_Tot
+    title: "MALES_Uses_other_language_Indo_Aryan_languages_Total_Total"
+    description: "Total|MALES"
+  - name: MOL_Italian_SEO
+    title: "MALES_Uses_other_language_Italian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Italian_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Italian_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Italian_UOLSE_Tot
+    title: "MALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Italian_NS
+    title: "MALES_Uses_other_language_Italian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Italian_Tot
+    title: "MALES_Uses_other_language_Italian_Total"
+    description: "Total|MALES"
+  - name: MOL_Japan_SEO
+    title: "MALES_Uses_other_language_Japanese_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Japan_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Japan_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Japan_UOLSE_Tot
+    title: "MALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Japan_NS
+    title: "MALES_Uses_other_language_Japanese_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Japan_Tot
+    title: "MALES_Uses_other_language_Japanese_Total"
+    description: "Total|MALES"
+  - name: MOL_Khmer_SEO
+    title: "MALES_Uses_other_language_Khmer_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Khmer_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Khmer_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Khmer_UOLSE_Tot
+    title: "MALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Khmer_NS
+    title: "MALES_Uses_other_language_Khmer_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Khmer_Tot
+    title: "MALES_Uses_other_language_Khmer_Total"
+    description: "Total|MALES"
+  - name: MOL_Korean_SEO
+    title: "MALES_Uses_other_language_Korean_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Korean_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Korean_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Korean_UOLSE_Tot
+    title: "MALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Korean_NS
+    title: "MALES_Uses_other_language_Korean_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Korean_Tot
+    title: "MALES_Uses_other_language_Korean_Total"
+    description: "Total|MALES"
+  - name: MOL_Macedon_SEO
+    title: "MALES_Uses_other_language_Macedonian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Macedon_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Macedon_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Macedon_UOLSE_Tot
+    title: "MALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Macedon_NS
+    title: "MALES_Uses_other_language_Macedonian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Macedon_Tot
+    title: "MALES_Uses_other_language_Macedonian_Total"
+    description: "Total|MALES"
+  - name: MOL_Malayalam_SEO
+    title: "MALES_Uses_other_language_Malayalam_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Malayalam_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Malayalam_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Malayalam_UOLSE_Tot
+    title: "MALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Malayalam_NS
+    title: "MALES_Uses_other_language_Malayalam_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Malayalam_Tot
+    title: "MALES_Uses_other_language_Malayalam_Total"
+    description: "Total|MALES"
+  - name: MOL_Persian_ED_SEO
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Persian_ED_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Persian_ED_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Persian_ED_UOLSE_Tot
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Persian_ED_NS
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Persian_ED_Tot
+    title: "MALES_Uses_other_language_Persian_excluding_Dari_Total"
+    description: "Total|MALES"
+  - name: MOL_Polish_SEO
+    title: "MALES_Uses_other_language_Polish_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Polish_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Polish_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Polish_UOLSE_Tot
+    title: "MALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Polish_NS
+    title: "MALES_Uses_other_language_Polish_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Polish_Tot
+    title: "MALES_Uses_other_language_Polish_Total"
+    description: "Total|MALES"
+  - name: MOL_Portuguese_SEO
+    title: "MALES_Uses_other_language_Portuguese_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Portuguese_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Portuguese_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Portuguese_UOLSE_Tot
+    title: "MALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Portuguese_NS
+    title: "MALES_Uses_other_language_Portuguese_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Portuguese_Tot
+    title: "MALES_Uses_other_language_Portuguese_Total"
+    description: "Total|MALES"
+  - name: MOL_Russian_SEO
+    title: "MALES_Uses_other_language_Russian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Russian_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Russian_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Russian_UOLSE_Tot
+    title: "MALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Russian_NS
+    title: "MALES_Uses_other_language_Russian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Russian_Tot
+    title: "MALES_Uses_other_language_Russian_Total"
+    description: "Total|MALES"
+  - name: MOL_Samoan_SEO
+    title: "MALES_Uses_other_language_Samoan_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Samoan_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Samoan_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Samoan_UOLSE_Tot
+    title: "MALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Samoan_NS
+    title: "MALES_Uses_other_language_Samoan_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Samoan_Tot
+    title: "MALES_Uses_other_language_Samoan_Total"
+    description: "Total|MALES"
+  - name: MOL_Serbian_SEO
+    title: "MALES_Uses_other_language_Serbian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Serbian_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Serbian_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Serbian_UOLSE_Tot
+    title: "MALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Serbian_NS
+    title: "MALES_Uses_other_language_Serbian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Serbian_Tot
+    title: "MALES_Uses_other_language_Serbian_Total"
+    description: "Total|MALES"
+  - name: MOL_SAL_Filipin_SEO
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_SAL_Filipin_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_SAL_Filipin_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_SAL_Filipin_UOLSE_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_SAL_Filipin_NS
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_SAL_Filipin_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Total"
+    description: "Total|MALES"
+  - name: MOL_SAL_Indon_SEO
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_SAL_Indon_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_SAL_Indon_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_SAL_Indon_UOLSE_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_SAL_Indon_NS
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_SAL_Indon_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Total"
+    description: "Total|MALES"
+  - name: MOL_SAL_Tagalog_SEO
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_SAL_Tagalog_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_SAL_Tagalog_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_SAL_Tagalog_UOLSE_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_SAL_Tagalog_NS
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_SAL_Tagalog_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Total"
+    description: "Total|MALES"
+  - name: MOL_SAL_Oth_SEO
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_SAL_Oth_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_SAL_Oth_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_SAL_Oth_UOLSE_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_SAL_Oth_NS
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_SAL_Oth_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Total"
+    description: "Total|MALES"
+  - name: MOL_SAL_Tot_SEO
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_SAL_Tot_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_SAL_Tot_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_SAL_Tot_UOLSE_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_SAL_Tot_NS
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_SAL_Tot_Tot
+    title: "MALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Total"
+    description: "Total|MALES"
+  - name: MOL_Spanish_SEO
+    title: "MALES_Uses_other_language_Spanish_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Spanish_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Spanish_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Spanish_UOLSE_Tot
+    title: "MALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Spanish_NS
+    title: "MALES_Uses_other_language_Spanish_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Spanish_Tot
+    title: "MALES_Uses_other_language_Spanish_Total"
+    description: "Total|MALES"
+  - name: MOL_Tamil_SEO
+    title: "MALES_Uses_other_language_Tamil_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Tamil_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Tamil_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Tamil_UOLSE_Tot
+    title: "MALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Tamil_NS
+    title: "MALES_Uses_other_language_Tamil_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Tamil_Tot
+    title: "MALES_Uses_other_language_Tamil_Total"
+    description: "Total|MALES"
+  - name: MOL_Thai_SEO
+    title: "MALES_Uses_other_language_Thai_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Thai_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Thai_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Thai_UOLSE_Tot
+    title: "MALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Thai_NS
+    title: "MALES_Uses_other_language_Thai_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Thai_Tot
+    title: "MALES_Uses_other_language_Thai_Total"
+    description: "Total|MALES"
+  - name: MOL_Turkish_SEO
+    title: "MALES_Uses_other_language_Turkish_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Turkish_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Turkish_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Turkish_UOLSE_Tot
+    title: "MALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Turkish_NS
+    title: "MALES_Uses_other_language_Turkish_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Turkish_Tot
+    title: "MALES_Uses_other_language_Turkish_Total"
+    description: "Total|MALES"
+  - name: MOL_Vietnamese_SEO
+    title: "MALES_Uses_other_language_Vietnamese_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Vietnamese_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Vietnamese_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Vietnamese_UOLSE_Tot
+    title: "MALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Vietnamese_NS
+    title: "MALES_Uses_other_language_Vietnamese_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Vietnamese_Tot
+    title: "MALES_Uses_other_language_Vietnamese_Total"
+    description: "Total|MALES"
+  - name: MOL_Oth_SEO
+    title: "MALES_Uses_other_language_Other_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Oth_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Oth_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Oth_UOLSE_Tot
+    title: "MALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Oth_NS
+    title: "MALES_Uses_other_language_Other_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Oth_Tot
+    title: "MALES_Uses_other_language_Other_Total"
+    description: "Total|MALES"
+  - name: MOL_Tot_SEO
+    title: "MALES_Uses_other_language_Total_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: MOL_Tot_UOLSE_VWorW
+    title: "MALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: MOL_Tot_UOLSE_NWorNAA
+    title: "MALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: MOL_Tot_UOLSE_Tot
+    title: "MALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: MOL_Tot_NS
+    title: "MALES_Uses_other_language_Total_Not_stated"
+    description: "Not stated|MALES"
+  - name: MOL_Tot_Tot
+    title: "MALES_Uses_other_language_Total_Total"
+    description: "Total|MALES"
+  - name: M_LUatH_NS_SEO
+    title: "MALES_Language_used_at_home_not_stated_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: M_LUatH_NS_UOLSE_VWorW
+    title: "MALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: M_LUatH_NS_UOLSE_NWorNAA
+    title: "MALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: M_LUatH_NS_UOLSE_Tot
+    title: "MALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: M_LUatH_NS_NS
+    title: "MALES_Language_used_at_home_not_stated_Not_stated"
+    description: "Not stated|MALES"
+  - name: M_LUatH_NS_Tot
+    title: "MALES_Language_used_at_home_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_SEO
+    title: "MALES_Total_Speaks_English_only"
+    description: "Speaks English only|MALES"
+  - name: M_Tot_UOLSE_VWorW
+    title: "MALES_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|MALES"
+  - name: M_Tot_UOLSE_NWorNAA
+    title: "MALES_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|MALES"
+  - name: M_Tot_UOLSE_Tot
+    title: "MALES_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|MALES"
+  - name: M_Tot_NS
+    title: "MALES_Total_Not_stated"
+    description: "Not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: FSEO_SEO
+    title: "FEMALES_Speaks_English_only_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FSEO_UOLSE_VWorW
+    title: "FEMALES_Speaks_English_only_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FSEO_UOLSE_NWorNAA
+    title: "FEMALES_Speaks_English_only_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FSEO_UOLSE_Tot
+    title: "FEMALES_Speaks_English_only_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FSEO_NS
+    title: "FEMALES_Speaks_English_only_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FSEO_Tot
+    title: "FEMALES_Speaks_English_only_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Afrikaans_SEO
+    title: "FEMALES_Uses_other_language_Afrikaans_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Afrikaans_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Afrikaans_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Afrikaans_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Afrikaans_NS
+    title: "FEMALES_Uses_other_language_Afrikaans_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Afrikaans_Tot
+    title: "FEMALES_Uses_other_language_Afrikaans_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Arabic_SEO
+    title: "FEMALES_Uses_other_language_Arabic_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Arabic_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Arabic_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Arabic_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Arabic_NS
+    title: "FEMALES_Uses_other_language_Arabic_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Arabic_Tot
+    title: "FEMALES_Uses_other_language_Arabic_Total"
+    description: "Total|FEMALES"
+  - name: FOL_AIndLng_SEO
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_AIndLng_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_AIndLng_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_AIndLng_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_AIndLng_NS
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_AIndLng_Tot
+    title: "FEMALES_Uses_other_language_Australian_Indigenous_Languages_Total"
+    description: "Total|FEMALES"
+  - name: FOL_CL_Canton_SEO
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_CL_Canton_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_CL_Canton_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_CL_Canton_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_CL_Canton_NS
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_CL_Canton_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Cantonese_Total"
+    description: "Total|FEMALES"
+  - name: FOL_CL_Mandarin_SEO
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_CL_Mandarin_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_CL_Mandarin_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_CL_Mandarin_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_CL_Mandarin_NS
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_CL_Mandarin_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Mandarin_Total"
+    description: "Total|FEMALES"
+  - name: FOL_CL_Oth_SEO
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_CL_Oth_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_CL_Oth_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_CL_Oth_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_CL_Oth_NS
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_CL_Oth_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Other_Total"
+    description: "Total|FEMALES"
+  - name: FOL_CL_Tot_SEO
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_CL_Tot_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_CL_Tot_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_CL_Tot_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_CL_Tot_NS
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_CL_Tot_Tot
+    title: "FEMALES_Uses_other_language_Chinese_languages_Total_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Croatian_SEO
+    title: "FEMALES_Uses_other_language_Croatian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Croatian_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Croatian_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Croatian_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Croatian_NS
+    title: "FEMALES_Uses_other_language_Croatian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Croatian_Tot
+    title: "FEMALES_Uses_other_language_Croatian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_French_SEO
+    title: "FEMALES_Uses_other_language_French_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_French_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_French_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_French_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_French_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_French_NS
+    title: "FEMALES_Uses_other_language_French_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_French_Tot
+    title: "FEMALES_Uses_other_language_French_Total"
+    description: "Total|FEMALES"
+  - name: FOL_German_SEO
+    title: "FEMALES_Uses_other_language_German_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_German_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_German_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_German_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_German_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_German_NS
+    title: "FEMALES_Uses_other_language_German_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_German_Tot
+    title: "FEMALES_Uses_other_language_German_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Greek_SEO
+    title: "FEMALES_Uses_other_language_Greek_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Greek_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Greek_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Greek_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Greek_NS
+    title: "FEMALES_Uses_other_language_Greek_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Greek_Tot
+    title: "FEMALES_Uses_other_language_Greek_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Bengali_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Bengali_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Bengali_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Bengali_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Bengali_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Bengali_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Bengali_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Guj_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Guj_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Guj_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Guj_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Guj_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Guj_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Gujarati_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Hindi_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Hindi_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Hindi_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Hindi_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Hindi_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Hindi_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Hindi_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Nepali_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Nepali_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Nepali_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Nepali_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Nepali_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Nepali_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Nepali_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Punjabi_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Punjabi_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Punjabi_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Punjabi_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Punjabi_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Punjabi_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Punjabi_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Sinhal_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Sinhal_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Sinhal_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Sinhal_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Sinhal_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Sinhal_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Sinhalese_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Urdu_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Urdu_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Urdu_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Urdu_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Urdu_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Urdu_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Urdu_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Oth_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Oth_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Oth_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Oth_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Oth_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Oth_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Other_Total"
+    description: "Total|FEMALES"
+  - name: FOL_IAL_Tot_SEO
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_IAL_Tot_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_IAL_Tot_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_IAL_Tot_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_IAL_Tot_NS
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_IAL_Tot_Tot
+    title: "FEMALES_Uses_other_language_Indo_Aryan_languages_Total_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Italian_SEO
+    title: "FEMALES_Uses_other_language_Italian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Italian_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Italian_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Italian_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Italian_NS
+    title: "FEMALES_Uses_other_language_Italian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Italian_Tot
+    title: "FEMALES_Uses_other_language_Italian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Japan_SEO
+    title: "FEMALES_Uses_other_language_Japanese_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Japan_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Japan_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Japan_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Japan_NS
+    title: "FEMALES_Uses_other_language_Japanese_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Japan_Tot
+    title: "FEMALES_Uses_other_language_Japanese_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Khmer_SEO
+    title: "FEMALES_Uses_other_language_Khmer_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Khmer_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Khmer_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Khmer_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Khmer_NS
+    title: "FEMALES_Uses_other_language_Khmer_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Khmer_Tot
+    title: "FEMALES_Uses_other_language_Khmer_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Korean_SEO
+    title: "FEMALES_Uses_other_language_Korean_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Korean_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Korean_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Korean_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Korean_NS
+    title: "FEMALES_Uses_other_language_Korean_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Korean_Tot
+    title: "FEMALES_Uses_other_language_Korean_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Macedon_SEO
+    title: "FEMALES_Uses_other_language_Macedonian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Macedon_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Macedon_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Macedon_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Macedon_NS
+    title: "FEMALES_Uses_other_language_Macedonian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Macedon_Tot
+    title: "FEMALES_Uses_other_language_Macedonian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Malayalam_SEO
+    title: "FEMALES_Uses_other_language_Malayalam_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Malayalam_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Malayalam_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Malayalam_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Malayalam_NS
+    title: "FEMALES_Uses_other_language_Malayalam_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Malayalam_Tot
+    title: "FEMALES_Uses_other_language_Malayalam_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Persian_ED_SEO
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Persian_ED_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Persian_ED_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Persian_ED_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Persian_ED_NS
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Persian_ED_Tot
+    title: "FEMALES_Uses_other_language_Persian_excluding_Dari_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Polish_SEO
+    title: "FEMALES_Uses_other_language_Polish_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Polish_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Polish_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Polish_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Polish_NS
+    title: "FEMALES_Uses_other_language_Polish_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Polish_Tot
+    title: "FEMALES_Uses_other_language_Polish_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Portuguese_SEO
+    title: "FEMALES_Uses_other_language_Portuguese_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Portuguese_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Portuguese_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Portuguese_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Portuguese_NS
+    title: "FEMALES_Uses_other_language_Portuguese_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Portuguese_Tot
+    title: "FEMALES_Uses_other_language_Portuguese_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Russian_SEO
+    title: "FEMALES_Uses_other_language_Russian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Russian_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Russian_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Russian_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Russian_NS
+    title: "FEMALES_Uses_other_language_Russian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Russian_Tot
+    title: "FEMALES_Uses_other_language_Russian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Samoan_SEO
+    title: "FEMALES_Uses_other_language_Samoan_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Samoan_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Samoan_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Samoan_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Samoan_NS
+    title: "FEMALES_Uses_other_language_Samoan_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Samoan_Tot
+    title: "FEMALES_Uses_other_language_Samoan_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Serbian_SEO
+    title: "FEMALES_Uses_other_language_Serbian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Serbian_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Serbian_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Serbian_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Serbian_NS
+    title: "FEMALES_Uses_other_language_Serbian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Serbian_Tot
+    title: "FEMALES_Uses_other_language_Serbian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_SAL_Filipin_SEO
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_SAL_Filipin_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_SAL_Filipin_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_SAL_Filipin_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_SAL_Filipin_NS
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_SAL_Filipin_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Total"
+    description: "Total|FEMALES"
+  - name: FOL_SAL_Indon_SEO
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_SAL_Indon_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_SAL_Indon_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_SAL_Indon_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_SAL_Indon_NS
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_SAL_Indon_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Total"
+    description: "Total|FEMALES"
+  - name: FOL_SAL_Tagalog_SEO
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_SAL_Tagalog_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_SAL_Tagalog_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_SAL_Tagalog_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_SAL_Tagalog_NS
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_SAL_Tagalog_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Total"
+    description: "Total|FEMALES"
+  - name: FOL_SAL_Oth_SEO
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_SAL_Oth_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_SAL_Oth_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_SAL_Oth_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_SAL_Oth_NS
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_SAL_Oth_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Total"
+    description: "Total|FEMALES"
+  - name: FOL_SAL_Tot_SEO
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_SAL_Tot_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_SAL_Tot_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_SAL_Tot_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_SAL_Tot_NS
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_SAL_Tot_Tot
+    title: "FEMALES_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Spanish_SEO
+    title: "FEMALES_Uses_other_language_Spanish_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Spanish_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Spanish_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Spanish_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Spanish_NS
+    title: "FEMALES_Uses_other_language_Spanish_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Spanish_Tot
+    title: "FEMALES_Uses_other_language_Spanish_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Tamil_SEO
+    title: "FEMALES_Uses_other_language_Tamil_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Tamil_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Tamil_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Tamil_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Tamil_NS
+    title: "FEMALES_Uses_other_language_Tamil_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Tamil_Tot
+    title: "FEMALES_Uses_other_language_Tamil_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Thai_SEO
+    title: "FEMALES_Uses_other_language_Thai_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Thai_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Thai_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Thai_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Thai_NS
+    title: "FEMALES_Uses_other_language_Thai_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Thai_Tot
+    title: "FEMALES_Uses_other_language_Thai_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Turkish_SEO
+    title: "FEMALES_Uses_other_language_Turkish_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Turkish_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Turkish_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Turkish_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Turkish_NS
+    title: "FEMALES_Uses_other_language_Turkish_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Turkish_Tot
+    title: "FEMALES_Uses_other_language_Turkish_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Vietnamese_SEO
+    title: "FEMALES_Uses_other_language_Vietnamese_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Vietnamese_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Vietnamese_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Vietnamese_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Vietnamese_NS
+    title: "FEMALES_Uses_other_language_Vietnamese_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Vietnamese_Tot
+    title: "FEMALES_Uses_other_language_Vietnamese_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Oth_SEO
+    title: "FEMALES_Uses_other_language_Other_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Oth_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Oth_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Oth_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Oth_NS
+    title: "FEMALES_Uses_other_language_Other_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Oth_Tot
+    title: "FEMALES_Uses_other_language_Other_Total"
+    description: "Total|FEMALES"
+  - name: FOL_Tot_SEO
+    title: "FEMALES_Uses_other_language_Total_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: FOL_Tot_UOLSE_VWorW
+    title: "FEMALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: FOL_Tot_UOLSE_NWorNAA
+    title: "FEMALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: FOL_Tot_UOLSE_Tot
+    title: "FEMALES_Uses_other_language_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: FOL_Tot_NS
+    title: "FEMALES_Uses_other_language_Total_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: FOL_Tot_Tot
+    title: "FEMALES_Uses_other_language_Total_Total"
+    description: "Total|FEMALES"
+  - name: F_LUatH_NS_SEO
+    title: "FEMALES_Language_used_at_home_not_stated_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: F_LUatH_NS_UOLSE_VWorW
+    title: "FEMALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: F_LUatH_NS_UOLSE_NWorNAA
+    title: "FEMALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: F_LUatH_NS_UOLSE_Tot
+    title: "FEMALES_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: F_LUatH_NS_NS
+    title: "FEMALES_Language_used_at_home_not_stated_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: F_LUatH_NS_Tot
+    title: "FEMALES_Language_used_at_home_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_SEO
+    title: "FEMALES_Total_Speaks_English_only"
+    description: "Speaks English only|FEMALES"
+  - name: F_Tot_UOLSE_VWorW
+    title: "FEMALES_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|FEMALES"
+  - name: F_Tot_UOLSE_NWorNAA
+    title: "FEMALES_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|FEMALES"
+  - name: F_Tot_UOLSE_Tot
+    title: "FEMALES_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|FEMALES"
+  - name: F_Tot_NS
+    title: "FEMALES_Total_Not_stated"
+    description: "Not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: PSEO_SEO
+    title: "PERSONS_Speaks_English_only_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: PSEO_UOLSE_VWorW
+    title: "PERSONS_Speaks_English_only_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: PSEO_UOLSE_NWorNAA
+    title: "PERSONS_Speaks_English_only_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: PSEO_UOLSE_Tot
+    title: "PERSONS_Speaks_English_only_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: PSEO_NS
+    title: "PERSONS_Speaks_English_only_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: PSEO_Tot
+    title: "PERSONS_Speaks_English_only_Total"
+    description: "Total|PERSONS"
+  - name: POL_Afrikaans_SEO
+    title: "PERSONS_Uses_other_language_Afrikaans_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Afrikaans_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Afrikaans_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Afrikaans_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Afrikaans_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Afrikaans_NS
+    title: "PERSONS_Uses_other_language_Afrikaans_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Afrikaans_Tot
+    title: "PERSONS_Uses_other_language_Afrikaans_Total"
+    description: "Total|PERSONS"
+  - name: POL_Arabic_SEO
+    title: "PERSONS_Uses_other_language_Arabic_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Arabic_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Arabic_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Arabic_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Arabic_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Arabic_NS
+    title: "PERSONS_Uses_other_language_Arabic_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Arabic_Tot
+    title: "PERSONS_Uses_other_language_Arabic_Total"
+    description: "Total|PERSONS"
+  - name: POL_AIndLng_SEO
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_AIndLng_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_AIndLng_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_AIndLng_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_AIndLng_NS
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_AIndLng_Tot
+    title: "PERSONS_Uses_other_language_Australian_Indigenous_Languages_Total"
+    description: "Total|PERSONS"
+  - name: POL_CL_Canton_SEO
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_CL_Canton_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_CL_Canton_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_CL_Canton_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_CL_Canton_NS
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_CL_Canton_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Cantonese_Total"
+    description: "Total|PERSONS"
+  - name: POL_CL_Mandarin_SEO
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_CL_Mandarin_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_CL_Mandarin_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_CL_Mandarin_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_CL_Mandarin_NS
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_CL_Mandarin_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Mandarin_Total"
+    description: "Total|PERSONS"
+  - name: POL_CL_Oth_SEO
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_CL_Oth_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_CL_Oth_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_CL_Oth_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_CL_Oth_NS
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_CL_Oth_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Other_Total"
+    description: "Total|PERSONS"
+  - name: POL_CL_Tot_SEO
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_CL_Tot_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_CL_Tot_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_CL_Tot_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_CL_Tot_NS
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_CL_Tot_Tot
+    title: "PERSONS_Uses_other_language_Chinese_languages_Total_Total"
+    description: "Total|PERSONS"
+  - name: POL_Croatian_SEO
+    title: "PERSONS_Uses_other_language_Croatian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Croatian_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Croatian_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Croatian_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Croatian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Croatian_NS
+    title: "PERSONS_Uses_other_language_Croatian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Croatian_Tot
+    title: "PERSONS_Uses_other_language_Croatian_Total"
+    description: "Total|PERSONS"
+  - name: POL_French_SEO
+    title: "PERSONS_Uses_other_language_French_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_French_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_French_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_French_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_French_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_French_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_French_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_French_NS
+    title: "PERSONS_Uses_other_language_French_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_French_Tot
+    title: "PERSONS_Uses_other_language_French_Total"
+    description: "Total|PERSONS"
+  - name: POL_German_SEO
+    title: "PERSONS_Uses_other_language_German_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_German_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_German_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_German_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_German_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_German_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_German_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_German_NS
+    title: "PERSONS_Uses_other_language_German_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_German_Tot
+    title: "PERSONS_Uses_other_language_German_Total"
+    description: "Total|PERSONS"
+  - name: POL_Greek_SEO
+    title: "PERSONS_Uses_other_language_Greek_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Greek_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Greek_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Greek_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Greek_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Greek_NS
+    title: "PERSONS_Uses_other_language_Greek_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Greek_Tot
+    title: "PERSONS_Uses_other_language_Greek_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Bengali_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Bengali_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Bengali_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Bengali_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Bengali_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Bengali_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Bengali_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Guj_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Guj_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Guj_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Guj_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Guj_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Guj_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Gujarati_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Hindi_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Hindi_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Hindi_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Hindi_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Hindi_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Hindi_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Hindi_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Nepali_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Nepali_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Nepali_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Nepali_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Nepali_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Nepali_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Nepali_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Punjabi_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Punjabi_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Punjabi_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Punjabi_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Punjabi_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Punjabi_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Punjabi_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Sinhal_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Sinhal_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Sinhal_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Sinhal_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Sinhal_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Sinhal_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Sinhalese_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Urdu_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Urdu_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Urdu_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Urdu_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Urdu_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Urdu_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Urdu_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Oth_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Oth_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Oth_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Oth_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Oth_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Oth_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Other_Total"
+    description: "Total|PERSONS"
+  - name: POL_IAL_Tot_SEO
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_IAL_Tot_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_IAL_Tot_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_IAL_Tot_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_IAL_Tot_NS
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_IAL_Tot_Tot
+    title: "PERSONS_Uses_other_language_Indo_Aryan_languages_Total_Total"
+    description: "Total|PERSONS"
+  - name: POL_Italian_SEO
+    title: "PERSONS_Uses_other_language_Italian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Italian_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Italian_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Italian_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Italian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Italian_NS
+    title: "PERSONS_Uses_other_language_Italian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Italian_Tot
+    title: "PERSONS_Uses_other_language_Italian_Total"
+    description: "Total|PERSONS"
+  - name: POL_Japan_SEO
+    title: "PERSONS_Uses_other_language_Japanese_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Japan_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Japan_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Japan_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Japanese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Japan_NS
+    title: "PERSONS_Uses_other_language_Japanese_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Japan_Tot
+    title: "PERSONS_Uses_other_language_Japanese_Total"
+    description: "Total|PERSONS"
+  - name: POL_Khmer_SEO
+    title: "PERSONS_Uses_other_language_Khmer_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Khmer_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Khmer_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Khmer_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Khmer_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Khmer_NS
+    title: "PERSONS_Uses_other_language_Khmer_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Khmer_Tot
+    title: "PERSONS_Uses_other_language_Khmer_Total"
+    description: "Total|PERSONS"
+  - name: POL_Korean_SEO
+    title: "PERSONS_Uses_other_language_Korean_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Korean_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Korean_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Korean_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Korean_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Korean_NS
+    title: "PERSONS_Uses_other_language_Korean_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Korean_Tot
+    title: "PERSONS_Uses_other_language_Korean_Total"
+    description: "Total|PERSONS"
+  - name: POL_Macedon_SEO
+    title: "PERSONS_Uses_other_language_Macedonian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Macedon_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Macedon_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Macedon_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Macedonian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Macedon_NS
+    title: "PERSONS_Uses_other_language_Macedonian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Macedon_Tot
+    title: "PERSONS_Uses_other_language_Macedonian_Total"
+    description: "Total|PERSONS"
+  - name: POL_Malayalam_SEO
+    title: "PERSONS_Uses_other_language_Malayalam_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Malayalam_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Malayalam_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Malayalam_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Malayalam_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Malayalam_NS
+    title: "PERSONS_Uses_other_language_Malayalam_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Malayalam_Tot
+    title: "PERSONS_Uses_other_language_Malayalam_Total"
+    description: "Total|PERSONS"
+  - name: POL_Persian_ED_SEO
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Persian_ED_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Persian_ED_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Persian_ED_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Persian_ED_NS
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Persian_ED_Tot
+    title: "PERSONS_Uses_other_language_Persian_excluding_Dari_Total"
+    description: "Total|PERSONS"
+  - name: POL_Polish_SEO
+    title: "PERSONS_Uses_other_language_Polish_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Polish_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Polish_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Polish_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Polish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Polish_NS
+    title: "PERSONS_Uses_other_language_Polish_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Polish_Tot
+    title: "PERSONS_Uses_other_language_Polish_Total"
+    description: "Total|PERSONS"
+  - name: POL_Portuguese_SEO
+    title: "PERSONS_Uses_other_language_Portuguese_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Portuguese_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Portuguese_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Portuguese_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Portuguese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Portuguese_NS
+    title: "PERSONS_Uses_other_language_Portuguese_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Portuguese_Tot
+    title: "PERSONS_Uses_other_language_Portuguese_Total"
+    description: "Total|PERSONS"
+  - name: POL_Russian_SEO
+    title: "PERSONS_Uses_other_language_Russian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Russian_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Russian_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Russian_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Russian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Russian_NS
+    title: "PERSONS_Uses_other_language_Russian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Russian_Tot
+    title: "PERSONS_Uses_other_language_Russian_Total"
+    description: "Total|PERSONS"
+  - name: POL_Samoan_SEO
+    title: "PERSONS_Uses_other_language_Samoan_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Samoan_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Samoan_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Samoan_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Samoan_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Samoan_NS
+    title: "PERSONS_Uses_other_language_Samoan_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Samoan_Tot
+    title: "PERSONS_Uses_other_language_Samoan_Total"
+    description: "Total|PERSONS"
+  - name: POL_Serbian_SEO
+    title: "PERSONS_Uses_other_language_Serbian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Serbian_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Serbian_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Serbian_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Serbian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Serbian_NS
+    title: "PERSONS_Uses_other_language_Serbian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Serbian_Tot
+    title: "PERSONS_Uses_other_language_Serbian_Total"
+    description: "Total|PERSONS"
+  - name: POL_SAL_Filipin_SEO
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_SAL_Filipin_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_SAL_Filipin_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_SAL_Filipin_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_SAL_Filipin_NS
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_SAL_Filipin_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Filipino_Total"
+    description: "Total|PERSONS"
+  - name: POL_SAL_Indon_SEO
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_SAL_Indon_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_SAL_Indon_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_SAL_Indon_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_SAL_Indon_NS
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_SAL_Indon_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Indonesian_Total"
+    description: "Total|PERSONS"
+  - name: POL_SAL_Tagalog_SEO
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_SAL_Tagalog_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_SAL_Tagalog_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_SAL_Tagalog_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_SAL_Tagalog_NS
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_SAL_Tagalog_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Tagalog_Total"
+    description: "Total|PERSONS"
+  - name: POL_SAL_Oth_SEO
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_SAL_Oth_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_SAL_Oth_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_SAL_Oth_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_SAL_Oth_NS
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_SAL_Oth_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Other_Total"
+    description: "Total|PERSONS"
+  - name: POL_SAL_Tot_SEO
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_SAL_Tot_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_SAL_Tot_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_SAL_Tot_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_SAL_Tot_NS
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_SAL_Tot_Tot
+    title: "PERSONS_Uses_other_language_Southeast_Asian_Austronesian_languages_Total_Total"
+    description: "Total|PERSONS"
+  - name: POL_Spanish_SEO
+    title: "PERSONS_Uses_other_language_Spanish_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Spanish_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Spanish_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Spanish_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Spanish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Spanish_NS
+    title: "PERSONS_Uses_other_language_Spanish_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Spanish_Tot
+    title: "PERSONS_Uses_other_language_Spanish_Total"
+    description: "Total|PERSONS"
+  - name: POL_Tamil_SEO
+    title: "PERSONS_Uses_other_language_Tamil_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Tamil_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Tamil_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Tamil_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Tamil_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Tamil_NS
+    title: "PERSONS_Uses_other_language_Tamil_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Tamil_Tot
+    title: "PERSONS_Uses_other_language_Tamil_Total"
+    description: "Total|PERSONS"
+  - name: POL_Thai_SEO
+    title: "PERSONS_Uses_other_language_Thai_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Thai_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Thai_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Thai_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Thai_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Thai_NS
+    title: "PERSONS_Uses_other_language_Thai_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Thai_Tot
+    title: "PERSONS_Uses_other_language_Thai_Total"
+    description: "Total|PERSONS"
+  - name: POL_Turkish_SEO
+    title: "PERSONS_Uses_other_language_Turkish_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Turkish_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Turkish_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Turkish_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Turkish_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Turkish_NS
+    title: "PERSONS_Uses_other_language_Turkish_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Turkish_Tot
+    title: "PERSONS_Uses_other_language_Turkish_Total"
+    description: "Total|PERSONS"
+  - name: POL_Vietnamese_SEO
+    title: "PERSONS_Uses_other_language_Vietnamese_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Vietnamese_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Vietnamese_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Vietnamese_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Vietnamese_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Vietnamese_NS
+    title: "PERSONS_Uses_other_language_Vietnamese_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Vietnamese_Tot
+    title: "PERSONS_Uses_other_language_Vietnamese_Total"
+    description: "Total|PERSONS"
+  - name: POL_Oth_SEO
+    title: "PERSONS_Uses_other_language_Other_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Oth_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Other_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Oth_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Other_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Oth_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Other_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Oth_NS
+    title: "PERSONS_Uses_other_language_Other_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Oth_Tot
+    title: "PERSONS_Uses_other_language_Other_Total"
+    description: "Total|PERSONS"
+  - name: POL_Tot_SEO
+    title: "PERSONS_Uses_other_language_Total_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: POL_Tot_UOLSE_VWorW
+    title: "PERSONS_Uses_other_language_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: POL_Tot_UOLSE_NWorNAA
+    title: "PERSONS_Uses_other_language_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: POL_Tot_UOLSE_Tot
+    title: "PERSONS_Uses_other_language_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: POL_Tot_NS
+    title: "PERSONS_Uses_other_language_Total_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: POL_Tot_Tot
+    title: "PERSONS_Uses_other_language_Total_Total"
+    description: "Total|PERSONS"
+  - name: P_LUatH_NS_SEO
+    title: "PERSONS_Language_used_at_home_not_stated_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: P_LUatH_NS_UOLSE_VWorW
+    title: "PERSONS_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: P_LUatH_NS_UOLSE_NWorNAA
+    title: "PERSONS_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: P_LUatH_NS_UOLSE_Tot
+    title: "PERSONS_Language_used_at_home_not_stated_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: P_LUatH_NS_NS
+    title: "PERSONS_Language_used_at_home_not_stated_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: P_LUatH_NS_Tot
+    title: "PERSONS_Language_used_at_home_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_SEO
+    title: "PERSONS_Total_Speaks_English_only"
+    description: "Speaks English only|PERSONS"
+  - name: P_Tot_UOLSE_VWorW
+    title: "PERSONS_Total_Uses_other_language_and_speaks_English_Very_well_or_well"
+    description: "Uses other language and speaks English: Very well or well|PERSONS"
+  - name: P_Tot_UOLSE_NWorNAA
+    title: "PERSONS_Total_Uses_other_language_and_speaks_English_Not_well_or_not_at_all"
+    description: "Uses other language and speaks English: Not well or not at all|PERSONS"
+  - name: P_Tot_UOLSE_Tot
+    title: "PERSONS_Total_Uses_other_language_and_speaks_English_Total"
+    description: "Uses other language and speaks English: Total|PERSONS"
+  - name: P_Tot_NS
+    title: "PERSONS_Total_Not_stated"
+    description: "Not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

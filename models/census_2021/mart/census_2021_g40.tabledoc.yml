@@ -1,0 +1,351 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G40 Rent (Weekly) by Landlord Type"
+description: |-
+  G40 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Occupied private dwellings being rented.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: R_1_74_LT_Real_estate_agent
+    title: "1_74_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_1_74_LT_Ste_terr_hsg_auth
+    title: "1_74_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_1_74_LT_com_hou_pro
+    title: "1_74_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_1_74_LT_Psn_not_Sme_hhd
+    title: "1_74_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_1_74_LT_Other_Lld_type
+    title: "1_74_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_1_74_LT_Lld_type_ns
+    title: "1_74_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_1_74_Tot
+    title: "1_74_Total"
+    description: "Total"
+  - name: R_75_99_LT_Real_estate_agent
+    title: "75_99_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_75_99_LT_Ste_terr_hsg_auth
+    title: "75_99_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_75_99_LT_com_hou_pro
+    title: "75_99_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_75_99_LT_Psn_not_Sme_hhd
+    title: "75_99_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_75_99_LT_Other_Lld_type
+    title: "75_99_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_75_99_LT_Lld_type_ns
+    title: "75_99_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_75_99_Tot
+    title: "75_99_Total"
+    description: "Total"
+  - name: R_100_149_LT_Real_eSte_agent
+    title: "100_149_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_100_149_LT_St_ter_hsg_aut
+    title: "100_149_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_100_149_LT_com_hou_pro
+    title: "100_149_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_100_149_LT_Psn_not_Sme_hhd
+    title: "100_149_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_100_149_LT_Other_Lld_type
+    title: "100_149_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_100_149_LT_Lld_type_ns
+    title: "100_149_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_100_149_Tot
+    title: "100_149_Total"
+    description: "Total"
+  - name: R_150_199_LT_Real_eSte_agent
+    title: "150_199_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_150_199_LT_Ste_ter_hsg_aut
+    title: "150_199_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_150_199_LT_com_hou_pro
+    title: "150_199_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_150_199_LT_Psn_not_Sme_hhd
+    title: "150_199_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_150_199_LT_Other_Lld_type
+    title: "150_199_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_150_199_LT_Lld_type_ns
+    title: "150_199_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_150_199_Tot
+    title: "150_199_Total"
+    description: "Total"
+  - name: R_200_224_LT_Real_eSte_agent
+    title: "200_224_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_200_224_LT_Ste_ter_hsg_aut
+    title: "200_224_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_200_224_LT_com_hou_pro
+    title: "200_224_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_200_224_LT_Psn_not_Sme_hhd
+    title: "200_224_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_200_224_LT_Other_Lld_type
+    title: "200_224_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_200_224_LT_Lld_type_ns
+    title: "200_224_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_200_224_Tot
+    title: "200_224_Total"
+    description: "Total"
+  - name: R_225_274_LT_Real_eSte_agent
+    title: "225_274_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_225_274_LT_Ste_ter_hsg_aut
+    title: "225_274_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_225_274_LT_com_hou_pro
+    title: "225_274_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_225_274_LT_Psn_not_Sme_hhd
+    title: "225_274_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_225_274_LT_Other_Lld_type
+    title: "225_274_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_225_274_LT_Lld_type_ns
+    title: "225_274_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_225_274_Tot
+    title: "225_274_Total"
+    description: "Total"
+  - name: R_275_349_LT_Real_eSte_agent
+    title: "275_349_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_275_349_LT_Ste_ter_hsg_aut
+    title: "275_349_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_275_349_LT_com_hou_pro
+    title: "275_349_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_275_349_LT_Psn_not_Sme_hhd
+    title: "275_349_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_275_349_LT_Other_Lld_type
+    title: "275_349_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_275_349_LT_Lld_type_ns
+    title: "275_349_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_275_349_Tot
+    title: "275_349_Total"
+    description: "Total"
+  - name: R_350_449_LT_Real_eSte_agent
+    title: "350_449_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_350_449_LT_Ste_ter_hsg_aut
+    title: "350_449_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_350_449_LT_com_hou_pro
+    title: "350_449_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_350_449_LT_Psn_not_Sme_hhd
+    title: "350_449_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_350_449_LT_Other_Lld_type
+    title: "350_449_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_350_449_LT_Lld_type_ns
+    title: "350_449_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_350_449_Tot
+    title: "350_449_Total"
+    description: "Total"
+  - name: R_450_549_LT_Real_eSte_agent
+    title: "450_549_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_450_549_LT_Ste_ter_hsg_aut
+    title: "450_549_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_450_549_LT_com_hou_pro
+    title: "450_549_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_450_549_LT_Psn_not_Sme_hhd
+    title: "450_549_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_450_549_LT_Other_Lld_type
+    title: "450_549_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_450_549_LT_Lld_type_ns
+    title: "450_549_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_450_549_Tot
+    title: "450_549_Total"
+    description: "Total"
+  - name: R_550_649_LT_Real_eSte_agent
+    title: "550_649_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_550_649_LT_Ste_ter_hsg_aut
+    title: "550_649_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_550_649_LT_com_hou_pro
+    title: "550_649_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_550_649_LT_Psn_not_Sme_hhd
+    title: "550_649_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_550_649_LT_Other_Lld_type
+    title: "550_649_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_550_649_LT_Lld_type_ns
+    title: "550_649_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_550_649_Tot
+    title: "550_649_Total"
+    description: "Total"
+  - name: R_650_749_LT_Real_eSte_agent
+    title: "650_and_749_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_650_749_LT_Ste_ter_hsg_aut
+    title: "650_and_749_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_650_749_LT_com_hou_pro
+    title: "650_and_749_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_650_749_LT_Psn_not_Sme_hhd
+    title: "650_and_749_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_650_749_LT_Other_Lld_type
+    title: "650_and_749_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_650_749_LT_Lld_type_ns
+    title: "650_and_749_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_650_749_Tot
+    title: "650_and_749_Total"
+    description: "Total"
+  - name: R_750_849_LT_Real_eSte_agent
+    title: "750_and_849_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_750_849_LT_Ste_ter_hsg_aut
+    title: "750_and_849_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_750_849_LT_com_hou_pro
+    title: "750_and_849_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_750_849_LT_Psn_not_Sme_hhd
+    title: "750_and_849_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_750_849_LT_Other_Lld_type
+    title: "750_and_849_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_750_849_LT_Lld_type_ns
+    title: "750_and_849_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_750_849_Tot
+    title: "750_and_849_Total"
+    description: "Total"
+  - name: R_850_949_LT_Real_estat_agent
+    title: "850_and_949_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_850_949_LT_Ste_ter_hsg_aut
+    title: "850_and_949_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_850_949_LT_com_hou_pro
+    title: "850_and_949_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_850_949_LT_Psn_not_Sme_hhd
+    title: "850_and_949_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_850_949_LT_Other_Lld_type
+    title: "850_and_949_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_850_949_LT_Lld_type_ns
+    title: "850_and_949_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_850_949_Tot
+    title: "850_and_949_Total"
+    description: "Total"
+  - name: R_950_over_LT_Real_eSte_agent
+    title: "950_and_over_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: R_950_over_LT_Ste_ter_hsg_aut
+    title: "950_and_over_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: R_950_ovr_LT_com_hou_pro
+    title: "950_and_over_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: R_950_over_LT_Psn_not_Sme_hhd
+    title: "950_and_over_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: R_950_over_LT_Other_Lld_type
+    title: "950_and_over_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: R_950_over_LT_Lld_type_ns
+    title: "950_and_over_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: R_950_over_Tot
+    title: "950_and_over_Total"
+    description: "Total"
+  - name: Rent_ns_LT_Real_eSte_agent
+    title: "Rent_not_stated_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: Rent_ns_LT_Ste_ter_hsg_auth
+    title: "Rent_not_stated_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: Rent_ns_LT_com_hou_pro
+    title: "Rent_not_stated_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: Rent_ns_LT_Psn_not_Sme_hhd
+    title: "Rent_not_stated_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: Rent_ns_LT_Other_Lld_type
+    title: "Rent_not_stated_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: Rent_ns_LT_Lld_type_ns
+    title: "Rent_not_stated_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: Rent_ns_Tot
+    title: "Rent_not_stated_Total"
+    description: "Total"
+  - name: Tot_LT_Real_eSte_agent
+    title: "Total_Landlord_type_Real_estate_agent"
+    description: "Landlord type: Real estate agent"
+  - name: Tot_LT_Ste_ter_hsg_auth
+    title: "Total_Landlord_type_State_or_territory_housing_authority"
+    description: "Landlord type: State or territory housing authority"
+  - name: Tot_LT_com_hou_pro
+    title: "Total_Landlord_type_Community_housing_provider"
+    description: "Landlord type: Community housing provider"
+  - name: Tot_LT_Psn_not_Sme_hhd
+    title: "Total_Landlord_type_Person_not_in_same_household"
+    description: "Landlord type: Person not in same household"
+  - name: Tot_LT_Other_Lld_type
+    title: "Total_Landlord_type_Other_landlord_type"
+    description: "Landlord type: Other landlord type"
+  - name: Tot_LT_Lld_type_ns
+    title: "Total_Landlord_type_Not_stated"
+    description: "Landlord type: Not stated"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

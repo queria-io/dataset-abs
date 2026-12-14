@@ -1,0 +1,78 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G35 Household Composition by Number of Persons Usually Resident"
+description: |-
+  G35 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Num_Psns_UR_1_FamHhold
+    title: "Number_of_Persons_usually_resident_One_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_1_NonFamHhold
+    title: "Number_of_Persons_usually_resident_One_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_1_Total
+    title: "Number_of_Persons_usually_resident_One_Total"
+    description: "Total"
+  - name: Num_Psns_UR_2_FamHhold
+    title: "Number_of_Persons_usually_resident_Two_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_2_NonFamHhold
+    title: "Number_of_Persons_usually_resident_Two_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_2_Total
+    title: "Number_of_Persons_usually_resident_Two_Total"
+    description: "Total"
+  - name: Num_Psns_UR_3_FamHhold
+    title: "Number_of_Persons_usually_resident_Three_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_3_NonFamHhold
+    title: "Number_of_Persons_usually_resident_Three_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_3_Total
+    title: "Number_of_Persons_usually_resident_Three_Total"
+    description: "Total"
+  - name: Num_Psns_UR_4_FamHhold
+    title: "Number_of_Persons_usually_resident_Four_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_4_NonFamHhold
+    title: "Number_of_Persons_usually_resident_Four_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_4_Total
+    title: "Number_of_Persons_usually_resident_Four_Total"
+    description: "Total"
+  - name: Num_Psns_UR_5_FamHhold
+    title: "Number_of_Persons_usually_resident_Five_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_5_NonFamHhold
+    title: "Number_of_Persons_usually_resident_Five_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_5_Total
+    title: "Number_of_Persons_usually_resident_Five_Total"
+    description: "Total"
+  - name: Num_Psns_UR_6mo_FamHhold
+    title: "Number_of_Persons_usually_resident_Six_or_more_Family_households"
+    description: "Family households"
+  - name: Num_Psns_UR_6mo_NonFamHhold
+    title: "Number_of_Persons_usually_resident_Six_or_more_Non_family_households"
+    description: "Non-family households"
+  - name: Num_Psns_UR_6mo_Total
+    title: "Number_of_Persons_usually_resident_Six_or_more_Total"
+    description: "Total"
+  - name: Total_FamHhold
+    title: "Total_Family_households"
+    description: "Family households"
+  - name: Total_NonFamHhold
+    title: "Total_Non_family_households"
+    description: "Non-family households"
+  - name: Total_Total
+    title: "Total_Total"
+    description: "Total"
