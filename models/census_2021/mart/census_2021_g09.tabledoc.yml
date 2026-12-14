@@ -1,0 +1,4785 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G09 Country of Birth of Person by Age by Sex"
+description: |-
+  G09 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_Afghanistan_0_4
+    title: "MALES_Afghanistan_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Afghanistan_5_14
+    title: "MALES_Afghanistan_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Afghanistan_15_24
+    title: "MALES_Afghanistan_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Afghanistan_25_44
+    title: "MALES_Afghanistan_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Afghanistan_45_54
+    title: "MALES_Afghanistan_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Afghanistan_55_64
+    title: "MALES_Afghanistan_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Afghanistan_65_74
+    title: "MALES_Afghanistan_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Afghanistan_75_84
+    title: "MALES_Afghanistan_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Afghanistan_85ov
+    title: "MALES_Afghanistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Afghanistan_Tot
+    title: "MALES_Afghanistan_Age_Total"
+    description: "Total|MALES"
+  - name: M_Australia_0_4
+    title: "MALES_Australia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Australia_5_14
+    title: "MALES_Australia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Australia_15_24
+    title: "MALES_Australia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Australia_25_44
+    title: "MALES_Australia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Australia_45_54
+    title: "MALES_Australia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Australia_55_64
+    title: "MALES_Australia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Australia_65_74
+    title: "MALES_Australia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Australia_75_84
+    title: "MALES_Australia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Australia_85ov
+    title: "MALES_Australia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Australia_Tot
+    title: "MALES_Australia_Total"
+    description: "Total|MALES"
+  - name: M_Bangladesh_0_4
+    title: "MALES_Bangladesh_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Bangladesh_5_14
+    title: "MALES_Bangladesh_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Bangladesh_15_24
+    title: "MALES_Bangladesh_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Bangladesh_25_44
+    title: "MALES_Bangladesh_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Bangladesh_45_54
+    title: "MALES_Bangladesh_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Bangladesh_55_64
+    title: "MALES_Bangladesh_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Bangladesh_65_74
+    title: "MALES_Bangladesh_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Bangladesh_75_84
+    title: "MALES_Bangladesh_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Bangladesh_85ov
+    title: "MALES_Bangladesh_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Bangladesh_Tot
+    title: "MALES_Bangladesh_Total"
+    description: "Total|MALES"
+  - name: M_Bosnia_Herzegov_0_4
+    title: "MALES_Bosnia_and_Herzegovina_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Bosnia_Herzegov_5_14
+    title: "MALES_Bosnia_and_Herzegovina_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Bosnia_Herzegov_15_24
+    title: "MALES_Bosnia_and_Herzegovina_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Bosnia_Herzegov_25_44
+    title: "MALES_Bosnia_and_Herzegovina_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Bosnia_Herzegov_45_54
+    title: "MALES_Bosnia_and_Herzegovina_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Bosnia_Herzegov_55_64
+    title: "MALES_Bosnia_and_Herzegovina_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Bosnia_Herzegov_65_74
+    title: "MALES_Bosnia_and_Herzegovina_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Bosnia_Herzegov_75_84
+    title: "MALES_Bosnia_and_Herzegovina_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Bosnia_Herzegov_85ov
+    title: "MALES_Bosnia_and_Herzegovina_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Bosnia_Herzegov_Tot
+    title: "MALES_Bosnia_and_Herzegovina_Total"
+    description: "Total|MALES"
+  - name: M_Brazil_0_4
+    title: "MALES_Brazil_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Brazil_5_14
+    title: "MALES_Brazil_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Brazil_15_24
+    title: "MALES_Brazil_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Brazil_25_44
+    title: "MALES_Brazil_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Brazil_45_54
+    title: "MALES_Brazil_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Brazil_55_64
+    title: "MALES_Brazil_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Brazil_65_74
+    title: "MALES_Brazil_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Brazil_75_84
+    title: "MALES_Brazil_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Brazil_85ov
+    title: "MALES_Brazil_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Brazil_Tot
+    title: "MALES_Brazil_Total"
+    description: "Total|MALES"
+  - name: M_Cambodia_0_4
+    title: "MALES_Cambodia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Cambodia_5_14
+    title: "MALES_Cambodia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Cambodia_15_24
+    title: "MALES_Cambodia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Cambodia_25_44
+    title: "MALES_Cambodia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Cambodia_45_54
+    title: "MALES_Cambodia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Cambodia_55_64
+    title: "MALES_Cambodia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Cambodia_65_74
+    title: "MALES_Cambodia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Cambodia_75_84
+    title: "MALES_Cambodia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Cambodia_85ov
+    title: "MALES_Cambodia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Cambodia_Tot
+    title: "MALES_Cambodia_Total"
+    description: "Total|MALES"
+  - name: M_Canada_0_4
+    title: "MALES_Canada_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Canada_5_14
+    title: "MALES_Canada_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Canada_15_24
+    title: "MALES_Canada_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Canada_25_44
+    title: "MALES_Canada_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Canada_45_54
+    title: "MALES_Canada_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Canada_55_64
+    title: "MALES_Canada_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Canada_65_74
+    title: "MALES_Canada_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Canada_75_84
+    title: "MALES_Canada_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Canada_85ov
+    title: "MALES_Canada_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Canada_Tot
+    title: "MALES_Canada_Total"
+    description: "Total|MALES"
+  - name: M_Chile_0_4
+    title: "MALES_Chile_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Chile_5_14
+    title: "MALES_Chile_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Chile_15_24
+    title: "MALES_Chile_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Chile_25_44
+    title: "MALES_Chile_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Chile_45_54
+    title: "MALES_Chile_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Chile_55_64
+    title: "MALES_Chile_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Chile_65_74
+    title: "MALES_Chile_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Chile_75_84
+    title: "MALES_Chile_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Chile_85ov
+    title: "MALES_Chile_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Chile_Tot
+    title: "MALES_Chile_Total"
+    description: "Total|MALES"
+  - name: M_China_0_4
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_China_5_14
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_China_15_24
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_China_25_44
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_China_45_54
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_China_55_64
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_China_65_74
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_China_75_84
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_China_85ov
+    title: "MALES_China_excludes_SARs_and_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_China_Tot
+    title: "MALES_China_excludes_SARs_and_Taiwan_Total"
+    description: "Total|MALES"
+  - name: M_Croatia_0_4
+    title: "MALES_Croatia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Croatia_5_14
+    title: "MALES_Croatia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Croatia_15_24
+    title: "MALES_Croatia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Croatia_25_44
+    title: "MALES_Croatia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Croatia_45_54
+    title: "MALES_Croatia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Croatia_55_64
+    title: "MALES_Croatia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Croatia_65_74
+    title: "MALES_Croatia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Croatia_75_84
+    title: "MALES_Croatia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Croatia_85ov
+    title: "MALES_Croatia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Croatia_Tot
+    title: "MALES_Croatia_Total"
+    description: "Total|MALES"
+  - name: M_Egypt_0_4
+    title: "MALES_Egypt_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Egypt_5_14
+    title: "MALES_Egypt_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Egypt_15_24
+    title: "MALES_Egypt_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Egypt_25_44
+    title: "MALES_Egypt_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Egypt_45_54
+    title: "MALES_Egypt_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Egypt_55_64
+    title: "MALES_Egypt_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Egypt_65_74
+    title: "MALES_Egypt_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Egypt_75_84
+    title: "MALES_Egypt_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Egypt_85ov
+    title: "MALES_Egypt_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Egypt_Tot
+    title: "MALES_Egypt_Total"
+    description: "Total|MALES"
+  - name: M_England_0_4
+    title: "MALES_England_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_England_5_14
+    title: "MALES_England_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_England_15_24
+    title: "MALES_England_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_England_25_44
+    title: "MALES_England_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_England_45_54
+    title: "MALES_England_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_England_55_64
+    title: "MALES_England_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_England_65_74
+    title: "MALES_England_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_England_75_84
+    title: "MALES_England_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_England_85ov
+    title: "MALES_England_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_England_Tot
+    title: "MALES_England_Total"
+    description: "Total|MALES"
+  - name: M_Fiji_0_4
+    title: "MALES_Fiji_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Fiji_5_14
+    title: "MALES_Fiji_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Fiji_15_24
+    title: "MALES_Fiji_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Fiji_25_44
+    title: "MALES_Fiji_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Fiji_45_54
+    title: "MALES_Fiji_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Fiji_55_64
+    title: "MALES_Fiji_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Fiji_65_74
+    title: "MALES_Fiji_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Fiji_75_84
+    title: "MALES_Fiji_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Fiji_85ov
+    title: "MALES_Fiji_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Fiji_Tot
+    title: "MALES_Fiji_Total"
+    description: "Total|MALES"
+  - name: M_France_0_4
+    title: "MALES_France_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_France_5_14
+    title: "MALES_France_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_France_15_24
+    title: "MALES_France_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_France_25_44
+    title: "MALES_France_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_France_45_54
+    title: "MALES_France_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_France_55_64
+    title: "MALES_France_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_France_65_74
+    title: "MALES_France_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_France_75_84
+    title: "MALES_France_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_France_85ov
+    title: "MALES_France_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_France_Tot
+    title: "MALES_France_Total"
+    description: "Total|MALES"
+  - name: M_Germany_0_4
+    title: "MALES_Germany_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Germany_5_14
+    title: "MALES_Germany_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Germany_15_24
+    title: "MALES_Germany_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Germany_25_44
+    title: "MALES_Germany_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Germany_45_54
+    title: "MALES_Germany_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Germany_55_64
+    title: "MALES_Germany_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Germany_65_74
+    title: "MALES_Germany_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Germany_75_84
+    title: "MALES_Germany_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Germany_85ov
+    title: "MALES_Germany_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Germany_Tot
+    title: "MALES_Germany_Total"
+    description: "Total|MALES"
+  - name: M_Greece_0_4
+    title: "MALES_Greece_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Greece_5_14
+    title: "MALES_Greece_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Greece_15_24
+    title: "MALES_Greece_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Greece_25_44
+    title: "MALES_Greece_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Greece_45_54
+    title: "MALES_Greece_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Greece_55_64
+    title: "MALES_Greece_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Greece_65_74
+    title: "MALES_Greece_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Greece_75_84
+    title: "MALES_Greece_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Greece_85ov
+    title: "MALES_Greece_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Greece_Tot
+    title: "MALES_Greece_Total"
+    description: "Total|MALES"
+  - name: M_Hong_Kong_SAR_Ch_0_4
+    title: "MALES_Hong_Kong_SAR_of_China_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_5_14
+    title: "MALES_Hong_Kong_SAR_of_China_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_15_24
+    title: "MALES_Hong_Kong_SAR_of_China_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_25_44
+    title: "MALES_Hong_Kong_SAR_of_China_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_45_54
+    title: "MALES_Hong_Kong_SAR_of_China_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_55_64
+    title: "MALES_Hong_Kong_SAR_of_China_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_65_74
+    title: "MALES_Hong_Kong_SAR_of_China_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_75_84
+    title: "MALES_Hong_Kong_SAR_of_China_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Hong_Kong_SAR_Ch_85ov
+    title: "MALES_Hong_Kong_SAR_of_China_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Hong_Kong_SAR_Ch_Tot
+    title: "MALES_Hong_Kong_SAR_of_China_Total"
+    description: "Total|MALES"
+  - name: M_India_0_4
+    title: "MALES_India_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_India_5_14
+    title: "MALES_India_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_India_15_24
+    title: "MALES_India_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_India_25_44
+    title: "MALES_India_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_India_45_54
+    title: "MALES_India_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_India_55_64
+    title: "MALES_India_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_India_65_74
+    title: "MALES_India_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_India_75_84
+    title: "MALES_India_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_India_85ov
+    title: "MALES_India_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_India_Tot
+    title: "MALES_India_Total"
+    description: "Total|MALES"
+  - name: M_Indonesia_0_4
+    title: "MALES_Indonesia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Indonesia_5_14
+    title: "MALES_Indonesia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Indonesia_15_24
+    title: "MALES_Indonesia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Indonesia_25_44
+    title: "MALES_Indonesia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Indonesia_45_54
+    title: "MALES_Indonesia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Indonesia_55_64
+    title: "MALES_Indonesia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Indonesia_65_74
+    title: "MALES_Indonesia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Indonesia_75_84
+    title: "MALES_Indonesia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Indonesia_85ov
+    title: "MALES_Indonesia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Indonesia_Tot
+    title: "MALES_Indonesia_Total"
+    description: "Total|MALES"
+  - name: M_Iran_0_4
+    title: "MALES_Iran_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Iran_5_14
+    title: "MALES_Iran_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Iran_15_24
+    title: "MALES_Iran_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Iran_25_44
+    title: "MALES_Iran_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Iran_45_54
+    title: "MALES_Iran_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Iran_55_64
+    title: "MALES_Iran_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Iran_65_74
+    title: "MALES_Iran_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Iran_75_84
+    title: "MALES_Iran_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Iran_85ov
+    title: "MALES_Iran_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Iran_Tot
+    title: "MALES_Iran_Total"
+    description: "Total|MALES"
+  - name: M_Iraq_0_4
+    title: "MALES_Iraq_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Iraq_5_14
+    title: "MALES_Iraq_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Iraq_15_24
+    title: "MALES_Iraq_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Iraq_25_44
+    title: "MALES_Iraq_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Iraq_45_54
+    title: "MALES_Iraq_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Iraq_55_64
+    title: "MALES_Iraq_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Iraq_65_74
+    title: "MALES_Iraq_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Iraq_75_84
+    title: "MALES_Iraq_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Iraq_85ov
+    title: "MALES_Iraq_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Iraq_Tot
+    title: "MALES_Iraq_Total"
+    description: "Total|MALES"
+  - name: M_Ireland_0_4
+    title: "MALES_Ireland_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Ireland_5_14
+    title: "MALES_Ireland_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Ireland_15_24
+    title: "MALES_Ireland_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Ireland_25_44
+    title: "MALES_Ireland_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Ireland_45_54
+    title: "MALES_Ireland_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Ireland_55_64
+    title: "MALES_Ireland_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Ireland_65_74
+    title: "MALES_Ireland_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Ireland_75_84
+    title: "MALES_Ireland_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Ireland_85ov
+    title: "MALES_Ireland_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Ireland_Tot
+    title: "MALES_Ireland_Total"
+    description: "Total|MALES"
+  - name: M_Italy_0_4
+    title: "MALES_Italy_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Italy_5_14
+    title: "MALES_Italy_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Italy_15_24
+    title: "MALES_Italy_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Italy_25_44
+    title: "MALES_Italy_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Italy_45_54
+    title: "MALES_Italy_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Italy_55_64
+    title: "MALES_Italy_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Italy_65_74
+    title: "MALES_Italy_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Italy_75_84
+    title: "MALES_Italy_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Italy_85ov
+    title: "MALES_Italy_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Italy_Tot
+    title: "MALES_Italy_Total"
+    description: "Total|MALES"
+  - name: M_Japan_0_4
+    title: "MALES_Japan_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Japan_5_14
+    title: "MALES_Japan_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Japan_15_24
+    title: "MALES_Japan_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Japan_25_44
+    title: "MALES_Japan_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Japan_45_54
+    title: "MALES_Japan_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Japan_55_64
+    title: "MALES_Japan_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Japan_65_74
+    title: "MALES_Japan_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Japan_75_84
+    title: "MALES_Japan_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Japan_85ov
+    title: "MALES_Japan_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Japan_Tot
+    title: "MALES_Japan_Total"
+    description: "Total|MALES"
+  - name: M_Korea_South_0_4
+    title: "MALES_Korea_Republic_of_South_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Korea_South_5_14
+    title: "MALES_Korea_Republic_of_South_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Korea_South_15_24
+    title: "MALES_Korea_Republic_of_South_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Korea_South_25_44
+    title: "MALES_Korea_Republic_of_South_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Korea_South_45_54
+    title: "MALES_Korea_Republic_of_South_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Korea_South_55_64
+    title: "MALES_Korea_Republic_of_South_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Korea_South_65_74
+    title: "MALES_Korea_Republic_of_South_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Korea_South_75_84
+    title: "MALES_Korea_Republic_of_South_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Korea_South_85ov
+    title: "MALES_Korea_Republic_of_South_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Korea_South_Tot
+    title: "MALES_Korea_Republic_of_South_Total"
+    description: "Total|MALES"
+  - name: M_Lebanon_0_4
+    title: "MALES_Lebanon_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Lebanon_5_14
+    title: "MALES_Lebanon_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Lebanon_15_24
+    title: "MALES_Lebanon_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Lebanon_25_44
+    title: "MALES_Lebanon_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Lebanon_45_54
+    title: "MALES_Lebanon_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Lebanon_55_64
+    title: "MALES_Lebanon_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Lebanon_65_74
+    title: "MALES_Lebanon_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Lebanon_75_84
+    title: "MALES_Lebanon_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Lebanon_85ov
+    title: "MALES_Lebanon_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Lebanon_Tot
+    title: "MALES_Lebanon_Total"
+    description: "Total|MALES"
+  - name: M_Malaysia_0_4
+    title: "MALES_Malaysia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Malaysia_5_14
+    title: "MALES_Malaysia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Malaysia_15_24
+    title: "MALES_Malaysia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Malaysia_25_44
+    title: "MALES_Malaysia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Malaysia_45_54
+    title: "MALES_Malaysia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Malaysia_55_64
+    title: "MALES_Malaysia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Malaysia_65_74
+    title: "MALES_Malaysia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Malaysia_75_84
+    title: "MALES_Malaysia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Malaysia_85ov
+    title: "MALES_Malaysia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Malaysia_Tot
+    title: "MALES_Malaysia_Total"
+    description: "Total|MALES"
+  - name: M_Malta_0_4
+    title: "MALES_Malta_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Malta_5_14
+    title: "MALES_Malta_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Malta_15_24
+    title: "MALES_Malta_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Malta_25_44
+    title: "MALES_Malta_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Malta_45_54
+    title: "MALES_Malta_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Malta_55_64
+    title: "MALES_Malta_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Malta_65_74
+    title: "MALES_Malta_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Malta_75_84
+    title: "MALES_Malta_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Malta_85ov
+    title: "MALES_Malta_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Malta_Tot
+    title: "MALES_Malta_Total"
+    description: "Total|MALES"
+  - name: M_Mauritius_0_4
+    title: "MALES_Mauritius_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Mauritius_5_14
+    title: "MALES_Mauritius_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Mauritius_15_24
+    title: "MALES_Mauritius_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Mauritius_25_44
+    title: "MALES_Mauritius_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Mauritius_45_54
+    title: "MALES_Mauritius_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Mauritius_55_64
+    title: "MALES_Mauritius_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Mauritius_65_74
+    title: "MALES_Mauritius_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Mauritius_75_84
+    title: "MALES_Mauritius_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Mauritius_85ov
+    title: "MALES_Mauritius_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Mauritius_Tot
+    title: "MALES_Mauritius_Total"
+    description: "Total|MALES"
+  - name: M_Myanmar_0_4
+    title: "MALES_Myanmar_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Myanmar_5_14
+    title: "MALES_Myanmar_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Myanmar_15_24
+    title: "MALES_Myanmar_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Myanmar_25_44
+    title: "MALES_Myanmar_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Myanmar_45_54
+    title: "MALES_Myanmar_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Myanmar_55_64
+    title: "MALES_Myanmar_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Myanmar_65_74
+    title: "MALES_Myanmar_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Myanmar_75_84
+    title: "MALES_Myanmar_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Myanmar_85ov
+    title: "MALES_Myanmar_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Myanmar_Tot
+    title: "MALES_Myanmar_Total"
+    description: "Total|MALES"
+  - name: M_Nepal_0_4
+    title: "MALES_Nepal_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Nepal_5_14
+    title: "MALES_Nepal_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Nepal_15_24
+    title: "MALES_Nepal_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Nepal_25_44
+    title: "MALES_Nepal_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Nepal_45_54
+    title: "MALES_Nepal_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Nepal_55_64
+    title: "MALES_Nepal_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Nepal_65_74
+    title: "MALES_Nepal_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Nepal_75_84
+    title: "MALES_Nepal_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Nepal_85ov
+    title: "MALES_Nepal_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Nepal_Tot
+    title: "MALES_Nepal_Total"
+    description: "Total|MALES"
+  - name: M_Netherlands_0_4
+    title: "MALES_Netherlands_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Netherlands_5_14
+    title: "MALES_Netherlands_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Netherlands_15_24
+    title: "MALES_Netherlands_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Netherlands_25_44
+    title: "MALES_Netherlands_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Netherlands_45_54
+    title: "MALES_Netherlands_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Netherlands_55_64
+    title: "MALES_Netherlands_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Netherlands_65_74
+    title: "MALES_Netherlands_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Netherlands_75_84
+    title: "MALES_Netherlands_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Netherlands_85ov
+    title: "MALES_Netherlands_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Netherlands_Tot
+    title: "MALES_Netherlands_Total"
+    description: "Total|MALES"
+  - name: M_New_Zealand_0_4
+    title: "MALES_New_Zealand_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_New_Zealand_5_14
+    title: "MALES_New_Zealand_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_New_Zealand_15_24
+    title: "MALES_New_Zealand_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_New_Zealand_25_44
+    title: "MALES_New_Zealand_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_New_Zealand_45_54
+    title: "MALES_New_Zealand_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_New_Zealand_55_64
+    title: "MALES_New_Zealand_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_New_Zealand_65_74
+    title: "MALES_New_Zealand_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_New_Zealand_75_84
+    title: "MALES_New_Zealand_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_New_Zealand_85ov
+    title: "MALES_New_Zealand_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_New_Zealand_Tot
+    title: "MALES_New_Zealand_Total"
+    description: "Total|MALES"
+  - name: M_North_Macedonia_0_4
+    title: "MALES_North_Macedonia_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_North_Macedonia_5_14
+    title: "MALES_North_Macedonia_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_North_Macedonia_15_24
+    title: "MALES_North_Macedonia_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_North_Macedonia_25_44
+    title: "MALES_North_Macedonia_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_North_Macedonia_45_54
+    title: "MALES_North_Macedonia_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_North_Macedonia_55_64
+    title: "MALES_North_Macedonia_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_North_Macedonia_65_74
+    title: "MALES_North_Macedonia_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_North_Macedonia_75_84
+    title: "MALES_North_Macedonia_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_North_Macedonia_85ov
+    title: "MALES_North_Macedonia_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_North_Macedonia_Tot
+    title: "MALES_North_Macedonia_Total"
+    description: "Total|MALES"
+  - name: M_Pakistan_0_4
+    title: "MALES_Pakistan_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Pakistan_5_14
+    title: "MALES_Pakistan_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Pakistan_15_24
+    title: "MALES_Pakistan_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Pakistan_25_44
+    title: "MALES_Pakistan_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Pakistan_45_54
+    title: "MALES_Pakistan_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Pakistan_55_64
+    title: "MALES_Pakistan_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Pakistan_65_74
+    title: "MALES_Pakistan_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Pakistan_75_84
+    title: "MALES_Pakistan_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Pakistan_85ov
+    title: "MALES_Pakistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Pakistan_Tot
+    title: "MALES_Pakistan_Total"
+    description: "Total|MALES"
+  - name: M_PNG_0_4
+    title: "MALES_Papua_New_Guinea_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_PNG_5_14
+    title: "MALES_Papua_New_Guinea_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_PNG_15_24
+    title: "MALES_Papua_New_Guinea_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_PNG_25_44
+    title: "MALES_Papua_New_Guinea_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_PNG_45_54
+    title: "MALES_Papua_New_Guinea_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_PNG_55_64
+    title: "MALES_Papua_New_Guinea_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_PNG_65_74
+    title: "MALES_Papua_New_Guinea_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_PNG_75_84
+    title: "MALES_Papua_New_Guinea_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_PNG_85ov
+    title: "MALES_Papua_New_Guinea_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_PNG_Tot
+    title: "MALES_Papua_New_Guinea_Total"
+    description: "Total|MALES"
+  - name: M_Philippines_0_4
+    title: "MALES_Philippines_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Philippines_5_14
+    title: "MALES_Philippines_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Philippines_15_24
+    title: "MALES_Philippines_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Philippines_25_44
+    title: "MALES_Philippines_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Philippines_45_54
+    title: "MALES_Philippines_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Philippines_55_64
+    title: "MALES_Philippines_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Philippines_65_74
+    title: "MALES_Philippines_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Philippines_75_84
+    title: "MALES_Philippines_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Philippines_85ov
+    title: "MALES_Philippines_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Philippines_Tot
+    title: "MALES_Philippines_Total"
+    description: "Total|MALES"
+  - name: M_Poland_0_4
+    title: "MALES_Poland_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Poland_5_14
+    title: "MALES_Poland_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Poland_15_24
+    title: "MALES_Poland_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Poland_25_44
+    title: "MALES_Poland_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Poland_45_54
+    title: "MALES_Poland_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Poland_55_64
+    title: "MALES_Poland_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Poland_65_74
+    title: "MALES_Poland_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Poland_75_84
+    title: "MALES_Poland_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Poland_85ov
+    title: "MALES_Poland_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Poland_Tot
+    title: "MALES_Poland_Total"
+    description: "Total|MALES"
+  - name: M_Samoa_0_4
+    title: "MALES_Samoa_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Samoa_5_14
+    title: "MALES_Samoa_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Samoa_15_24
+    title: "MALES_Samoa_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Samoa_25_44
+    title: "MALES_Samoa_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Samoa_45_54
+    title: "MALES_Samoa_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Samoa_55_64
+    title: "MALES_Samoa_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Samoa_65_74
+    title: "MALES_Samoa_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Samoa_75_84
+    title: "MALES_Samoa_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Samoa_85ov
+    title: "MALES_Samoa_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Samoa_Tot
+    title: "MALES_Samoa_Total"
+    description: "Total|MALES"
+  - name: M_Scotland_0_4
+    title: "MALES_Scotland_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Scotland_5_14
+    title: "MALES_Scotland_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Scotland_15_24
+    title: "MALES_Scotland_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Scotland_25_44
+    title: "MALES_Scotland_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Scotland_45_54
+    title: "MALES_Scotland_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Scotland_55_64
+    title: "MALES_Scotland_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Scotland_65_74
+    title: "MALES_Scotland_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Scotland_75_84
+    title: "MALES_Scotland_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Scotland_85ov
+    title: "MALES_Scotland_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Scotland_Tot
+    title: "MALES_Scotland_Total"
+    description: "Total|MALES"
+  - name: M_Singapore_0_4
+    title: "MALES_Singapore_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Singapore_5_14
+    title: "MALES_Singapore_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Singapore_15_24
+    title: "MALES_Singapore_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Singapore_25_44
+    title: "MALES_Singapore_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Singapore_45_54
+    title: "MALES_Singapore_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Singapore_55_64
+    title: "MALES_Singapore_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Singapore_65_74
+    title: "MALES_Singapore_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Singapore_75_84
+    title: "MALES_Singapore_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Singapore_85ov
+    title: "MALES_Singapore_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Singapore_Tot
+    title: "MALES_Singapore_Total"
+    description: "Total|MALES"
+  - name: M_South_Africa_0_4
+    title: "MALES_South_Africa_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_South_Africa_5_14
+    title: "MALES_South_Africa_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_South_Africa_15_24
+    title: "MALES_South_Africa_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_South_Africa_25_44
+    title: "MALES_South_Africa_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_South_Africa_45_54
+    title: "MALES_South_Africa_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_South_Africa_55_64
+    title: "MALES_South_Africa_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_South_Africa_65_74
+    title: "MALES_South_Africa_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_South_Africa_75_84
+    title: "MALES_South_Africa_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_South_Africa_85ov
+    title: "MALES_South_Africa_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_South_Africa_Tot
+    title: "MALES_South_Africa_Total"
+    description: "Total|MALES"
+  - name: M_Sri_Lanka_0_4
+    title: "MALES_Sri_Lanka_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Sri_Lanka_5_14
+    title: "MALES_Sri_Lanka_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Sri_Lanka_15_24
+    title: "MALES_Sri_Lanka_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Sri_Lanka_25_44
+    title: "MALES_Sri_Lanka_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Sri_Lanka_45_54
+    title: "MALES_Sri_Lanka_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Sri_Lanka_55_64
+    title: "MALES_Sri_Lanka_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Sri_Lanka_65_74
+    title: "MALES_Sri_Lanka_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Sri_Lanka_75_84
+    title: "MALES_Sri_Lanka_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Sri_Lanka_85ov
+    title: "MALES_Sri_Lanka_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Sri_Lanka_Tot
+    title: "MALES_Sri_Lanka_Total"
+    description: "Total|MALES"
+  - name: M_Taiwan_0_4
+    title: "MALES_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Taiwan_5_14
+    title: "MALES_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Taiwan_15_24
+    title: "MALES_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Taiwan_25_44
+    title: "MALES_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Taiwan_45_54
+    title: "MALES_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Taiwan_55_64
+    title: "MALES_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Taiwan_65_74
+    title: "MALES_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Taiwan_75_84
+    title: "MALES_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Taiwan_85ov
+    title: "MALES_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Taiwan_Tot
+    title: "MALES_Taiwan_Total"
+    description: "Total|MALES"
+  - name: M_Thailand_0_4
+    title: "MALES_Thailand_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Thailand_5_14
+    title: "MALES_Thailand_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Thailand_15_24
+    title: "MALES_Thailand_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Thailand_25_44
+    title: "MALES_Thailand_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Thailand_45_54
+    title: "MALES_Thailand_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Thailand_55_64
+    title: "MALES_Thailand_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Thailand_65_74
+    title: "MALES_Thailand_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Thailand_75_84
+    title: "MALES_Thailand_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Thailand_85ov
+    title: "MALES_Thailand_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Thailand_Tot
+    title: "MALES_Thailand_Total"
+    description: "Total|MALES"
+  - name: M_Turkey_0_4
+    title: "MALES_Turkey_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Turkey_5_14
+    title: "MALES_Turkey_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Turkey_15_24
+    title: "MALES_Turkey_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Turkey_25_44
+    title: "MALES_Turkey_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Turkey_45_54
+    title: "MALES_Turkey_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Turkey_55_64
+    title: "MALES_Turkey_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Turkey_65_74
+    title: "MALES_Turkey_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Turkey_75_84
+    title: "MALES_Turkey_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Turkey_85ov
+    title: "MALES_Turkey_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Turkey_Tot
+    title: "MALES_Turkey_Total"
+    description: "Total|MALES"
+  - name: M_USA_0_4
+    title: "MALES_United_States_of_America_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_USA_5_14
+    title: "MALES_United_States_of_America_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_USA_15_24
+    title: "MALES_United_States_of_America_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_USA_25_44
+    title: "MALES_United_States_of_America_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_USA_45_54
+    title: "MALES_United_States_of_America_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_USA_55_64
+    title: "MALES_United_States_of_America_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_USA_65_74
+    title: "MALES_United_States_of_America_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_USA_75_84
+    title: "MALES_United_States_of_America_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_USA_85ov
+    title: "MALES_United_States_of_America_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_USA_Tot
+    title: "MALES_United_States_of_America_Total"
+    description: "Total|MALES"
+  - name: M_Vietnam_0_4
+    title: "MALES_Vietnam_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Vietnam_5_14
+    title: "MALES_Vietnam_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Vietnam_15_24
+    title: "MALES_Vietnam_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Vietnam_25_44
+    title: "MALES_Vietnam_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Vietnam_45_54
+    title: "MALES_Vietnam_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Vietnam_55_64
+    title: "MALES_Vietnam_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Vietnam_65_74
+    title: "MALES_Vietnam_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Vietnam_75_84
+    title: "MALES_Vietnam_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Vietnam_85ov
+    title: "MALES_Vietnam_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Vietnam_Tot
+    title: "MALES_Vietnam_Total"
+    description: "Total|MALES"
+  - name: M_Wales_0_4
+    title: "MALES_Wales_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Wales_5_14
+    title: "MALES_Wales_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Wales_15_24
+    title: "MALES_Wales_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Wales_25_44
+    title: "MALES_Wales_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Wales_45_54
+    title: "MALES_Wales_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Wales_55_64
+    title: "MALES_Wales_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Wales_65_74
+    title: "MALES_Wales_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Wales_75_84
+    title: "MALES_Wales_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Wales_85ov
+    title: "MALES_Wales_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Wales_Tot
+    title: "MALES_Wales_Total"
+    description: "Total|MALES"
+  - name: M_Zimbabwe_0_4
+    title: "MALES_Zimbabwe_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Zimbabwe_5_14
+    title: "MALES_Zimbabwe_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Zimbabwe_15_24
+    title: "MALES_Zimbabwe_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Zimbabwe_25_44
+    title: "MALES_Zimbabwe_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Zimbabwe_45_54
+    title: "MALES_Zimbabwe_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Zimbabwe_55_64
+    title: "MALES_Zimbabwe_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Zimbabwe_65_74
+    title: "MALES_Zimbabwe_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Zimbabwe_75_84
+    title: "MALES_Zimbabwe_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Zimbabwe_85ov
+    title: "MALES_Zimbabwe_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Zimbabwe_Tot
+    title: "MALES_Zimbabwe_Total"
+    description: "Total|MALES"
+  - name: M_Elsewhere_0_4
+    title: "MALES_Born_elsewhere_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Elsewhere_5_14
+    title: "MALES_Born_elsewhere_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Elsewhere_15_24
+    title: "MALES_Born_elsewhere_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Elsewhere_25_44
+    title: "MALES_Born_elsewhere_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Elsewhere_45_54
+    title: "MALES_Born_elsewhere_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Elsewhere_55_64
+    title: "MALES_Born_elsewhere_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Elsewhere_65_74
+    title: "MALES_Born_elsewhere_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Elsewhere_75_84
+    title: "MALES_Born_elsewhere_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Elsewhere_85ov
+    title: "MALES_Born_elsewhere_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Elsewhere_Tot
+    title: "MALES_Born_elsewhere_Total"
+    description: "Total|MALES"
+  - name: M_COB_NS_0_4
+    title: "MALES_Country_of_birth_not_stated_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_COB_NS_5_14
+    title: "MALES_Country_of_birth_not_stated_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_COB_NS_15_24
+    title: "MALES_Country_of_birth_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_COB_NS_25_44
+    title: "MALES_Country_of_birth_not_stated_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_COB_NS_45_54
+    title: "MALES_Country_of_birth_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_COB_NS_55_64
+    title: "MALES_Country_of_birth_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_COB_NS_65_74
+    title: "MALES_Country_of_birth_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_COB_NS_75_84
+    title: "MALES_Country_of_birth_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_COB_NS_85ov
+    title: "MALES_Country_of_birth_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_COB_NS_Tot
+    title: "MALES_Country_of_birth_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_0_4
+    title: "MALES_Total_Age_0_4_years"
+    description: "Age: 0-4 years|MALES"
+  - name: M_Tot_5_14
+    title: "MALES_Total_Age_5_14_years"
+    description: "Age: 5-14 years|MALES"
+  - name: M_Tot_15_24
+    title: "MALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_25_44
+    title: "MALES_Total_Age_25_44_years"
+    description: "Age: 25-44 years|MALES"
+  - name: M_Tot_45_54
+    title: "MALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64
+    title: "MALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74
+    title: "MALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84
+    title: "MALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85ov
+    title: "MALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_Afghanistan_0_4
+    title: "FEMALES_Afghanistan_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Afghanistan_5_14
+    title: "FEMALES_Afghanistan_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Afghanistan_15_24
+    title: "FEMALES_Afghanistan_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Afghanistan_25_44
+    title: "FEMALES_Afghanistan_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Afghanistan_45_54
+    title: "FEMALES_Afghanistan_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Afghanistan_55_64
+    title: "FEMALES_Afghanistan_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Afghanistan_65_74
+    title: "FEMALES_Afghanistan_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Afghanistan_75_84
+    title: "FEMALES_Afghanistan_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Afghanistan_85ov
+    title: "FEMALES_Afghanistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Afghanistan_Tot
+    title: "FEMALES_Afghanistan_Age_Total"
+    description: "Total|FEMALES"
+  - name: F_Australia_0_4
+    title: "FEMALES_Australia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Australia_5_14
+    title: "FEMALES_Australia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Australia_15_24
+    title: "FEMALES_Australia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Australia_25_44
+    title: "FEMALES_Australia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Australia_45_54
+    title: "FEMALES_Australia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Australia_55_64
+    title: "FEMALES_Australia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Australia_65_74
+    title: "FEMALES_Australia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Australia_75_84
+    title: "FEMALES_Australia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Australia_85ov
+    title: "FEMALES_Australia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Australia_Tot
+    title: "FEMALES_Australia_Total"
+    description: "Total|FEMALES"
+  - name: F_Bangladesh_0_4
+    title: "FEMALES_Bangladesh_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Bangladesh_5_14
+    title: "FEMALES_Bangladesh_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Bangladesh_15_24
+    title: "FEMALES_Bangladesh_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Bangladesh_25_44
+    title: "FEMALES_Bangladesh_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Bangladesh_45_54
+    title: "FEMALES_Bangladesh_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Bangladesh_55_64
+    title: "FEMALES_Bangladesh_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Bangladesh_65_74
+    title: "FEMALES_Bangladesh_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Bangladesh_75_84
+    title: "FEMALES_Bangladesh_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Bangladesh_85ov
+    title: "FEMALES_Bangladesh_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Bangladesh_Tot
+    title: "FEMALES_Bangladesh_Total"
+    description: "Total|FEMALES"
+  - name: F_Bosnia_Herzegov_0_4
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Bosnia_Herzegov_5_14
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Bosnia_Herzegov_15_24
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Bosnia_Herzegov_25_44
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Bosnia_Herzegov_45_54
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Bosnia_Herzegov_55_64
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Bosnia_Herzegov_65_74
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Bosnia_Herzegov_75_84
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Bosnia_Herzegov_85ov
+    title: "FEMALES_Bosnia_and_Herzegovina_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Bosnia_Herzegov_Tot
+    title: "FEMALES_Bosnia_and_Herzegovina_Total"
+    description: "Total|FEMALES"
+  - name: F_Brazil_0_4
+    title: "FEMALES_Brazil_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Brazil_5_14
+    title: "FEMALES_Brazil_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Brazil_15_24
+    title: "FEMALES_Brazil_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Brazil_25_44
+    title: "FEMALES_Brazil_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Brazil_45_54
+    title: "FEMALES_Brazil_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Brazil_55_64
+    title: "FEMALES_Brazil_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Brazil_65_74
+    title: "FEMALES_Brazil_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Brazil_75_84
+    title: "FEMALES_Brazil_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Brazil_85ov
+    title: "FEMALES_Brazil_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Brazil_Tot
+    title: "FEMALES_Brazil_Total"
+    description: "Total|FEMALES"
+  - name: F_Cambodia_0_4
+    title: "FEMALES_Cambodia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Cambodia_5_14
+    title: "FEMALES_Cambodia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Cambodia_15_24
+    title: "FEMALES_Cambodia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Cambodia_25_44
+    title: "FEMALES_Cambodia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Cambodia_45_54
+    title: "FEMALES_Cambodia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Cambodia_55_64
+    title: "FEMALES_Cambodia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Cambodia_65_74
+    title: "FEMALES_Cambodia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Cambodia_75_84
+    title: "FEMALES_Cambodia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Cambodia_85ov
+    title: "FEMALES_Cambodia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Cambodia_Tot
+    title: "FEMALES_Cambodia_Total"
+    description: "Total|FEMALES"
+  - name: F_Canada_0_4
+    title: "FEMALES_Canada_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Canada_5_14
+    title: "FEMALES_Canada_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Canada_15_24
+    title: "FEMALES_Canada_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Canada_25_44
+    title: "FEMALES_Canada_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Canada_45_54
+    title: "FEMALES_Canada_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Canada_55_64
+    title: "FEMALES_Canada_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Canada_65_74
+    title: "FEMALES_Canada_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Canada_75_84
+    title: "FEMALES_Canada_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Canada_85ov
+    title: "FEMALES_Canada_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Canada_Tot
+    title: "FEMALES_Canada_Total"
+    description: "Total|FEMALES"
+  - name: F_Chile_0_4
+    title: "FEMALES_Chile_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Chile_5_14
+    title: "FEMALES_Chile_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Chile_15_24
+    title: "FEMALES_Chile_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Chile_25_44
+    title: "FEMALES_Chile_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Chile_45_54
+    title: "FEMALES_Chile_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Chile_55_64
+    title: "FEMALES_Chile_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Chile_65_74
+    title: "FEMALES_Chile_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Chile_75_84
+    title: "FEMALES_Chile_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Chile_85ov
+    title: "FEMALES_Chile_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Chile_Tot
+    title: "FEMALES_Chile_Total"
+    description: "Total|FEMALES"
+  - name: F_China_0_4
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_China_5_14
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_China_15_24
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_China_25_44
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_China_45_54
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_China_55_64
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_China_65_74
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_China_75_84
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_China_85ov
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_China_Tot
+    title: "FEMALES_China_excludes_SARs_and_Taiwan_Total"
+    description: "Total|FEMALES"
+  - name: F_Croatia_0_4
+    title: "FEMALES_Croatia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Croatia_5_14
+    title: "FEMALES_Croatia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Croatia_15_24
+    title: "FEMALES_Croatia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Croatia_25_44
+    title: "FEMALES_Croatia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Croatia_45_54
+    title: "FEMALES_Croatia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Croatia_55_64
+    title: "FEMALES_Croatia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Croatia_65_74
+    title: "FEMALES_Croatia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Croatia_75_84
+    title: "FEMALES_Croatia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Croatia_85ov
+    title: "FEMALES_Croatia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Croatia_Tot
+    title: "FEMALES_Croatia_Total"
+    description: "Total|FEMALES"
+  - name: F_Egypt_0_4
+    title: "FEMALES_Egypt_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Egypt_5_14
+    title: "FEMALES_Egypt_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Egypt_15_24
+    title: "FEMALES_Egypt_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Egypt_25_44
+    title: "FEMALES_Egypt_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Egypt_45_54
+    title: "FEMALES_Egypt_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Egypt_55_64
+    title: "FEMALES_Egypt_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Egypt_65_74
+    title: "FEMALES_Egypt_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Egypt_75_84
+    title: "FEMALES_Egypt_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Egypt_85ov
+    title: "FEMALES_Egypt_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Egypt_Tot
+    title: "FEMALES_Egypt_Total"
+    description: "Total|FEMALES"
+  - name: F_England_0_4
+    title: "FEMALES_England_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_England_5_14
+    title: "FEMALES_England_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_England_15_24
+    title: "FEMALES_England_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_England_25_44
+    title: "FEMALES_England_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_England_45_54
+    title: "FEMALES_England_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_England_55_64
+    title: "FEMALES_England_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_England_65_74
+    title: "FEMALES_England_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_England_75_84
+    title: "FEMALES_England_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_England_85ov
+    title: "FEMALES_England_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_England_Tot
+    title: "FEMALES_England_Total"
+    description: "Total|FEMALES"
+  - name: F_Fiji_0_4
+    title: "FEMALES_Fiji_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Fiji_5_14
+    title: "FEMALES_Fiji_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Fiji_15_24
+    title: "FEMALES_Fiji_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Fiji_25_44
+    title: "FEMALES_Fiji_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Fiji_45_54
+    title: "FEMALES_Fiji_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Fiji_55_64
+    title: "FEMALES_Fiji_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Fiji_65_74
+    title: "FEMALES_Fiji_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Fiji_75_84
+    title: "FEMALES_Fiji_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Fiji_85ov
+    title: "FEMALES_Fiji_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Fiji_Tot
+    title: "FEMALES_Fiji_Total"
+    description: "Total|FEMALES"
+  - name: F_France_0_4
+    title: "FEMALES_France_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_France_5_14
+    title: "FEMALES_France_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_France_15_24
+    title: "FEMALES_France_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_France_25_44
+    title: "FEMALES_France_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_France_45_54
+    title: "FEMALES_France_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_France_55_64
+    title: "FEMALES_France_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_France_65_74
+    title: "FEMALES_France_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_France_75_84
+    title: "FEMALES_France_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_France_85ov
+    title: "FEMALES_France_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_France_Tot
+    title: "FEMALES_France_Total"
+    description: "Total|FEMALES"
+  - name: F_Germany_0_4
+    title: "FEMALES_Germany_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Germany_5_14
+    title: "FEMALES_Germany_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Germany_15_24
+    title: "FEMALES_Germany_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Germany_25_44
+    title: "FEMALES_Germany_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Germany_45_54
+    title: "FEMALES_Germany_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Germany_55_64
+    title: "FEMALES_Germany_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Germany_65_74
+    title: "FEMALES_Germany_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Germany_75_84
+    title: "FEMALES_Germany_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Germany_85ov
+    title: "FEMALES_Germany_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Germany_Tot
+    title: "FEMALES_Germany_Total"
+    description: "Total|FEMALES"
+  - name: F_Greece_0_4
+    title: "FEMALES_Greece_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Greece_5_14
+    title: "FEMALES_Greece_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Greece_15_24
+    title: "FEMALES_Greece_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Greece_25_44
+    title: "FEMALES_Greece_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Greece_45_54
+    title: "FEMALES_Greece_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Greece_55_64
+    title: "FEMALES_Greece_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Greece_65_74
+    title: "FEMALES_Greece_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Greece_75_84
+    title: "FEMALES_Greece_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Greece_85ov
+    title: "FEMALES_Greece_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Greece_Tot
+    title: "FEMALES_Greece_Total"
+    description: "Total|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_0_4
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_5_14
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_15_24
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_25_44
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_45_54
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_55_64
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_65_74
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_75_84
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_85ov
+    title: "FEMALES_Hong_Kong_SAR_of_China_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Hong_Kong_SAR_Ch_Tot
+    title: "FEMALES_Hong_Kong_SAR_of_China_Total"
+    description: "Total|FEMALES"
+  - name: F_India_0_4
+    title: "FEMALES_India_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_India_5_14
+    title: "FEMALES_India_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_India_15_24
+    title: "FEMALES_India_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_India_25_44
+    title: "FEMALES_India_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_India_45_54
+    title: "FEMALES_India_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_India_55_64
+    title: "FEMALES_India_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_India_65_74
+    title: "FEMALES_India_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_India_75_84
+    title: "FEMALES_India_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_India_85ov
+    title: "FEMALES_India_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_India_Tot
+    title: "FEMALES_India_Total"
+    description: "Total|FEMALES"
+  - name: F_Indonesia_0_4
+    title: "FEMALES_Indonesia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Indonesia_5_14
+    title: "FEMALES_Indonesia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Indonesia_15_24
+    title: "FEMALES_Indonesia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Indonesia_25_44
+    title: "FEMALES_Indonesia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Indonesia_45_54
+    title: "FEMALES_Indonesia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Indonesia_55_64
+    title: "FEMALES_Indonesia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Indonesia_65_74
+    title: "FEMALES_Indonesia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Indonesia_75_84
+    title: "FEMALES_Indonesia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Indonesia_85ov
+    title: "FEMALES_Indonesia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Indonesia_Tot
+    title: "FEMALES_Indonesia_Total"
+    description: "Total|FEMALES"
+  - name: F_Iran_0_4
+    title: "FEMALES_Iran_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Iran_5_14
+    title: "FEMALES_Iran_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Iran_15_24
+    title: "FEMALES_Iran_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Iran_25_44
+    title: "FEMALES_Iran_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Iran_45_54
+    title: "FEMALES_Iran_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Iran_55_64
+    title: "FEMALES_Iran_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Iran_65_74
+    title: "FEMALES_Iran_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Iran_75_84
+    title: "FEMALES_Iran_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Iran_85ov
+    title: "FEMALES_Iran_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Iran_Tot
+    title: "FEMALES_Iran_Total"
+    description: "Total|FEMALES"
+  - name: F_Iraq_0_4
+    title: "FEMALES_Iraq_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Iraq_5_14
+    title: "FEMALES_Iraq_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Iraq_15_24
+    title: "FEMALES_Iraq_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Iraq_25_44
+    title: "FEMALES_Iraq_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Iraq_45_54
+    title: "FEMALES_Iraq_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Iraq_55_64
+    title: "FEMALES_Iraq_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Iraq_65_74
+    title: "FEMALES_Iraq_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Iraq_75_84
+    title: "FEMALES_Iraq_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Iraq_85ov
+    title: "FEMALES_Iraq_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Iraq_Tot
+    title: "FEMALES_Iraq_Total"
+    description: "Total|FEMALES"
+  - name: F_Ireland_0_4
+    title: "FEMALES_Ireland_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Ireland_5_14
+    title: "FEMALES_Ireland_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Ireland_15_24
+    title: "FEMALES_Ireland_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Ireland_25_44
+    title: "FEMALES_Ireland_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Ireland_45_54
+    title: "FEMALES_Ireland_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Ireland_55_64
+    title: "FEMALES_Ireland_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Ireland_65_74
+    title: "FEMALES_Ireland_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Ireland_75_84
+    title: "FEMALES_Ireland_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Ireland_85ov
+    title: "FEMALES_Ireland_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Ireland_Tot
+    title: "FEMALES_Ireland_Total"
+    description: "Total|FEMALES"
+  - name: F_Italy_0_4
+    title: "FEMALES_Italy_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Italy_5_14
+    title: "FEMALES_Italy_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Italy_15_24
+    title: "FEMALES_Italy_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Italy_25_44
+    title: "FEMALES_Italy_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Italy_45_54
+    title: "FEMALES_Italy_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Italy_55_64
+    title: "FEMALES_Italy_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Italy_65_74
+    title: "FEMALES_Italy_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Italy_75_84
+    title: "FEMALES_Italy_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Italy_85ov
+    title: "FEMALES_Italy_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Italy_Tot
+    title: "FEMALES_Italy_Total"
+    description: "Total|FEMALES"
+  - name: F_Japan_0_4
+    title: "FEMALES_Japan_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Japan_5_14
+    title: "FEMALES_Japan_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Japan_15_24
+    title: "FEMALES_Japan_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Japan_25_44
+    title: "FEMALES_Japan_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Japan_45_54
+    title: "FEMALES_Japan_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Japan_55_64
+    title: "FEMALES_Japan_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Japan_65_74
+    title: "FEMALES_Japan_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Japan_75_84
+    title: "FEMALES_Japan_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Japan_85ov
+    title: "FEMALES_Japan_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Japan_Tot
+    title: "FEMALES_Japan_Total"
+    description: "Total|FEMALES"
+  - name: F_Korea_South_0_4
+    title: "FEMALES_Korea_Republic_of_South_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Korea_South_5_14
+    title: "FEMALES_Korea_Republic_of_South_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Korea_South_15_24
+    title: "FEMALES_Korea_Republic_of_South_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Korea_South_25_44
+    title: "FEMALES_Korea_Republic_of_South_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Korea_South_45_54
+    title: "FEMALES_Korea_Republic_of_South_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Korea_South_55_64
+    title: "FEMALES_Korea_Republic_of_South_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Korea_South_65_74
+    title: "FEMALES_Korea_Republic_of_South_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Korea_South_75_84
+    title: "FEMALES_Korea_Republic_of_South_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Korea_South_85ov
+    title: "FEMALES_Korea_Republic_of_South_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Korea_South_Tot
+    title: "FEMALES_Korea_Republic_of_South_Total"
+    description: "Total|FEMALES"
+  - name: F_Lebanon_0_4
+    title: "FEMALES_Lebanon_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Lebanon_5_14
+    title: "FEMALES_Lebanon_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Lebanon_15_24
+    title: "FEMALES_Lebanon_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Lebanon_25_44
+    title: "FEMALES_Lebanon_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Lebanon_45_54
+    title: "FEMALES_Lebanon_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Lebanon_55_64
+    title: "FEMALES_Lebanon_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Lebanon_65_74
+    title: "FEMALES_Lebanon_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Lebanon_75_84
+    title: "FEMALES_Lebanon_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Lebanon_85ov
+    title: "FEMALES_Lebanon_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Lebanon_Tot
+    title: "FEMALES_Lebanon_Total"
+    description: "Total|FEMALES"
+  - name: F_Malaysia_0_4
+    title: "FEMALES_Malaysia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Malaysia_5_14
+    title: "FEMALES_Malaysia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Malaysia_15_24
+    title: "FEMALES_Malaysia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Malaysia_25_44
+    title: "FEMALES_Malaysia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Malaysia_45_54
+    title: "FEMALES_Malaysia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Malaysia_55_64
+    title: "FEMALES_Malaysia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Malaysia_65_74
+    title: "FEMALES_Malaysia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Malaysia_75_84
+    title: "FEMALES_Malaysia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Malaysia_85ov
+    title: "FEMALES_Malaysia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Malaysia_Tot
+    title: "FEMALES_Malaysia_Total"
+    description: "Total|FEMALES"
+  - name: F_Malta_0_4
+    title: "FEMALES_Malta_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Malta_5_14
+    title: "FEMALES_Malta_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Malta_15_24
+    title: "FEMALES_Malta_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Malta_25_44
+    title: "FEMALES_Malta_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Malta_45_54
+    title: "FEMALES_Malta_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Malta_55_64
+    title: "FEMALES_Malta_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Malta_65_74
+    title: "FEMALES_Malta_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Malta_75_84
+    title: "FEMALES_Malta_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Malta_85ov
+    title: "FEMALES_Malta_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Malta_Tot
+    title: "FEMALES_Malta_Total"
+    description: "Total|FEMALES"
+  - name: F_Mauritius_0_4
+    title: "FEMALES_Mauritius_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Mauritius_5_14
+    title: "FEMALES_Mauritius_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Mauritius_15_24
+    title: "FEMALES_Mauritius_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Mauritius_25_44
+    title: "FEMALES_Mauritius_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Mauritius_45_54
+    title: "FEMALES_Mauritius_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Mauritius_55_64
+    title: "FEMALES_Mauritius_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Mauritius_65_74
+    title: "FEMALES_Mauritius_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Mauritius_75_84
+    title: "FEMALES_Mauritius_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Mauritius_85ov
+    title: "FEMALES_Mauritius_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Mauritius_Tot
+    title: "FEMALES_Mauritius_Total"
+    description: "Total|FEMALES"
+  - name: F_Myanmar_0_4
+    title: "FEMALES_Myanmar_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Myanmar_5_14
+    title: "FEMALES_Myanmar_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Myanmar_15_24
+    title: "FEMALES_Myanmar_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Myanmar_25_44
+    title: "FEMALES_Myanmar_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Myanmar_45_54
+    title: "FEMALES_Myanmar_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Myanmar_55_64
+    title: "FEMALES_Myanmar_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Myanmar_65_74
+    title: "FEMALES_Myanmar_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Myanmar_75_84
+    title: "FEMALES_Myanmar_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Myanmar_85ov
+    title: "FEMALES_Myanmar_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Myanmar_Tot
+    title: "FEMALES_Myanmar_Total"
+    description: "Total|FEMALES"
+  - name: F_Nepal_0_4
+    title: "FEMALES_Nepal_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Nepal_5_14
+    title: "FEMALES_Nepal_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Nepal_15_24
+    title: "FEMALES_Nepal_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Nepal_25_44
+    title: "FEMALES_Nepal_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Nepal_45_54
+    title: "FEMALES_Nepal_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Nepal_55_64
+    title: "FEMALES_Nepal_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Nepal_65_74
+    title: "FEMALES_Nepal_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Nepal_75_84
+    title: "FEMALES_Nepal_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Nepal_85ov
+    title: "FEMALES_Nepal_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Nepal_Tot
+    title: "FEMALES_Nepal_Total"
+    description: "Total|FEMALES"
+  - name: F_Netherlands_0_4
+    title: "FEMALES_Netherlands_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Netherlands_5_14
+    title: "FEMALES_Netherlands_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Netherlands_15_24
+    title: "FEMALES_Netherlands_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Netherlands_25_44
+    title: "FEMALES_Netherlands_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Netherlands_45_54
+    title: "FEMALES_Netherlands_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Netherlands_55_64
+    title: "FEMALES_Netherlands_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Netherlands_65_74
+    title: "FEMALES_Netherlands_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Netherlands_75_84
+    title: "FEMALES_Netherlands_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Netherlands_85ov
+    title: "FEMALES_Netherlands_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Netherlands_Tot
+    title: "FEMALES_Netherlands_Total"
+    description: "Total|FEMALES"
+  - name: F_New_Zealand_0_4
+    title: "FEMALES_New_Zealand_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_New_Zealand_5_14
+    title: "FEMALES_New_Zealand_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_New_Zealand_15_24
+    title: "FEMALES_New_Zealand_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_New_Zealand_25_44
+    title: "FEMALES_New_Zealand_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_New_Zealand_45_54
+    title: "FEMALES_New_Zealand_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_New_Zealand_55_64
+    title: "FEMALES_New_Zealand_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_New_Zealand_65_74
+    title: "FEMALES_New_Zealand_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_New_Zealand_75_84
+    title: "FEMALES_New_Zealand_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_New_Zealand_85ov
+    title: "FEMALES_New_Zealand_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_New_Zealand_Tot
+    title: "FEMALES_New_Zealand_Total"
+    description: "Total|FEMALES"
+  - name: F_North_Macedonia_0_4
+    title: "FEMALES_North_Macedonia_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_North_Macedonia_5_14
+    title: "FEMALES_North_Macedonia_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_North_Macedonia_15_24
+    title: "FEMALES_North_Macedonia_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_North_Macedonia_25_44
+    title: "FEMALES_North_Macedonia_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_North_Macedonia_45_54
+    title: "FEMALES_North_Macedonia_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_North_Macedonia_55_64
+    title: "FEMALES_North_Macedonia_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_North_Macedonia_65_74
+    title: "FEMALES_North_Macedonia_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_North_Macedonia_75_84
+    title: "FEMALES_North_Macedonia_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_North_Macedonia_85ov
+    title: "FEMALES_North_Macedonia_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_North_Macedonia_Tot
+    title: "FEMALES_North_Macedonia_Total"
+    description: "Total|FEMALES"
+  - name: F_Pakistan_0_4
+    title: "FEMALES_Pakistan_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Pakistan_5_14
+    title: "FEMALES_Pakistan_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Pakistan_15_24
+    title: "FEMALES_Pakistan_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Pakistan_25_44
+    title: "FEMALES_Pakistan_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Pakistan_45_54
+    title: "FEMALES_Pakistan_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Pakistan_55_64
+    title: "FEMALES_Pakistan_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Pakistan_65_74
+    title: "FEMALES_Pakistan_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Pakistan_75_84
+    title: "FEMALES_Pakistan_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Pakistan_85ov
+    title: "FEMALES_Pakistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Pakistan_Tot
+    title: "FEMALES_Pakistan_Total"
+    description: "Total|FEMALES"
+  - name: F_PNG_0_4
+    title: "FEMALES_Papua_New_Guinea_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_PNG_5_14
+    title: "FEMALES_Papua_New_Guinea_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_PNG_15_24
+    title: "FEMALES_Papua_New_Guinea_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_PNG_25_44
+    title: "FEMALES_Papua_New_Guinea_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_PNG_45_54
+    title: "FEMALES_Papua_New_Guinea_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_PNG_55_64
+    title: "FEMALES_Papua_New_Guinea_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_PNG_65_74
+    title: "FEMALES_Papua_New_Guinea_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_PNG_75_84
+    title: "FEMALES_Papua_New_Guinea_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_PNG_85ov
+    title: "FEMALES_Papua_New_Guinea_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_PNG_Tot
+    title: "FEMALES_Papua_New_Guinea_Total"
+    description: "Total|FEMALES"
+  - name: F_Philippines_0_4
+    title: "FEMALES_Philippines_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Philippines_5_14
+    title: "FEMALES_Philippines_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Philippines_15_24
+    title: "FEMALES_Philippines_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Philippines_25_44
+    title: "FEMALES_Philippines_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Philippines_45_54
+    title: "FEMALES_Philippines_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Philippines_55_64
+    title: "FEMALES_Philippines_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Philippines_65_74
+    title: "FEMALES_Philippines_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Philippines_75_84
+    title: "FEMALES_Philippines_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Philippines_85ov
+    title: "FEMALES_Philippines_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Philippines_Tot
+    title: "FEMALES_Philippines_Total"
+    description: "Total|FEMALES"
+  - name: F_Poland_0_4
+    title: "FEMALES_Poland_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Poland_5_14
+    title: "FEMALES_Poland_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Poland_15_24
+    title: "FEMALES_Poland_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Poland_25_44
+    title: "FEMALES_Poland_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Poland_45_54
+    title: "FEMALES_Poland_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Poland_55_64
+    title: "FEMALES_Poland_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Poland_65_74
+    title: "FEMALES_Poland_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Poland_75_84
+    title: "FEMALES_Poland_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Poland_85ov
+    title: "FEMALES_Poland_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Poland_Tot
+    title: "FEMALES_Poland_Total"
+    description: "Total|FEMALES"
+  - name: F_Samoa_0_4
+    title: "FEMALES_Samoa_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Samoa_5_14
+    title: "FEMALES_Samoa_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Samoa_15_24
+    title: "FEMALES_Samoa_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Samoa_25_44
+    title: "FEMALES_Samoa_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Samoa_45_54
+    title: "FEMALES_Samoa_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Samoa_55_64
+    title: "FEMALES_Samoa_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Samoa_65_74
+    title: "FEMALES_Samoa_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Samoa_75_84
+    title: "FEMALES_Samoa_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Samoa_85ov
+    title: "FEMALES_Samoa_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Samoa_Tot
+    title: "FEMALES_Samoa_Total"
+    description: "Total|FEMALES"
+  - name: F_Scotland_0_4
+    title: "FEMALES_Scotland_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Scotland_5_14
+    title: "FEMALES_Scotland_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Scotland_15_24
+    title: "FEMALES_Scotland_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Scotland_25_44
+    title: "FEMALES_Scotland_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Scotland_45_54
+    title: "FEMALES_Scotland_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Scotland_55_64
+    title: "FEMALES_Scotland_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Scotland_65_74
+    title: "FEMALES_Scotland_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Scotland_75_84
+    title: "FEMALES_Scotland_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Scotland_85ov
+    title: "FEMALES_Scotland_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Scotland_Tot
+    title: "FEMALES_Scotland_Total"
+    description: "Total|FEMALES"
+  - name: F_Singapore_0_4
+    title: "FEMALES_Singapore_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Singapore_5_14
+    title: "FEMALES_Singapore_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Singapore_15_24
+    title: "FEMALES_Singapore_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Singapore_25_44
+    title: "FEMALES_Singapore_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Singapore_45_54
+    title: "FEMALES_Singapore_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Singapore_55_64
+    title: "FEMALES_Singapore_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Singapore_65_74
+    title: "FEMALES_Singapore_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Singapore_75_84
+    title: "FEMALES_Singapore_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Singapore_85ov
+    title: "FEMALES_Singapore_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Singapore_Tot
+    title: "FEMALES_Singapore_Total"
+    description: "Total|FEMALES"
+  - name: F_South_Africa_0_4
+    title: "FEMALES_South_Africa_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_South_Africa_5_14
+    title: "FEMALES_South_Africa_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_South_Africa_15_24
+    title: "FEMALES_South_Africa_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_South_Africa_25_44
+    title: "FEMALES_South_Africa_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_South_Africa_45_54
+    title: "FEMALES_South_Africa_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_South_Africa_55_64
+    title: "FEMALES_South_Africa_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_South_Africa_65_74
+    title: "FEMALES_South_Africa_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_South_Africa_75_84
+    title: "FEMALES_South_Africa_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_South_Africa_85ov
+    title: "FEMALES_South_Africa_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_South_Africa_Tot
+    title: "FEMALES_South_Africa_Total"
+    description: "Total|FEMALES"
+  - name: F_Sri_Lanka_0_4
+    title: "FEMALES_Sri_Lanka_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Sri_Lanka_5_14
+    title: "FEMALES_Sri_Lanka_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Sri_Lanka_15_24
+    title: "FEMALES_Sri_Lanka_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Sri_Lanka_25_44
+    title: "FEMALES_Sri_Lanka_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Sri_Lanka_45_54
+    title: "FEMALES_Sri_Lanka_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Sri_Lanka_55_64
+    title: "FEMALES_Sri_Lanka_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Sri_Lanka_65_74
+    title: "FEMALES_Sri_Lanka_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Sri_Lanka_75_84
+    title: "FEMALES_Sri_Lanka_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Sri_Lanka_85ov
+    title: "FEMALES_Sri_Lanka_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Sri_Lanka_Tot
+    title: "FEMALES_Sri_Lanka_Total"
+    description: "Total|FEMALES"
+  - name: F_Taiwan_0_4
+    title: "FEMALES_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Taiwan_5_14
+    title: "FEMALES_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Taiwan_15_24
+    title: "FEMALES_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Taiwan_25_44
+    title: "FEMALES_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Taiwan_45_54
+    title: "FEMALES_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Taiwan_55_64
+    title: "FEMALES_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Taiwan_65_74
+    title: "FEMALES_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Taiwan_75_84
+    title: "FEMALES_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Taiwan_85ov
+    title: "FEMALES_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Taiwan_Tot
+    title: "FEMALES_Taiwan_Total"
+    description: "Total|FEMALES"
+  - name: F_Thailand_0_4
+    title: "FEMALES_Thailand_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Thailand_5_14
+    title: "FEMALES_Thailand_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Thailand_15_24
+    title: "FEMALES_Thailand_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Thailand_25_44
+    title: "FEMALES_Thailand_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Thailand_45_54
+    title: "FEMALES_Thailand_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Thailand_55_64
+    title: "FEMALES_Thailand_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Thailand_65_74
+    title: "FEMALES_Thailand_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Thailand_75_84
+    title: "FEMALES_Thailand_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Thailand_85ov
+    title: "FEMALES_Thailand_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Thailand_Tot
+    title: "FEMALES_Thailand_Total"
+    description: "Total|FEMALES"
+  - name: F_Turkey_0_4
+    title: "FEMALES_Turkey_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Turkey_5_14
+    title: "FEMALES_Turkey_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Turkey_15_24
+    title: "FEMALES_Turkey_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Turkey_25_44
+    title: "FEMALES_Turkey_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Turkey_45_54
+    title: "FEMALES_Turkey_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Turkey_55_64
+    title: "FEMALES_Turkey_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Turkey_65_74
+    title: "FEMALES_Turkey_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Turkey_75_84
+    title: "FEMALES_Turkey_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Turkey_85ov
+    title: "FEMALES_Turkey_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Turkey_Tot
+    title: "FEMALES_Turkey_Total"
+    description: "Total|FEMALES"
+  - name: F_USA_0_4
+    title: "FEMALES_United_States_of_America_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_USA_5_14
+    title: "FEMALES_United_States_of_America_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_USA_15_24
+    title: "FEMALES_United_States_of_America_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_USA_25_44
+    title: "FEMALES_United_States_of_America_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_USA_45_54
+    title: "FEMALES_United_States_of_America_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_USA_55_64
+    title: "FEMALES_United_States_of_America_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_USA_65_74
+    title: "FEMALES_United_States_of_America_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_USA_75_84
+    title: "FEMALES_United_States_of_America_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_USA_85ov
+    title: "FEMALES_United_States_of_America_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_USA_Tot
+    title: "FEMALES_United_States_of_America_Total"
+    description: "Total|FEMALES"
+  - name: F_Vietnam_0_4
+    title: "FEMALES_Vietnam_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Vietnam_5_14
+    title: "FEMALES_Vietnam_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Vietnam_15_24
+    title: "FEMALES_Vietnam_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Vietnam_25_44
+    title: "FEMALES_Vietnam_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Vietnam_45_54
+    title: "FEMALES_Vietnam_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Vietnam_55_64
+    title: "FEMALES_Vietnam_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Vietnam_65_74
+    title: "FEMALES_Vietnam_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Vietnam_75_84
+    title: "FEMALES_Vietnam_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Vietnam_85ov
+    title: "FEMALES_Vietnam_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Vietnam_Tot
+    title: "FEMALES_Vietnam_Total"
+    description: "Total|FEMALES"
+  - name: F_Wales_0_4
+    title: "FEMALES_Wales_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Wales_5_14
+    title: "FEMALES_Wales_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Wales_15_24
+    title: "FEMALES_Wales_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Wales_25_44
+    title: "FEMALES_Wales_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Wales_45_54
+    title: "FEMALES_Wales_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Wales_55_64
+    title: "FEMALES_Wales_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Wales_65_74
+    title: "FEMALES_Wales_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Wales_75_84
+    title: "FEMALES_Wales_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Wales_85ov
+    title: "FEMALES_Wales_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Wales_Tot
+    title: "FEMALES_Wales_Total"
+    description: "Total|FEMALES"
+  - name: F_Zimbabwe_0_4
+    title: "FEMALES_Zimbabwe_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Zimbabwe_5_14
+    title: "FEMALES_Zimbabwe_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Zimbabwe_15_24
+    title: "FEMALES_Zimbabwe_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Zimbabwe_25_44
+    title: "FEMALES_Zimbabwe_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Zimbabwe_45_54
+    title: "FEMALES_Zimbabwe_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Zimbabwe_55_64
+    title: "FEMALES_Zimbabwe_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Zimbabwe_65_74
+    title: "FEMALES_Zimbabwe_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Zimbabwe_75_84
+    title: "FEMALES_Zimbabwe_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Zimbabwe_85ov
+    title: "FEMALES_Zimbabwe_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Zimbabwe_Tot
+    title: "FEMALES_Zimbabwe_Total"
+    description: "Total|FEMALES"
+  - name: F_Elsewhere_0_4
+    title: "FEMALES_Born_elsewhere_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Elsewhere_5_14
+    title: "FEMALES_Born_elsewhere_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Elsewhere_15_24
+    title: "FEMALES_Born_elsewhere_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Elsewhere_25_44
+    title: "FEMALES_Born_elsewhere_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Elsewhere_45_54
+    title: "FEMALES_Born_elsewhere_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Elsewhere_55_64
+    title: "FEMALES_Born_elsewhere_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Elsewhere_65_74
+    title: "FEMALES_Born_elsewhere_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Elsewhere_75_84
+    title: "FEMALES_Born_elsewhere_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Elsewhere_85ov
+    title: "FEMALES_Born_elsewhere_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Elsewhere_Tot
+    title: "FEMALES_Born_elsewhere_Total"
+    description: "Total|FEMALES"
+  - name: F_COB_NS_0_4
+    title: "FEMALES_Country_of_birth_not_stated_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_COB_NS_5_14
+    title: "FEMALES_Country_of_birth_not_stated_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_COB_NS_15_24
+    title: "FEMALES_Country_of_birth_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_COB_NS_25_44
+    title: "FEMALES_Country_of_birth_not_stated_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_COB_NS_45_54
+    title: "FEMALES_Country_of_birth_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_COB_NS_55_64
+    title: "FEMALES_Country_of_birth_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_COB_NS_65_74
+    title: "FEMALES_Country_of_birth_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_COB_NS_75_84
+    title: "FEMALES_Country_of_birth_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_COB_NS_85ov
+    title: "FEMALES_Country_of_birth_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_COB_NS_Tot
+    title: "FEMALES_Country_of_birth_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_0_4
+    title: "FEMALES_Total_Age_0_4_years"
+    description: "Age: 0-4 years|FEMALES"
+  - name: F_Tot_5_14
+    title: "FEMALES_Total_Age_5_14_years"
+    description: "Age: 5-14 years|FEMALES"
+  - name: F_Tot_15_24
+    title: "FEMALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_25_44
+    title: "FEMALES_Total_Age_25_44_years"
+    description: "Age: 25-44 years|FEMALES"
+  - name: F_Tot_45_54
+    title: "FEMALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64
+    title: "FEMALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74
+    title: "FEMALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84
+    title: "FEMALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85ov
+    title: "FEMALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_Afghanistan_0_4
+    title: "PERSONS_Afghanistan_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Afghanistan_5_14
+    title: "PERSONS_Afghanistan_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Afghanistan_15_24
+    title: "PERSONS_Afghanistan_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Afghanistan_25_44
+    title: "PERSONS_Afghanistan_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Afghanistan_45_54
+    title: "PERSONS_Afghanistan_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Afghanistan_55_64
+    title: "PERSONS_Afghanistan_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Afghanistan_65_74
+    title: "PERSONS_Afghanistan_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Afghanistan_75_84
+    title: "PERSONS_Afghanistan_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Afghanistan_85ov
+    title: "PERSONS_Afghanistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Afghanistan_Tot
+    title: "PERSONS_Afghanistan_Age_Total"
+    description: "Total|PERSONS"
+  - name: P_Australia_0_4
+    title: "PERSONS_Australia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Australia_5_14
+    title: "PERSONS_Australia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Australia_15_24
+    title: "PERSONS_Australia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Australia_25_44
+    title: "PERSONS_Australia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Australia_45_54
+    title: "PERSONS_Australia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Australia_55_64
+    title: "PERSONS_Australia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Australia_65_74
+    title: "PERSONS_Australia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Australia_75_84
+    title: "PERSONS_Australia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Australia_85ov
+    title: "PERSONS_Australia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Australia_Tot
+    title: "PERSONS_Australia_Total"
+    description: "Total|PERSONS"
+  - name: P_Bangladesh_0_4
+    title: "PERSONS_Bangladesh_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Bangladesh_5_14
+    title: "PERSONS_Bangladesh_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Bangladesh_15_24
+    title: "PERSONS_Bangladesh_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Bangladesh_25_44
+    title: "PERSONS_Bangladesh_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Bangladesh_45_54
+    title: "PERSONS_Bangladesh_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Bangladesh_55_64
+    title: "PERSONS_Bangladesh_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Bangladesh_65_74
+    title: "PERSONS_Bangladesh_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Bangladesh_75_84
+    title: "PERSONS_Bangladesh_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Bangladesh_85ov
+    title: "PERSONS_Bangladesh_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Bangladesh_Tot
+    title: "PERSONS_Bangladesh_Total"
+    description: "Total|PERSONS"
+  - name: P_Bosnia_Herzegov_0_4
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Bosnia_Herzegov_5_14
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Bosnia_Herzegov_15_24
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Bosnia_Herzegov_25_44
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Bosnia_Herzegov_45_54
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Bosnia_Herzegov_55_64
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Bosnia_Herzegov_65_74
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Bosnia_Herzegov_75_84
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Bosnia_Herzegov_85ov
+    title: "PERSONS_Bosnia_and_Herzegovina_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Bosnia_Herzegov_Tot
+    title: "PERSONS_Bosnia_and_Herzegovina_Total"
+    description: "Total|PERSONS"
+  - name: P_Brazil_0_4
+    title: "PERSONS_Brazil_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Brazil_5_14
+    title: "PERSONS_Brazil_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Brazil_15_24
+    title: "PERSONS_Brazil_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Brazil_25_44
+    title: "PERSONS_Brazil_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Brazil_45_54
+    title: "PERSONS_Brazil_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Brazil_55_64
+    title: "PERSONS_Brazil_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Brazil_65_74
+    title: "PERSONS_Brazil_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Brazil_75_84
+    title: "PERSONS_Brazil_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Brazil_85ov
+    title: "PERSONS_Brazil_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Brazil_Tot
+    title: "PERSONS_Brazil_Total"
+    description: "Total|PERSONS"
+  - name: P_Cambodia_0_4
+    title: "PERSONS_Cambodia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Cambodia_5_14
+    title: "PERSONS_Cambodia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Cambodia_15_24
+    title: "PERSONS_Cambodia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Cambodia_25_44
+    title: "PERSONS_Cambodia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Cambodia_45_54
+    title: "PERSONS_Cambodia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Cambodia_55_64
+    title: "PERSONS_Cambodia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Cambodia_65_74
+    title: "PERSONS_Cambodia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Cambodia_75_84
+    title: "PERSONS_Cambodia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Cambodia_85ov
+    title: "PERSONS_Cambodia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Cambodia_Tot
+    title: "PERSONS_Cambodia_Total"
+    description: "Total|PERSONS"
+  - name: P_Canada_0_4
+    title: "PERSONS_Canada_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Canada_5_14
+    title: "PERSONS_Canada_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Canada_15_24
+    title: "PERSONS_Canada_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Canada_25_44
+    title: "PERSONS_Canada_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Canada_45_54
+    title: "PERSONS_Canada_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Canada_55_64
+    title: "PERSONS_Canada_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Canada_65_74
+    title: "PERSONS_Canada_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Canada_75_84
+    title: "PERSONS_Canada_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Canada_85ov
+    title: "PERSONS_Canada_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Canada_Tot
+    title: "PERSONS_Canada_Total"
+    description: "Total|PERSONS"
+  - name: P_Chile_0_4
+    title: "PERSONS_Chile_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Chile_5_14
+    title: "PERSONS_Chile_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Chile_15_24
+    title: "PERSONS_Chile_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Chile_25_44
+    title: "PERSONS_Chile_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Chile_45_54
+    title: "PERSONS_Chile_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Chile_55_64
+    title: "PERSONS_Chile_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Chile_65_74
+    title: "PERSONS_Chile_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Chile_75_84
+    title: "PERSONS_Chile_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Chile_85ov
+    title: "PERSONS_Chile_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Chile_Tot
+    title: "PERSONS_Chile_Total"
+    description: "Total|PERSONS"
+  - name: P_China_0_4
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_China_5_14
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_China_15_24
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_China_25_44
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_China_45_54
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_China_55_64
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_China_65_74
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_China_75_84
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_China_85ov
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_China_Tot
+    title: "PERSONS_China_excludes_SARs_and_Taiwan_Total"
+    description: "Total|PERSONS"
+  - name: P_Croatia_0_4
+    title: "PERSONS_Croatia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Croatia_5_14
+    title: "PERSONS_Croatia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Croatia_15_24
+    title: "PERSONS_Croatia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Croatia_25_44
+    title: "PERSONS_Croatia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Croatia_45_54
+    title: "PERSONS_Croatia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Croatia_55_64
+    title: "PERSONS_Croatia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Croatia_65_74
+    title: "PERSONS_Croatia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Croatia_75_84
+    title: "PERSONS_Croatia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Croatia_85ov
+    title: "PERSONS_Croatia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Croatia_Tot
+    title: "PERSONS_Croatia_Total"
+    description: "Total|PERSONS"
+  - name: P_Egypt_0_4
+    title: "PERSONS_Egypt_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Egypt_5_14
+    title: "PERSONS_Egypt_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Egypt_15_24
+    title: "PERSONS_Egypt_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Egypt_25_44
+    title: "PERSONS_Egypt_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Egypt_45_54
+    title: "PERSONS_Egypt_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Egypt_55_64
+    title: "PERSONS_Egypt_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Egypt_65_74
+    title: "PERSONS_Egypt_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Egypt_75_84
+    title: "PERSONS_Egypt_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Egypt_85ov
+    title: "PERSONS_Egypt_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Egypt_Tot
+    title: "PERSONS_Egypt_Total"
+    description: "Total|PERSONS"
+  - name: P_England_0_4
+    title: "PERSONS_England_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_England_5_14
+    title: "PERSONS_England_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_England_15_24
+    title: "PERSONS_England_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_England_25_44
+    title: "PERSONS_England_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_England_45_54
+    title: "PERSONS_England_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_England_55_64
+    title: "PERSONS_England_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_England_65_74
+    title: "PERSONS_England_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_England_75_84
+    title: "PERSONS_England_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_England_85ov
+    title: "PERSONS_England_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_England_Tot
+    title: "PERSONS_England_Total"
+    description: "Total|PERSONS"
+  - name: P_Fiji_0_4
+    title: "PERSONS_Fiji_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Fiji_5_14
+    title: "PERSONS_Fiji_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Fiji_15_24
+    title: "PERSONS_Fiji_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Fiji_25_44
+    title: "PERSONS_Fiji_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Fiji_45_54
+    title: "PERSONS_Fiji_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Fiji_55_64
+    title: "PERSONS_Fiji_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Fiji_65_74
+    title: "PERSONS_Fiji_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Fiji_75_84
+    title: "PERSONS_Fiji_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Fiji_85ov
+    title: "PERSONS_Fiji_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Fiji_Tot
+    title: "PERSONS_Fiji_Total"
+    description: "Total|PERSONS"
+  - name: P_France_0_4
+    title: "PERSONS_France_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_France_5_14
+    title: "PERSONS_France_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_France_15_24
+    title: "PERSONS_France_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_France_25_44
+    title: "PERSONS_France_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_France_45_54
+    title: "PERSONS_France_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_France_55_64
+    title: "PERSONS_France_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_France_65_74
+    title: "PERSONS_France_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_France_75_84
+    title: "PERSONS_France_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_France_85ov
+    title: "PERSONS_France_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_France_Tot
+    title: "PERSONS_France_Total"
+    description: "Total|PERSONS"
+  - name: P_Germany_0_4
+    title: "PERSONS_Germany_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Germany_5_14
+    title: "PERSONS_Germany_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Germany_15_24
+    title: "PERSONS_Germany_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Germany_25_44
+    title: "PERSONS_Germany_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Germany_45_54
+    title: "PERSONS_Germany_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Germany_55_64
+    title: "PERSONS_Germany_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Germany_65_74
+    title: "PERSONS_Germany_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Germany_75_84
+    title: "PERSONS_Germany_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Germany_85ov
+    title: "PERSONS_Germany_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Germany_Tot
+    title: "PERSONS_Germany_Total"
+    description: "Total|PERSONS"
+  - name: P_Greece_0_4
+    title: "PERSONS_Greece_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Greece_5_14
+    title: "PERSONS_Greece_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Greece_15_24
+    title: "PERSONS_Greece_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Greece_25_44
+    title: "PERSONS_Greece_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Greece_45_54
+    title: "PERSONS_Greece_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Greece_55_64
+    title: "PERSONS_Greece_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Greece_65_74
+    title: "PERSONS_Greece_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Greece_75_84
+    title: "PERSONS_Greece_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Greece_85ov
+    title: "PERSONS_Greece_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Greece_Tot
+    title: "PERSONS_Greece_Total"
+    description: "Total|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_0_4
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_5_14
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_15_24
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_25_44
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_45_54
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_55_64
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_65_74
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_75_84
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_85ov
+    title: "PERSONS_Hong_Kong_SAR_of_China_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Hong_Kong_SAR_Ch_Tot
+    title: "PERSONS_Hong_Kong_SAR_of_China_Total"
+    description: "Total|PERSONS"
+  - name: P_India_0_4
+    title: "PERSONS_India_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_India_5_14
+    title: "PERSONS_India_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_India_15_24
+    title: "PERSONS_India_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_India_25_44
+    title: "PERSONS_India_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_India_45_54
+    title: "PERSONS_India_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_India_55_64
+    title: "PERSONS_India_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_India_65_74
+    title: "PERSONS_India_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_India_75_84
+    title: "PERSONS_India_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_India_85ov
+    title: "PERSONS_India_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_India_Tot
+    title: "PERSONS_India_Total"
+    description: "Total|PERSONS"
+  - name: P_Indonesia_0_4
+    title: "PERSONS_Indonesia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Indonesia_5_14
+    title: "PERSONS_Indonesia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Indonesia_15_24
+    title: "PERSONS_Indonesia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Indonesia_25_44
+    title: "PERSONS_Indonesia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Indonesia_45_54
+    title: "PERSONS_Indonesia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Indonesia_55_64
+    title: "PERSONS_Indonesia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Indonesia_65_74
+    title: "PERSONS_Indonesia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Indonesia_75_84
+    title: "PERSONS_Indonesia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Indonesia_85ov
+    title: "PERSONS_Indonesia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Indonesia_Tot
+    title: "PERSONS_Indonesia_Total"
+    description: "Total|PERSONS"
+  - name: P_Iran_0_4
+    title: "PERSONS_Iran_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Iran_5_14
+    title: "PERSONS_Iran_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Iran_15_24
+    title: "PERSONS_Iran_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Iran_25_44
+    title: "PERSONS_Iran_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Iran_45_54
+    title: "PERSONS_Iran_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Iran_55_64
+    title: "PERSONS_Iran_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Iran_65_74
+    title: "PERSONS_Iran_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Iran_75_84
+    title: "PERSONS_Iran_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Iran_85ov
+    title: "PERSONS_Iran_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Iran_Tot
+    title: "PERSONS_Iran_Total"
+    description: "Total|PERSONS"
+  - name: P_Iraq_0_4
+    title: "PERSONS_Iraq_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Iraq_5_14
+    title: "PERSONS_Iraq_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Iraq_15_24
+    title: "PERSONS_Iraq_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Iraq_25_44
+    title: "PERSONS_Iraq_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Iraq_45_54
+    title: "PERSONS_Iraq_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Iraq_55_64
+    title: "PERSONS_Iraq_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Iraq_65_74
+    title: "PERSONS_Iraq_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Iraq_75_84
+    title: "PERSONS_Iraq_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Iraq_85ov
+    title: "PERSONS_Iraq_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Iraq_Tot
+    title: "PERSONS_Iraq_Total"
+    description: "Total|PERSONS"
+  - name: P_Ireland_0_4
+    title: "PERSONS_Ireland_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Ireland_5_14
+    title: "PERSONS_Ireland_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Ireland_15_24
+    title: "PERSONS_Ireland_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Ireland_25_44
+    title: "PERSONS_Ireland_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Ireland_45_54
+    title: "PERSONS_Ireland_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Ireland_55_64
+    title: "PERSONS_Ireland_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Ireland_65_74
+    title: "PERSONS_Ireland_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Ireland_75_84
+    title: "PERSONS_Ireland_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Ireland_85ov
+    title: "PERSONS_Ireland_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Ireland_Tot
+    title: "PERSONS_Ireland_Total"
+    description: "Total|PERSONS"
+  - name: P_Italy_0_4
+    title: "PERSONS_Italy_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Italy_5_14
+    title: "PERSONS_Italy_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Italy_15_24
+    title: "PERSONS_Italy_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Italy_25_44
+    title: "PERSONS_Italy_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Italy_45_54
+    title: "PERSONS_Italy_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Italy_55_64
+    title: "PERSONS_Italy_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Italy_65_74
+    title: "PERSONS_Italy_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Italy_75_84
+    title: "PERSONS_Italy_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Italy_85ov
+    title: "PERSONS_Italy_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Italy_Tot
+    title: "PERSONS_Italy_Total"
+    description: "Total|PERSONS"
+  - name: P_Japan_0_4
+    title: "PERSONS_Japan_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Japan_5_14
+    title: "PERSONS_Japan_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Japan_15_24
+    title: "PERSONS_Japan_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Japan_25_44
+    title: "PERSONS_Japan_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Japan_45_54
+    title: "PERSONS_Japan_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Japan_55_64
+    title: "PERSONS_Japan_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Japan_65_74
+    title: "PERSONS_Japan_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Japan_75_84
+    title: "PERSONS_Japan_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Japan_85ov
+    title: "PERSONS_Japan_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Japan_Tot
+    title: "PERSONS_Japan_Total"
+    description: "Total|PERSONS"
+  - name: P_Korea_South_0_4
+    title: "PERSONS_Korea_Republic_of_South_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Korea_South_5_14
+    title: "PERSONS_Korea_Republic_of_South_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Korea_South_15_24
+    title: "PERSONS_Korea_Republic_of_South_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Korea_South_25_44
+    title: "PERSONS_Korea_Republic_of_South_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Korea_South_45_54
+    title: "PERSONS_Korea_Republic_of_South_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Korea_South_55_64
+    title: "PERSONS_Korea_Republic_of_South_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Korea_South_65_74
+    title: "PERSONS_Korea_Republic_of_South_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Korea_South_75_84
+    title: "PERSONS_Korea_Republic_of_South_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Korea_South_85ov
+    title: "PERSONS_Korea_Republic_of_South_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Korea_South_Tot
+    title: "PERSONS_Korea_Republic_of_South_Total"
+    description: "Total|PERSONS"
+  - name: P_Lebanon_0_4
+    title: "PERSONS_Lebanon_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Lebanon_5_14
+    title: "PERSONS_Lebanon_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Lebanon_15_24
+    title: "PERSONS_Lebanon_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Lebanon_25_44
+    title: "PERSONS_Lebanon_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Lebanon_45_54
+    title: "PERSONS_Lebanon_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Lebanon_55_64
+    title: "PERSONS_Lebanon_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Lebanon_65_74
+    title: "PERSONS_Lebanon_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Lebanon_75_84
+    title: "PERSONS_Lebanon_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Lebanon_85ov
+    title: "PERSONS_Lebanon_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Lebanon_Tot
+    title: "PERSONS_Lebanon_Total"
+    description: "Total|PERSONS"
+  - name: P_Malaysia_0_4
+    title: "PERSONS_Malaysia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Malaysia_5_14
+    title: "PERSONS_Malaysia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Malaysia_15_24
+    title: "PERSONS_Malaysia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Malaysia_25_44
+    title: "PERSONS_Malaysia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Malaysia_45_54
+    title: "PERSONS_Malaysia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Malaysia_55_64
+    title: "PERSONS_Malaysia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Malaysia_65_74
+    title: "PERSONS_Malaysia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Malaysia_75_84
+    title: "PERSONS_Malaysia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Malaysia_85ov
+    title: "PERSONS_Malaysia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Malaysia_Tot
+    title: "PERSONS_Malaysia_Total"
+    description: "Total|PERSONS"
+  - name: P_Malta_0_4
+    title: "PERSONS_Malta_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Malta_5_14
+    title: "PERSONS_Malta_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Malta_15_24
+    title: "PERSONS_Malta_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Malta_25_44
+    title: "PERSONS_Malta_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Malta_45_54
+    title: "PERSONS_Malta_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Malta_55_64
+    title: "PERSONS_Malta_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Malta_65_74
+    title: "PERSONS_Malta_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Malta_75_84
+    title: "PERSONS_Malta_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Malta_85ov
+    title: "PERSONS_Malta_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Malta_Tot
+    title: "PERSONS_Malta_Total"
+    description: "Total|PERSONS"
+  - name: P_Mauritius_0_4
+    title: "PERSONS_Mauritius_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Mauritius_5_14
+    title: "PERSONS_Mauritius_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Mauritius_15_24
+    title: "PERSONS_Mauritius_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Mauritius_25_44
+    title: "PERSONS_Mauritius_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Mauritius_45_54
+    title: "PERSONS_Mauritius_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Mauritius_55_64
+    title: "PERSONS_Mauritius_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Mauritius_65_74
+    title: "PERSONS_Mauritius_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Mauritius_75_84
+    title: "PERSONS_Mauritius_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Mauritius_85ov
+    title: "PERSONS_Mauritius_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Mauritius_Tot
+    title: "PERSONS_Mauritius_Total"
+    description: "Total|PERSONS"
+  - name: P_Myanmar_0_4
+    title: "PERSONS_Myanmar_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Myanmar_5_14
+    title: "PERSONS_Myanmar_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Myanmar_15_24
+    title: "PERSONS_Myanmar_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Myanmar_25_44
+    title: "PERSONS_Myanmar_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Myanmar_45_54
+    title: "PERSONS_Myanmar_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Myanmar_55_64
+    title: "PERSONS_Myanmar_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Myanmar_65_74
+    title: "PERSONS_Myanmar_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Myanmar_75_84
+    title: "PERSONS_Myanmar_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Myanmar_85ov
+    title: "PERSONS_Myanmar_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Myanmar_Tot
+    title: "PERSONS_Myanmar_Total"
+    description: "Total|PERSONS"
+  - name: P_Nepal_0_4
+    title: "PERSONS_Nepal_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Nepal_5_14
+    title: "PERSONS_Nepal_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Nepal_15_24
+    title: "PERSONS_Nepal_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Nepal_25_44
+    title: "PERSONS_Nepal_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Nepal_45_54
+    title: "PERSONS_Nepal_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Nepal_55_64
+    title: "PERSONS_Nepal_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Nepal_65_74
+    title: "PERSONS_Nepal_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Nepal_75_84
+    title: "PERSONS_Nepal_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Nepal_85ov
+    title: "PERSONS_Nepal_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Nepal_Tot
+    title: "PERSONS_Nepal_Total"
+    description: "Total|PERSONS"
+  - name: P_Netherlands_0_4
+    title: "PERSONS_Netherlands_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Netherlands_5_14
+    title: "PERSONS_Netherlands_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Netherlands_15_24
+    title: "PERSONS_Netherlands_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Netherlands_25_44
+    title: "PERSONS_Netherlands_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Netherlands_45_54
+    title: "PERSONS_Netherlands_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Netherlands_55_64
+    title: "PERSONS_Netherlands_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Netherlands_65_74
+    title: "PERSONS_Netherlands_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Netherlands_75_84
+    title: "PERSONS_Netherlands_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Netherlands_85ov
+    title: "PERSONS_Netherlands_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Netherlands_Tot
+    title: "PERSONS_Netherlands_Total"
+    description: "Total|PERSONS"
+  - name: P_New_Zealand_0_4
+    title: "PERSONS_New_Zealand_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_New_Zealand_5_14
+    title: "PERSONS_New_Zealand_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_New_Zealand_15_24
+    title: "PERSONS_New_Zealand_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_New_Zealand_25_44
+    title: "PERSONS_New_Zealand_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_New_Zealand_45_54
+    title: "PERSONS_New_Zealand_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_New_Zealand_55_64
+    title: "PERSONS_New_Zealand_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_New_Zealand_65_74
+    title: "PERSONS_New_Zealand_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_New_Zealand_75_84
+    title: "PERSONS_New_Zealand_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_New_Zealand_85ov
+    title: "PERSONS_New_Zealand_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_New_Zealand_Tot
+    title: "PERSONS_New_Zealand_Total"
+    description: "Total|PERSONS"
+  - name: P_North_Macedonia_0_4
+    title: "PERSONS_North_Macedonia_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_North_Macedonia_5_14
+    title: "PERSONS_North_Macedonia_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_North_Macedonia_15_24
+    title: "PERSONS_North_Macedonia_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_North_Macedonia_25_44
+    title: "PERSONS_North_Macedonia_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_North_Macedonia_45_54
+    title: "PERSONS_North_Macedonia_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_North_Macedonia_55_64
+    title: "PERSONS_North_Macedonia_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_North_Macedonia_65_74
+    title: "PERSONS_North_Macedonia_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_North_Macedonia_75_84
+    title: "PERSONS_North_Macedonia_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_North_Macedonia_85ov
+    title: "PERSONS_North_Macedonia_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_North_Macedonia_Tot
+    title: "PERSONS_North_Macedonia_Total"
+    description: "Total|PERSONS"
+  - name: P_Pakistan_0_4
+    title: "PERSONS_Pakistan_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Pakistan_5_14
+    title: "PERSONS_Pakistan_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Pakistan_15_24
+    title: "PERSONS_Pakistan_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Pakistan_25_44
+    title: "PERSONS_Pakistan_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Pakistan_45_54
+    title: "PERSONS_Pakistan_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Pakistan_55_64
+    title: "PERSONS_Pakistan_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Pakistan_65_74
+    title: "PERSONS_Pakistan_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Pakistan_75_84
+    title: "PERSONS_Pakistan_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Pakistan_85ov
+    title: "PERSONS_Pakistan_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Pakistan_Tot
+    title: "PERSONS_Pakistan_Total"
+    description: "Total|PERSONS"
+  - name: P_PNG_0_4
+    title: "PERSONS_Papua_New_Guinea_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_PNG_5_14
+    title: "PERSONS_Papua_New_Guinea_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_PNG_15_24
+    title: "PERSONS_Papua_New_Guinea_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_PNG_25_44
+    title: "PERSONS_Papua_New_Guinea_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_PNG_45_54
+    title: "PERSONS_Papua_New_Guinea_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_PNG_55_64
+    title: "PERSONS_Papua_New_Guinea_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_PNG_65_74
+    title: "PERSONS_Papua_New_Guinea_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_PNG_75_84
+    title: "PERSONS_Papua_New_Guinea_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_PNG_85ov
+    title: "PERSONS_Papua_New_Guinea_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_PNG_Tot
+    title: "PERSONS_Papua_New_Guinea_Total"
+    description: "Total|PERSONS"
+  - name: P_Philippines_0_4
+    title: "PERSONS_Philippines_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Philippines_5_14
+    title: "PERSONS_Philippines_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Philippines_15_24
+    title: "PERSONS_Philippines_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Philippines_25_44
+    title: "PERSONS_Philippines_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Philippines_45_54
+    title: "PERSONS_Philippines_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Philippines_55_64
+    title: "PERSONS_Philippines_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Philippines_65_74
+    title: "PERSONS_Philippines_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Philippines_75_84
+    title: "PERSONS_Philippines_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Philippines_85ov
+    title: "PERSONS_Philippines_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Philippines_Tot
+    title: "PERSONS_Philippines_Total"
+    description: "Total|PERSONS"
+  - name: P_Poland_0_4
+    title: "PERSONS_Poland_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Poland_5_14
+    title: "PERSONS_Poland_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Poland_15_24
+    title: "PERSONS_Poland_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Poland_25_44
+    title: "PERSONS_Poland_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Poland_45_54
+    title: "PERSONS_Poland_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Poland_55_64
+    title: "PERSONS_Poland_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Poland_65_74
+    title: "PERSONS_Poland_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Poland_75_84
+    title: "PERSONS_Poland_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Poland_85ov
+    title: "PERSONS_Poland_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Poland_Tot
+    title: "PERSONS_Poland_Total"
+    description: "Total|PERSONS"
+  - name: P_Samoa_0_4
+    title: "PERSONS_Samoa_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Samoa_5_14
+    title: "PERSONS_Samoa_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Samoa_15_24
+    title: "PERSONS_Samoa_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Samoa_25_44
+    title: "PERSONS_Samoa_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Samoa_45_54
+    title: "PERSONS_Samoa_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Samoa_55_64
+    title: "PERSONS_Samoa_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Samoa_65_74
+    title: "PERSONS_Samoa_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Samoa_75_84
+    title: "PERSONS_Samoa_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Samoa_85ov
+    title: "PERSONS_Samoa_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Samoa_Tot
+    title: "PERSONS_Samoa_Total"
+    description: "Total|PERSONS"
+  - name: P_Scotland_0_4
+    title: "PERSONS_Scotland_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Scotland_5_14
+    title: "PERSONS_Scotland_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Scotland_15_24
+    title: "PERSONS_Scotland_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Scotland_25_44
+    title: "PERSONS_Scotland_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Scotland_45_54
+    title: "PERSONS_Scotland_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Scotland_55_64
+    title: "PERSONS_Scotland_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Scotland_65_74
+    title: "PERSONS_Scotland_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Scotland_75_84
+    title: "PERSONS_Scotland_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Scotland_85ov
+    title: "PERSONS_Scotland_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Scotland_Tot
+    title: "PERSONS_Scotland_Total"
+    description: "Total|PERSONS"
+  - name: P_Singapore_0_4
+    title: "PERSONS_Singapore_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Singapore_5_14
+    title: "PERSONS_Singapore_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Singapore_15_24
+    title: "PERSONS_Singapore_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Singapore_25_44
+    title: "PERSONS_Singapore_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Singapore_45_54
+    title: "PERSONS_Singapore_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Singapore_55_64
+    title: "PERSONS_Singapore_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Singapore_65_74
+    title: "PERSONS_Singapore_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Singapore_75_84
+    title: "PERSONS_Singapore_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Singapore_85ov
+    title: "PERSONS_Singapore_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Singapore_Tot
+    title: "PERSONS_Singapore_Total"
+    description: "Total|PERSONS"
+  - name: P_South_Africa_0_4
+    title: "PERSONS_South_Africa_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_South_Africa_5_14
+    title: "PERSONS_South_Africa_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_South_Africa_15_24
+    title: "PERSONS_South_Africa_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_South_Africa_25_44
+    title: "PERSONS_South_Africa_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_South_Africa_45_54
+    title: "PERSONS_South_Africa_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_South_Africa_55_64
+    title: "PERSONS_South_Africa_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_South_Africa_65_74
+    title: "PERSONS_South_Africa_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_South_Africa_75_84
+    title: "PERSONS_South_Africa_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_South_Africa_85ov
+    title: "PERSONS_South_Africa_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_South_Africa_Tot
+    title: "PERSONS_South_Africa_Total"
+    description: "Total|PERSONS"
+  - name: P_Sri_Lanka_0_4
+    title: "PERSONS_Sri_Lanka_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Sri_Lanka_5_14
+    title: "PERSONS_Sri_Lanka_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Sri_Lanka_15_24
+    title: "PERSONS_Sri_Lanka_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Sri_Lanka_25_44
+    title: "PERSONS_Sri_Lanka_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Sri_Lanka_45_54
+    title: "PERSONS_Sri_Lanka_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Sri_Lanka_55_64
+    title: "PERSONS_Sri_Lanka_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Sri_Lanka_65_74
+    title: "PERSONS_Sri_Lanka_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Sri_Lanka_75_84
+    title: "PERSONS_Sri_Lanka_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Sri_Lanka_85ov
+    title: "PERSONS_Sri_Lanka_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Sri_Lanka_Tot
+    title: "PERSONS_Sri_Lanka_Total"
+    description: "Total|PERSONS"
+  - name: P_Taiwan_0_4
+    title: "PERSONS_Taiwan_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Taiwan_5_14
+    title: "PERSONS_Taiwan_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Taiwan_15_24
+    title: "PERSONS_Taiwan_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Taiwan_25_44
+    title: "PERSONS_Taiwan_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Taiwan_45_54
+    title: "PERSONS_Taiwan_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Taiwan_55_64
+    title: "PERSONS_Taiwan_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Taiwan_65_74
+    title: "PERSONS_Taiwan_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Taiwan_75_84
+    title: "PERSONS_Taiwan_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Taiwan_85ov
+    title: "PERSONS_Taiwan_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Taiwan_Tot
+    title: "PERSONS_Taiwan_Total"
+    description: "Total|PERSONS"
+  - name: P_Thailand_0_4
+    title: "PERSONS_Thailand_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Thailand_5_14
+    title: "PERSONS_Thailand_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Thailand_15_24
+    title: "PERSONS_Thailand_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Thailand_25_44
+    title: "PERSONS_Thailand_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Thailand_45_54
+    title: "PERSONS_Thailand_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Thailand_55_64
+    title: "PERSONS_Thailand_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Thailand_65_74
+    title: "PERSONS_Thailand_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Thailand_75_84
+    title: "PERSONS_Thailand_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Thailand_85ov
+    title: "PERSONS_Thailand_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Thailand_Tot
+    title: "PERSONS_Thailand_Total"
+    description: "Total|PERSONS"
+  - name: P_Turkey_0_4
+    title: "PERSONS_Turkey_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Turkey_5_14
+    title: "PERSONS_Turkey_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Turkey_15_24
+    title: "PERSONS_Turkey_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Turkey_25_44
+    title: "PERSONS_Turkey_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Turkey_45_54
+    title: "PERSONS_Turkey_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Turkey_55_64
+    title: "PERSONS_Turkey_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Turkey_65_74
+    title: "PERSONS_Turkey_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Turkey_75_84
+    title: "PERSONS_Turkey_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Turkey_85ov
+    title: "PERSONS_Turkey_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Turkey_Tot
+    title: "PERSONS_Turkey_Total"
+    description: "Total|PERSONS"
+  - name: P_USA_0_4
+    title: "PERSONS_United_States_of_America_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_USA_5_14
+    title: "PERSONS_United_States_of_America_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_USA_15_24
+    title: "PERSONS_United_States_of_America_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_USA_25_44
+    title: "PERSONS_United_States_of_America_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_USA_45_54
+    title: "PERSONS_United_States_of_America_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_USA_55_64
+    title: "PERSONS_United_States_of_America_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_USA_65_74
+    title: "PERSONS_United_States_of_America_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_USA_75_84
+    title: "PERSONS_United_States_of_America_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_USA_85ov
+    title: "PERSONS_United_States_of_America_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_USA_Tot
+    title: "PERSONS_United_States_of_America_Total"
+    description: "Total|PERSONS"
+  - name: P_Vietnam_0_4
+    title: "PERSONS_Vietnam_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Vietnam_5_14
+    title: "PERSONS_Vietnam_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Vietnam_15_24
+    title: "PERSONS_Vietnam_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Vietnam_25_44
+    title: "PERSONS_Vietnam_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Vietnam_45_54
+    title: "PERSONS_Vietnam_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Vietnam_55_64
+    title: "PERSONS_Vietnam_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Vietnam_65_74
+    title: "PERSONS_Vietnam_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Vietnam_75_84
+    title: "PERSONS_Vietnam_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Vietnam_85ov
+    title: "PERSONS_Vietnam_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Vietnam_Tot
+    title: "PERSONS_Vietnam_Total"
+    description: "Total|PERSONS"
+  - name: P_Wales_0_4
+    title: "PERSONS_Wales_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Wales_5_14
+    title: "PERSONS_Wales_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Wales_15_24
+    title: "PERSONS_Wales_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Wales_25_44
+    title: "PERSONS_Wales_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Wales_45_54
+    title: "PERSONS_Wales_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Wales_55_64
+    title: "PERSONS_Wales_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Wales_65_74
+    title: "PERSONS_Wales_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Wales_75_84
+    title: "PERSONS_Wales_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Wales_85ov
+    title: "PERSONS_Wales_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Wales_Tot
+    title: "PERSONS_Wales_Total"
+    description: "Total|PERSONS"
+  - name: P_Zimbabwe_0_4
+    title: "PERSONS_Zimbabwe_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Zimbabwe_5_14
+    title: "PERSONS_Zimbabwe_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Zimbabwe_15_24
+    title: "PERSONS_Zimbabwe_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Zimbabwe_25_44
+    title: "PERSONS_Zimbabwe_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Zimbabwe_45_54
+    title: "PERSONS_Zimbabwe_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Zimbabwe_55_64
+    title: "PERSONS_Zimbabwe_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Zimbabwe_65_74
+    title: "PERSONS_Zimbabwe_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Zimbabwe_75_84
+    title: "PERSONS_Zimbabwe_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Zimbabwe_85ov
+    title: "PERSONS_Zimbabwe_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Zimbabwe_Tot
+    title: "PERSONS_Zimbabwe_Total"
+    description: "Total|PERSONS"
+  - name: P_Elsewhere_0_4
+    title: "PERSONS_Born_elsewhere_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Elsewhere_5_14
+    title: "PERSONS_Born_elsewhere_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Elsewhere_15_24
+    title: "PERSONS_Born_elsewhere_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Elsewhere_25_44
+    title: "PERSONS_Born_elsewhere_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Elsewhere_45_54
+    title: "PERSONS_Born_elsewhere_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Elsewhere_55_64
+    title: "PERSONS_Born_elsewhere_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Elsewhere_65_74
+    title: "PERSONS_Born_elsewhere_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Elsewhere_75_84
+    title: "PERSONS_Born_elsewhere_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Elsewhere_85ov
+    title: "PERSONS_Born_elsewhere_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Elsewhere_Tot
+    title: "PERSONS_Born_elsewhere_Total"
+    description: "Total|PERSONS"
+  - name: P_COB_NS_0_4
+    title: "PERSONS_Country_of_birth_not_stated_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_COB_NS_5_14
+    title: "PERSONS_Country_of_birth_not_stated_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_COB_NS_15_24
+    title: "PERSONS_Country_of_birth_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_COB_NS_25_44
+    title: "PERSONS_Country_of_birth_not_stated_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_COB_NS_45_54
+    title: "PERSONS_Country_of_birth_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_COB_NS_55_64
+    title: "PERSONS_Country_of_birth_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_COB_NS_65_74
+    title: "PERSONS_Country_of_birth_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_COB_NS_75_84
+    title: "PERSONS_Country_of_birth_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_COB_NS_85ov
+    title: "PERSONS_Country_of_birth_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_COB_NS_Tot
+    title: "PERSONS_Country_of_birth_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_0_4
+    title: "PERSONS_Total_Age_0_4_years"
+    description: "Age: 0-4 years|PERSONS"
+  - name: P_Tot_5_14
+    title: "PERSONS_Total_Age_5_14_years"
+    description: "Age: 5-14 years|PERSONS"
+  - name: P_Tot_15_24
+    title: "PERSONS_Total_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_25_44
+    title: "PERSONS_Total_Age_25_44_years"
+    description: "Age: 25-44 years|PERSONS"
+  - name: P_Tot_45_54
+    title: "PERSONS_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64
+    title: "PERSONS_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74
+    title: "PERSONS_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84
+    title: "PERSONS_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85ov
+    title: "PERSONS_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

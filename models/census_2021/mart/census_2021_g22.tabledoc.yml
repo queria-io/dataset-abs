@@ -1,0 +1,582 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G22 Australian Defence Force Service by Age by Sex"
+description: |-
+  G22 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_Current_ADF_Regular_15_24
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Current_ADF_Regular_25_34
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Current_ADF_Regular_35_44
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Current_ADF_Regular_45_54
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Current_ADF_Regular_55_64
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Current_ADF_Regular_65_74
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Current_ADF_Regular_75_84
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Current_ADF_Regular_85_ov
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Current_ADF_Regular_Tot
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_Current_ADF_Reserves_15_24
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Current_ADF_Reserves_25_34
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Current_ADF_Reserves_35_44
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Current_ADF_Reserves_45_54
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Current_ADF_Reserves_55_64
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Current_ADF_Reserves_65_74
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Current_ADF_Reserves_75_84
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Current_ADF_Reserves_85_ov
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Current_ADF_Reserves_Tot
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_Prev_ADF_Ncs_15_24
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Prev_ADF_Ncs_25_34
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Prev_ADF_Ncs_35_44
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Prev_ADF_Ncs_45_54
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Prev_ADF_Ncs_55_64
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Prev_ADF_Ncs_65_74
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Prev_ADF_Ncs_75_84
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Prev_ADF_Ncs_85_ov
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Prev_ADF_Ncs_Tot
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_Tot_ADF_ev_ser_15_24
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_ADF_ev_ser_25_34
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_ADF_ev_ser_35_44
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_ADF_ev_ser_45_54
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_ADF_ev_ser_55_64
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_ADF_ev_ser_65_74
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_ADF_ev_ser_75_84
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_ADF_ev_ser_85_ov
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Total_Australian_Defence_Force_ever_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_ADF_ev_ser_Tot
+    title: "MALES_Has_served_in_the_Australian_Defence_Force_Age_Total_Australian_Defence_Force_ever_served_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_never_served_15_24
+    title: "MALES_Has_never_served_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_never_served_25_34
+    title: "MALES_Has_never_served_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_never_served_35_44
+    title: "MALES_Has_never_served_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_never_served_45_54
+    title: "MALES_Has_never_served_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_never_served_55_64
+    title: "MALES_Has_never_served_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_never_served_65_74
+    title: "MALES_Has_never_served_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_never_served_75_84
+    title: "MALES_Has_never_served_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_never_served_85_ov
+    title: "MALES_Has_never_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_never_served_Tot
+    title: "MALES_Has_never_served_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_NS_15_24
+    title: "MALES_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_NS_25_34
+    title: "MALES_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_NS_35_44
+    title: "MALES_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_NS_45_54
+    title: "MALES_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_NS_55_64
+    title: "MALES_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_NS_65_74
+    title: "MALES_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_NS_75_84
+    title: "MALES_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_NS_85_ov
+    title: "MALES_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_NS_Tot
+    title: "MALES_Not_stated_Age_Total"
+    description: "Age: Total|MALES"
+  - name: M_Tot_15_24
+    title: "MALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_25_34
+    title: "MALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_35_44
+    title: "MALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_45_54
+    title: "MALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64
+    title: "MALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74
+    title: "MALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84
+    title: "MALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85_ov
+    title: "MALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Age_Total"
+    description: "Age: Total|MALES"
+  - name: F_Current_ADF_Regular_15_24
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Current_ADF_Regular_25_34
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Current_ADF_Regular_35_44
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Current_ADF_Regular_45_54
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Current_ADF_Regular_55_64
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Current_ADF_Regular_65_74
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Current_ADF_Regular_75_84
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Current_ADF_Regular_85_ov
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Current_ADF_Regular_Tot
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_Current_ADF_Reserves_15_24
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Current_ADF_Reserves_25_34
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Current_ADF_Reserves_35_44
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Current_ADF_Reserves_45_54
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Current_ADF_Reserves_55_64
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Current_ADF_Reserves_65_74
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Current_ADF_Reserves_75_84
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Current_ADF_Reserves_85_ov
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Current_ADF_Reserves_Tot
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_Prev_ADF_Ncs_15_24
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_25_34
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_35_44
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_45_54
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_55_64
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_65_74
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_75_84
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Prev_ADF_Ncs_85_ov
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Prev_ADF_Ncs_Tot
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_Tot_ADF_ev_ser_15_24
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_25_34
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_35_44
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_45_54
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_55_64
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_65_74
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_75_84
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_ADF_ev_ser_85_ov
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_ADF_ev_ser_Tot
+    title: "FEMALES_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_never_served_15_24
+    title: "FEMALES_Has_never_served_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_never_served_25_34
+    title: "FEMALES_Has_never_served_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_never_served_35_44
+    title: "FEMALES_Has_never_served_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_never_served_45_54
+    title: "FEMALES_Has_never_served_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_never_served_55_64
+    title: "FEMALES_Has_never_served_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_never_served_65_74
+    title: "FEMALES_Has_never_served_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_never_served_75_84
+    title: "FEMALES_Has_never_served_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_never_served_85_ov
+    title: "FEMALES_Has_never_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_never_served_Tot
+    title: "FEMALES_Has_never_served_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_NS_15_24
+    title: "FEMALES_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_NS_25_34
+    title: "FEMALES_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_NS_35_44
+    title: "FEMALES_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_NS_45_54
+    title: "FEMALES_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_NS_55_64
+    title: "FEMALES_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_NS_65_74
+    title: "FEMALES_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_NS_75_84
+    title: "FEMALES_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_NS_85_ov
+    title: "FEMALES_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_NS_Tot
+    title: "FEMALES_Not_stated_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: F_Tot_15_24
+    title: "FEMALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_25_34
+    title: "FEMALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_35_44
+    title: "FEMALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_45_54
+    title: "FEMALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64
+    title: "FEMALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74
+    title: "FEMALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84
+    title: "FEMALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85_ov
+    title: "FEMALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Age_Total"
+    description: "Age: Total|FEMALES"
+  - name: P_Current_ADF_Regular_15_24
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Current_ADF_Regular_25_34
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Current_ADF_Regular_35_44
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Current_ADF_Regular_45_54
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Current_ADF_Regular_55_64
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Current_ADF_Regular_65_74
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Current_ADF_Regular_75_84
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Current_ADF_Regular_85_ov
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Current_ADF_Regular_Tot
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Regular_Service_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_Current_ADF_Reserves_15_24
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Current_ADF_Reserves_25_34
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Current_ADF_Reserves_35_44
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Current_ADF_Reserves_45_54
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Current_ADF_Reserves_55_64
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Current_ADF_Reserves_65_74
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Current_ADF_Reserves_75_84
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Current_ADF_Reserves_85_ov
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Current_ADF_Reserves_Tot
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Currently_serving_in_the_Australian_Defence_Force_Reserves_Service_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_Prev_ADF_Ncs_15_24
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_25_34
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_35_44
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_45_54
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_55_64
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_65_74
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_75_84
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Prev_ADF_Ncs_85_ov
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_and_not_currently_serving_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Prev_ADF_Ncs_Tot
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Previously_served_in_the_Australian_Defence_Force_not_currently_serving_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_Tot_ADF_ev_ser_15_24
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_25_34
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_35_44
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_45_54
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_55_64
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_65_74
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_75_84
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_ADF_ev_ser_85_ov
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_ADF_ev_ser_Tot
+    title: "PERSONS_Has_served_in_the_Australian_Defence_Total_ever_served_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_never_served_15_24
+    title: "PERSONS_Has_never_served_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_never_served_25_34
+    title: "PERSONS_Has_never_served_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_never_served_35_44
+    title: "PERSONS_Has_never_served_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_never_served_45_54
+    title: "PERSONS_Has_never_served_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_never_served_55_64
+    title: "PERSONS_Has_never_served_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_never_served_65_74
+    title: "PERSONS_Has_never_served_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_never_served_75_84
+    title: "PERSONS_Has_never_served_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_never_served_85_ov
+    title: "PERSONS_Has_never_served_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_never_served_Tot
+    title: "PERSONS_Has_never_served_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_NS_15_24
+    title: "PERSONS_Not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_NS_25_34
+    title: "PERSONS_Not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_NS_35_44
+    title: "PERSONS_Not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_NS_45_54
+    title: "PERSONS_Not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_NS_55_64
+    title: "PERSONS_Not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_NS_65_74
+    title: "PERSONS_Not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_NS_75_84
+    title: "PERSONS_Not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_NS_85_ov
+    title: "PERSONS_Not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_NS_Tot
+    title: "PERSONS_Not_stated_Age_Total"
+    description: "Age: Total|PERSONS"
+  - name: P_Tot_15_24
+    title: "PERSONS_Total_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_25_34
+    title: "PERSONS_Total_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_35_44
+    title: "PERSONS_Total_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_45_54
+    title: "PERSONS_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64
+    title: "PERSONS_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74
+    title: "PERSONS_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84
+    title: "PERSONS_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85_ov
+    title: "PERSONS_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Age_Total"
+    description: "Age: Total|PERSONS"

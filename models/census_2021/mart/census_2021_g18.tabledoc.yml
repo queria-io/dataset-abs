@@ -1,0 +1,447 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G18 Core Activity Need for Assistance by Age by Sex"
+description: |-
+  G18 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_0_4_yrs_Need_for_assistance
+    title: "MALES_0_4_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_0_4_No_need_for_assistance
+    title: "MALES_0_4_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_0_4_Need_for_assistance_ns
+    title: "MALES_0_4_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_0_4_yrs_Tot
+    title: "MALES_0_4_years_Total"
+    description: "Total|MALES"
+  - name: M_5_14_Need_for_assistance
+    title: "MALES_5_14_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_5_14_No_need_for_assistance
+    title: "MALES_5_14_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_5_14_Need_for_assistance_ns
+    title: "MALES_5_14_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_5_14_yrs_Tot
+    title: "MALES_5_14_years_Total"
+    description: "Total|MALES"
+  - name: M_15_19_Need_for_assistance
+    title: "MALES_15_19_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_15_19_No_need_for_assistnce
+    title: "MALES_15_19_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_15_19_Need_for_assistnce_ns
+    title: "MALES_15_19_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_15_19_yrs_Tot
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_Need_for_assistance
+    title: "MALES_20_24_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_20_24_No_need_for_assistnce
+    title: "MALES_20_24_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_20_24_Need_for_assistnce_ns
+    title: "MALES_20_24_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_20_24_yrs_Tot
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_Need_for_assistance
+    title: "MALES_25_34_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_25_34_No_need_for_assistnce
+    title: "MALES_25_34_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_25_34_Need_for_assistnce_ns
+    title: "MALES_25_34_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_25_34_yrs_Tot
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_Need_for_assistance
+    title: "MALES_35_44_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_35_44_No_need_for_assistnce
+    title: "MALES_35_44_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_35_44_Need_for_assistnce_ns
+    title: "MALES_35_44_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_35_44_yrs_Tot
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_Need_for_assistance
+    title: "MALES_45_54_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_45_54_No_need_for_assistnce
+    title: "MALES_45_54_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_45_54_Need_for_assistnce_ns
+    title: "MALES_45_54_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_45_54_yrs_Tot
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_Need_for_assistance
+    title: "MALES_55_64_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_55_64_No_need_for_assistnce
+    title: "MALES_55_64_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_55_64_Need_for_assistnce_ns
+    title: "MALES_55_64_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_55_64_yrs_Tot
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_Need_for_assistance
+    title: "MALES_65_74_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_65_74_No_need_for_assistnce
+    title: "MALES_65_74_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_65_74_Need_for_assistnce_ns
+    title: "MALES_65_74_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_65_74_yrs_Tot
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_Need_for_assistance
+    title: "MALES_75_84_years_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_75_84_No_need_for_assistnce
+    title: "MALES_75_84_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_75_84_Need_for_assistnce_ns
+    title: "MALES_75_84_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_75_84_yrs_Tot
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85_over_Need_for_assistance
+    title: "MALES_85_years_and_over_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_85_ov_No_need_for_assistnce
+    title: "MALES_85_years_and_over_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_85_ov_Need_for_assistnce_ns
+    title: "MALES_85_years_and_over_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_85_yrs_over_Tot
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Need_for_assistance
+    title: "MALES_Total_Has_need_for_assistance"
+    description: "Need for assistance|MALES"
+  - name: M_Tot_No_need_for_assistance
+    title: "MALES_Total_Does_not_have_need_for_assistance"
+    description: "No need for assistance|MALES"
+  - name: M_Tot_Need_for_assistance_ns
+    title: "MALES_Total_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_0_4_yrs_Need_for_assistance
+    title: "FEMALES_0_4_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_0_4_No_need_for_assistance
+    title: "FEMALES_0_4_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_0_4_Need_for_assistance_ns
+    title: "FEMALES_0_4_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_0_4_yrs_Tot
+    title: "FEMALES_0_4_years_Total"
+    description: "Total|FEMALES"
+  - name: F_5_14_Need_for_assistance
+    title: "FEMALES_5_14_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_5_14_No_need_for_assistance
+    title: "FEMALES_5_14_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_5_14_Need_for_assistance_ns
+    title: "FEMALES_5_14_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_5_14_yrs_Tot
+    title: "FEMALES_5_14_years_Total"
+    description: "Total|FEMALES"
+  - name: F_15_19_Need_for_assistance
+    title: "FEMALES_15_19_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_15_19_No_need_for_assistnce
+    title: "FEMALES_15_19_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_15_19_Need_for_assistnce_ns
+    title: "FEMALES_15_19_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_15_19_yrs_Tot
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_Need_for_assistance
+    title: "FEMALES_20_24_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_20_24_No_need_for_assistnce
+    title: "FEMALES_20_24_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_20_24_Need_for_assistnce_ns
+    title: "FEMALES_20_24_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_20_24_yrs_Tot
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_Need_for_assistance
+    title: "FEMALES_25_34_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_25_34_No_need_for_assistnce
+    title: "FEMALES_25_34_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_25_34_Need_for_assistnce_ns
+    title: "FEMALES_25_34_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_25_34_yrs_Tot
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_Need_for_assistance
+    title: "FEMALES_35_44_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_35_44_No_need_for_assistnce
+    title: "FEMALES_35_44_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_35_44_Need_for_assistnce_ns
+    title: "FEMALES_35_44_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_35_44_yrs_Tot
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_Need_for_assistance
+    title: "FEMALES_45_54_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_45_54_No_need_for_assistnce
+    title: "FEMALES_45_54_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_45_54_Need_for_assistnce_ns
+    title: "FEMALES_45_54_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_45_54_yrs_Tot
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_Need_for_assistance
+    title: "FEMALES_55_64_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_55_64_No_need_for_assistnce
+    title: "FEMALES_55_64_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_55_64_Need_for_assistnce_ns
+    title: "FEMALES_55_64_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_55_64_yrs_Tot
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_Need_for_assistance
+    title: "FEMALES_65_74_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_65_74_No_need_for_assistnce
+    title: "FEMALES_65_74_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_65_74_Need_for_assistnce_ns
+    title: "FEMALES_65_74_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_65_74_yrs_Tot
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_Need_for_assistance
+    title: "FEMALES_75_84_years_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_75_84_No_need_for_assistnce
+    title: "FEMALES_75_84_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_75_84_Need_for_assistnce_ns
+    title: "FEMALES_75_84_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_75_84_yrs_Tot
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85_over_Need_for_assistance
+    title: "FEMALES_85_years_and_over_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_85_ov_No_need_for_assistnce
+    title: "FEMALES_85_years_and_over_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_85_ov_Need_for_assistnce_ns
+    title: "FEMALES_85_years_and_over_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_85_yrs_over_Tot
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Need_for_assistance
+    title: "FEMALES_Total_Has_need_for_assistance"
+    description: "Need for assistance|FEMALES"
+  - name: F_Tot_No_need_for_assistance
+    title: "FEMALES_Total_Does_not_have_need_for_assistance"
+    description: "No need for assistance|FEMALES"
+  - name: F_Tot_Need_for_assistance_ns
+    title: "FEMALES_Total_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_0_4_yrs_Need_for_assistance
+    title: "PERSONS_0_4_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_0_4_No_need_for_assistance
+    title: "PERSONS_0_4_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_0_4_Need_for_assistance_ns
+    title: "PERSONS_0_4_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_0_4_yrs_Tot
+    title: "PERSONS_0_4_years_Total"
+    description: "Total|PERSONS"
+  - name: P_5_14_Need_for_assistance
+    title: "PERSONS_5_14_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_5_14_No_need_for_assistance
+    title: "PERSONS_5_14_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_5_14_Need_for_assistance_ns
+    title: "PERSONS_5_14_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_5_14_yrs_Tot
+    title: "PERSONS_5_14_years_Total"
+    description: "Total|PERSONS"
+  - name: P_15_19_Need_for_assistance
+    title: "PERSONS_15_19_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_15_19_No_need_for_assistnce
+    title: "PERSONS_15_19_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_15_19_Need_for_assistnce_ns
+    title: "PERSONS_15_19_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_15_19_yrs_Tot
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_Need_for_assistance
+    title: "PERSONS_20_24_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_20_24_No_need_for_assistnce
+    title: "PERSONS_20_24_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_20_24_Need_for_assistnce_ns
+    title: "PERSONS_20_24_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_20_24_yrs_Tot
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_Need_for_assistance
+    title: "PERSONS_25_34_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_25_34_No_need_for_assistnce
+    title: "PERSONS_25_34_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_25_34_Need_for_assistnce_ns
+    title: "PERSONS_25_34_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_25_34_yrs_Tot
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_Need_for_assistance
+    title: "PERSONS_35_44_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_35_44_No_need_for_assistnce
+    title: "PERSONS_35_44_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_35_44_Need_for_assistnce_ns
+    title: "PERSONS_35_44_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_35_44_yrs_Tot
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_Need_for_assistance
+    title: "PERSONS_45_54_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_45_54_No_need_for_assistnce
+    title: "PERSONS_45_54_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_45_54_Need_for_assistnce_ns
+    title: "PERSONS_45_54_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_45_54_yrs_Tot
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_Need_for_assistance
+    title: "PERSONS_55_64_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_55_64_No_need_for_assistnce
+    title: "PERSONS_55_64_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_55_64_Need_for_assistnce_ns
+    title: "PERSONS_55_64_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_55_64_yrs_Tot
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_Need_for_assistance
+    title: "PERSONS_65_74_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_65_74_No_need_for_assistnce
+    title: "PERSONS_65_74_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_65_74_Need_for_assistnce_ns
+    title: "PERSONS_65_74_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_65_74_yrs_Tot
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_Need_for_assistance
+    title: "PERSONS_75_84_years_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_75_84_No_need_for_assistnce
+    title: "PERSONS_75_84_years_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_75_84_Need_for_assistnce_ns
+    title: "PERSONS_75_84_years_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_75_84_yrs_Tot
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85_over_Need_for_assistance
+    title: "PERSONS_85_years_and_over_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_85_ov_No_need_for_assistnce
+    title: "PERSONS_85_years_and_over_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_85_ov_Need_for_assistnce_ns
+    title: "PERSONS_85_years_and_over_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_85_yrs_over_Tot
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Need_for_assistance
+    title: "PERSONS_Total_Has_need_for_assistance"
+    description: "Need for assistance|PERSONS"
+  - name: P_Tot_No_need_for_assistance
+    title: "PERSONS_Total_Does_not_have_need_for_assistance"
+    description: "No need for assistance|PERSONS"
+  - name: P_Tot_Need_for_assistance_ns
+    title: "PERSONS_Total_Need_for_assistance_not_stated"
+    description: "Need for assistance not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

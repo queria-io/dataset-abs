@@ -1,0 +1,375 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G06 Social Marital Status by Age by Sex"
+description: |-
+  G06 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19_yr_Marrd_reg_marrge
+    title: "MALES_15_19_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_15_19_yr_Married_de_facto
+    title: "MALES_15_19_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_15_19_yr_Not_married
+    title: "MALES_15_19_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_15_19_yr_Total
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_yr_Marrd_reg_marrge
+    title: "MALES_20_24_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_20_24_yr_Married_de_facto
+    title: "MALES_20_24_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_20_24_yr_Not_married
+    title: "MALES_20_24_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_20_24_yr_Total
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_yr_Marrd_reg_marrge
+    title: "MALES_25_34_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_25_34_yr_Married_de_facto
+    title: "MALES_25_34_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_25_34_yr_Not_married
+    title: "MALES_25_34_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_25_34_yr_Total
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_yr_Marrd_reg_marrge
+    title: "MALES_35_44_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_35_44_yr_Married_de_facto
+    title: "MALES_35_44_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_35_44_yr_Not_married
+    title: "MALES_35_44_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_35_44_yr_Total
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_yr_Marrd_reg_marrge
+    title: "MALES_45_54_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_45_54_yr_Married_de_facto
+    title: "MALES_45_54_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_45_54_yr_Not_married
+    title: "MALES_45_54_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_45_54_yr_Total
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_yr_Marrd_reg_marrge
+    title: "MALES_55_64_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_55_64_yr_Married_de_facto
+    title: "MALES_55_64_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_55_64_yr_Not_married
+    title: "MALES_55_64_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_55_64_yr_Total
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_yr_Marrd_reg_marrge
+    title: "MALES_65_74_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_65_74_yr_Married_de_facto
+    title: "MALES_65_74_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_65_74_yr_Not_married
+    title: "MALES_65_74_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_65_74_yr_Total
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_yr_Marrd_reg_marrge
+    title: "MALES_75_84_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_75_84_yr_Married_de_facto
+    title: "MALES_75_84_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_75_84_yr_Not_married
+    title: "MALES_75_84_years_Not_married"
+    description: "Not married|MALES"
+  - name: M_75_84_yr_Total
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85ov_Marrd_reg_marrge
+    title: "MALES_85_years_and_over_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_85ov_Married_de_facto
+    title: "MALES_85_years_and_over_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_85ov_Not_married
+    title: "MALES_85_years_and_over_Not_married"
+    description: "Not married|MALES"
+  - name: M_85ov_Total
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Marrd_reg_marrge
+    title: "MALES_Total_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|MALES"
+  - name: M_Tot_Married_de_facto
+    title: "MALES_Total_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|MALES"
+  - name: M_Tot_Not_married
+    title: "MALES_Total_Not_married"
+    description: "Not married|MALES"
+  - name: M_Tot_Total
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19_yr_Marrd_reg_marrge
+    title: "FEMALES_15_19_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_15_19_yr_Married_de_facto
+    title: "FEMALES_15_19_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_15_19_yr_Not_married
+    title: "FEMALES_15_19_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_15_19_yr_Total
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_yr_Marrd_reg_marrge
+    title: "FEMALES_20_24_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_20_24_yr_Married_de_facto
+    title: "FEMALES_20_24_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_20_24_yr_Not_married
+    title: "FEMALES_20_24_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_20_24_yr_Total
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_yr_Marrd_reg_marrge
+    title: "FEMALES_25_34_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_25_34_yr_Married_de_facto
+    title: "FEMALES_25_34_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_25_34_yr_Not_married
+    title: "FEMALES_25_34_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_25_34_yr_Total
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_yr_Marrd_reg_marrge
+    title: "FEMALES_35_44_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_35_44_yr_Married_de_facto
+    title: "FEMALES_35_44_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_35_44_yr_Not_married
+    title: "FEMALES_35_44_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_35_44_yr_Total
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_yr_Marrd_reg_marrge
+    title: "FEMALES_45_54_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_45_54_yr_Married_de_facto
+    title: "FEMALES_45_54_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_45_54_yr_Not_married
+    title: "FEMALES_45_54_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_45_54_yr_Total
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_yr_Marrd_reg_marrge
+    title: "FEMALES_55_64_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_55_64_yr_Married_de_facto
+    title: "FEMALES_55_64_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_55_64_yr_Not_married
+    title: "FEMALES_55_64_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_55_64_yr_Total
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_yr_Marrd_reg_marrge
+    title: "FEMALES_65_74_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_65_74_yr_Married_de_facto
+    title: "FEMALES_65_74_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_65_74_yr_Not_married
+    title: "FEMALES_65_74_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_65_74_yr_Total
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_yr_Marrd_reg_marrge
+    title: "FEMALES_75_84_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_75_84_yr_Married_de_facto
+    title: "FEMALES_75_84_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_75_84_yr_Not_married
+    title: "FEMALES_75_84_years_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_75_84_yr_Total
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85ov_Marrd_reg_marrge
+    title: "FEMALES_85_years_and_over_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_85ov_Married_de_facto
+    title: "FEMALES_85_years_and_over_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_85ov_Not_married
+    title: "FEMALES_85_years_and_over_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_85ov_Total
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Marrd_reg_marrge
+    title: "FEMALES_Total_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|FEMALES"
+  - name: F_Tot_Married_de_facto
+    title: "FEMALES_Total_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|FEMALES"
+  - name: F_Tot_Not_married
+    title: "FEMALES_Total_Not_married"
+    description: "Not married|FEMALES"
+  - name: F_Tot_Total
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19_yr_Marrd_reg_marrge
+    title: "PERSONS_15_19_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_15_19_yr_Married_de_facto
+    title: "PERSONS_15_19_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_15_19_yr_Not_married
+    title: "PERSONS_15_19_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_15_19_yr_Total
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_yr_Marrd_reg_marrge
+    title: "PERSONS_20_24_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_20_24_yr_Married_de_facto
+    title: "PERSONS_20_24_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_20_24_yr_Not_married
+    title: "PERSONS_20_24_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_20_24_yr_Total
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_yr_Marrd_reg_marrge
+    title: "PERSONS_25_34_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_25_34_yr_Married_de_facto
+    title: "PERSONS_25_34_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_25_34_yr_Not_married
+    title: "PERSONS_25_34_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_25_34_yr_Total
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_yr_Marrd_reg_marrge
+    title: "PERSONS_35_44_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_35_44_yr_Married_de_facto
+    title: "PERSONS_35_44_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_35_44_yr_Not_married
+    title: "PERSONS_35_44_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_35_44_yr_Total
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_yr_Marrd_reg_marrge
+    title: "PERSONS_45_54_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_45_54_yr_Married_de_facto
+    title: "PERSONS_45_54_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_45_54_yr_Not_married
+    title: "PERSONS_45_54_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_45_54_yr_Total
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_yr_Marrd_reg_marrge
+    title: "PERSONS_55_64_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_55_64_yr_Married_de_facto
+    title: "PERSONS_55_64_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_55_64_yr_Not_married
+    title: "PERSONS_55_64_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_55_64_yr_Total
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_yr_Marrd_reg_marrge
+    title: "PERSONS_65_74_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_65_74_yr_Married_de_facto
+    title: "PERSONS_65_74_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_65_74_yr_Not_married
+    title: "PERSONS_65_74_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_65_74_yr_Total
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_yr_Marrd_reg_marrge
+    title: "PERSONS_75_84_years_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_75_84_yr_Married_de_facto
+    title: "PERSONS_75_84_years_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_75_84_yr_Not_married
+    title: "PERSONS_75_84_years_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_75_84_yr_Total
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85ov_Marrd_reg_marrge
+    title: "PERSONS_85_years_and_over_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_85ov_Married_de_facto
+    title: "PERSONS_85_years_and_over_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_85ov_Not_married
+    title: "PERSONS_85_years_and_over_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_85ov_Total
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Marrd_reg_marrge
+    title: "PERSONS_Total_Married_in_a_registered_marriage"
+    description: "Married in a registered marriage|PERSONS"
+  - name: P_Tot_Married_de_facto
+    title: "PERSONS_Total_Married_in_a_de_facto_marriage"
+    description: "Married in a de facto marriage|PERSONS"
+  - name: P_Tot_Not_married
+    title: "PERSONS_Total_Not_married"
+    description: "Not married|PERSONS"
+  - name: P_Tot_Total
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

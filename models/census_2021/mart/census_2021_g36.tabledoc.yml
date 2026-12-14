@@ -1,0 +1,129 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G36 Dwelling Structure"
+description: |-
+  G36 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Private dwellings and persons in occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: OPDs_Separate_house_Dwellings
+    title: "Occupied_private_dwellings_Separate_house_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Separate_house_Persons
+    title: "Occupied_private_dwellings_Separate_house_Persons"
+    description: "Persons"
+  - name: OPDs_SD_r_t_h_th_1_sty_Dwgs
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_SD_r_t_h_th_1_sty_Psns
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Persons"
+    description: "Persons"
+  - name: OPDs_SD_r_t_h_th_2_m_sty_Dwgs
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_SD_r_t_h_th_2_m_sty_Psns
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Persons"
+    description: "Persons"
+  - name: OPDs_SD_r_t_h_th_Tot_Dwgs
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_SD_r_t_h_th_Tot_Psns
+    title: "Occupied_private_dwellings_Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Persons"
+    description: "Persons"
+  - name: OPDs_F_ap_I_1or2_sty_blk_Ds
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_one_or_two_storey_block_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_F_ap_I_1or2_sty_blk_Ps
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_one_or_two_storey_block_Persons"
+    description: "Persons"
+  - name: OPDs_F_ap_I_3_sty_blk_Dwgs
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_three_storey_block_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_F_ap_I_3_sty_blk_Psns
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_three_storey_block_Persons"
+    description: "Persons"
+  - name: OPDs_F_ap_I_4to8_sty_blk_Ds
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_four_to_eight_storey_block_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_F_ap_I_4to8_sty_blk_Ps
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_four_to_eight_storey_block_Persons"
+    description: "Persons"
+  - name: OPDs_F_ap_I_9_m_sty_blk_Ds
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_nine_or_more_storey_block_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_F_ap_I_9_m_sty_blk_Ps
+    title: "Occupied_private_dwellings_Flat_or_apartment_In_a_nine_or_more_storey_block_Persons"
+    description: "Persons"
+  - name: OPDs_Flt_apt_Att_house_Ds
+    title: "Occupied_private_dwellings_Flat_or_apartment_Attached_to_a_house_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Flt_apt_Att_house_Ps
+    title: "Occupied_private_dwellings_Flat_or_apartment_Attached_to_a_house_Persons"
+    description: "Persons"
+  - name: OPDs_Flt_apart_Tot_Dwgs
+    title: "Occupied_private_dwellings_Flat_or_apartment_Total_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Flt_apart_Tot_Psns
+    title: "Occupied_private_dwellings_Flat_or_apartment_Total_Persons"
+    description: "Persons"
+  - name: OPDs_Oth_dwg_Cvn_Ds
+    title: "Occupied_private_dwellings_Other_dwelling_Caravan_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Oth_dw_Cvn_Ps
+    title: "Occupied_private_dwellings_Other_dwelling_Caravan_Persons"
+    description: "Persons"
+  - name: OPDs_Oth_dwg_cab_hboat_Ds
+    title: "Occupied_private_dwellings_Other_dwelling_Cabin_houseboat_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Oth_dwg_cab_hboat_Ps
+    title: "Occupied_private_dwellings_Other_dwelling_Cabin_houseboat_Persons"
+    description: "Persons"
+  - name: OPDs_Ot_dwg_Im_hm_tnt_SO_Ds
+    title: "Occupied_private_dwellings_Other_dwelling_Improvised_home_tent_sleepers_out_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Ot_dwg_Im_hm_tnt_SO_Ps
+    title: "Occupied_private_dwellings_Other_dwelling_Improvised_home_tent_sleepers_out_Persons"
+    description: "Persons"
+  - name: OPDs_Ot_dwg_Hs_f_att_sh_of_Ds
+    title: "Occupied_private_dwellings_Other_dwelling_House_or_flat_attached_to_a_shop_office_etc_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Ot_dwg_Hs_f_att_sh_of_Ps
+    title: "Occupied_private_dwellings_Other_dwelling_House_or_flat_attached_to_a_shop_office_etc_Persons"
+    description: "Persons"
+  - name: OPDs_Other_dwelling_Tot_Dwgs
+    title: "Occupied_private_dwellings_Other_dwelling_Total_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Other_dwelling_Tot_Psns
+    title: "Occupied_private_dwellings_Other_dwelling_Total_Persons"
+    description: "Persons"
+  - name: OPDs_Dwlling_structur_NS_Dwgs
+    title: "Occupied_private_dwellings_Dwelling_structure_not_stated_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Dwlling_structur_NS_Psns
+    title: "Occupied_private_dwellings_Dwelling_structure_not_stated_Persons"
+    description: "Persons"
+  - name: OPDs_Tot_OPDs_Dwellings
+    title: "Occupied_private_dwellings_Total_occupied_private_dwellings_Dwellings"
+    description: "Dwellings"
+  - name: OPDs_Tot_OPDs_Persons
+    title: "Occupied_private_dwellings_Total_occupied_private_dwellings_Persons"
+    description: "Persons"
+  - name: Unoccupied_PDs_Dwgs
+    title: "Unoccupied_private_dwellings_Dwellings"
+    description: "Dwellings"
+  - name: Unoccupied_PDs_Psns
+    title: "Unoccupied_private_dwellings_Persons"
+    description: "Persons"
+  - name: Total_PDs_Dwellings
+    title: "Total_private_dwellings_Dwellings"
+    description: "Dwellings"
+  - name: Total_PDs_Persons
+    title: "Total_private_dwellings_Persons"
+    description: "Persons"

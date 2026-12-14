@@ -1,0 +1,2325 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G11 Proficiency in Spoken English by Year of Arrival in Australia by Age"
+description: |-
+  G11 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons born overseas.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: A0_14_SEO_B_05
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_SEO_05_10
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_SEO_11_15
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_SEO_16
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_SEO_17
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_SEO_18
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_SEO_19
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_SEO_20
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_SEO_21
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_SEO_YNS
+    title: "AGED_0_14_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_SEO_T
+    title: "AGED_0_14_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_B_05
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_05_10
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_11_15
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_16
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_17
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_18
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_19
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_20
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_21
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_YNS
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_VWW_T
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_B_05
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_05_10
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_11_15
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_16
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_17
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_18
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_19
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_20
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_21
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_YNS
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_NWNAA_T
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_B_05
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_05_10
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_11_15
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_16
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_17
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_18
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_19
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_20
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_21
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_YNS
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_PinE_NS_T
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_B_05
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_05_10
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_11_15
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_16
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_17
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_18
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_19
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_20
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_21
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_YNS
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_UOLSE_T_T
+    title: "AGED_0_14_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_B_05
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_05_10
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_11_15
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_16
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_17
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_18
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_19
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_20
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_21
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_YNS
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_L_PinE_NS_T
+    title: "AGED_0_14_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A0_14_T_B_05
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 0-14 YEARS"
+  - name: A0_14_T_05_10
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 0-14 YEARS"
+  - name: A0_14_T_11_15
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 0-14 YEARS"
+  - name: A0_14_T_16
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 0-14 YEARS"
+  - name: A0_14_T_17
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 0-14 YEARS"
+  - name: A0_14_T_18
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 0-14 YEARS"
+  - name: A0_14_T_19
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 0-14 YEARS"
+  - name: A0_14_T_20
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 0-14 YEARS"
+  - name: A0_14_T_21
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 0-14 YEARS"
+  - name: A0_14_T_YNS
+    title: "AGED_0_14_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 0-14 YEARS"
+  - name: A0_14_T_T
+    title: "AGED_0_14_YEARS_Total_Total"
+    description: "Total|AGED 0-14 YEARS"
+  - name: A15_24_SEO_B_05
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_SEO_05_10
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_SEO_11_15
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_SEO_16
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_SEO_17
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_SEO_18
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_SEO_19
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_SEO_20
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_SEO_21
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_SEO_YNS
+    title: "AGED_15_24_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_SEO_T
+    title: "AGED_15_24_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_B_05
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_05_10
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_11_15
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_16
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_17
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_18
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_19
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_20
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_21
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_YNS
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_VWW_T
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_B_05
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_05_10
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_11_15
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_16
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_17
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_18
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_19
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_20
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_21
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_YNS
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_NWNAA_T
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_B_05
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_05_10
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_11_15
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_16
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_17
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_18
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_19
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_20
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_21
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_YNS
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_PinE_NS_T
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_B_05
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_05_10
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_11_15
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_16
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_17
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_18
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_19
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_20
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_21
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_YNS
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_UOLSE_T_T
+    title: "AGED_15_24_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_B_05
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_05_10
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_11_15
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_16
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_17
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_18
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_19
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_20
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_21
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_YNS
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_L_PinE_NS_T
+    title: "AGED_15_24_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A15_24_T_B_05
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 15-24 YEARS"
+  - name: A15_24_T_05_10
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 15-24 YEARS"
+  - name: A15_24_T_11_15
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 15-24 YEARS"
+  - name: A15_24_T_16
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 15-24 YEARS"
+  - name: A15_24_T_17
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 15-24 YEARS"
+  - name: A15_24_T_18
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 15-24 YEARS"
+  - name: A15_24_T_19
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 15-24 YEARS"
+  - name: A15_24_T_20
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 15-24 YEARS"
+  - name: A15_24_T_21
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 15-24 YEARS"
+  - name: A15_24_T_YNS
+    title: "AGED_15_24_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 15-24 YEARS"
+  - name: A15_24_T_T
+    title: "AGED_15_24_YEARS_Total_Total"
+    description: "Total|AGED 15-24 YEARS"
+  - name: A25_34_SEO_B_05
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_SEO_05_10
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_SEO_11_15
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_SEO_16
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_SEO_17
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_SEO_18
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_SEO_19
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_SEO_20
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_SEO_21
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_SEO_YNS
+    title: "AGED_25_34_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_SEO_T
+    title: "AGED_25_34_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_B_05
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_05_10
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_11_15
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_16
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_17
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_18
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_19
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_20
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_21
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_YNS
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_VWW_T
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_B_05
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_05_10
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_11_15
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_16
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_17
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_18
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_19
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_20
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_21
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_YNS
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_NWNAA_T
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_B_05
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_05_10
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_11_15
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_16
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_17
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_18
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_19
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_20
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_21
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_YNS
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_PinE_NS_T
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_B_05
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_05_10
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_11_15
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_16
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_17
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_18
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_19
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_20
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_21
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_YNS
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_UOLSE_T_T
+    title: "AGED_25_34_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_B_05
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_05_10
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_11_15
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_16
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_17
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_18
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_19
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_20
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_21
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_YNS
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_L_PinE_NS_T
+    title: "AGED_25_34_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A25_34_T_B_05
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 25-34 YEARS"
+  - name: A25_34_T_05_10
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 25-34 YEARS"
+  - name: A25_34_T_11_15
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 25-34 YEARS"
+  - name: A25_34_T_16
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 25-34 YEARS"
+  - name: A25_34_T_17
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 25-34 YEARS"
+  - name: A25_34_T_18
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 25-34 YEARS"
+  - name: A25_34_T_19
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 25-34 YEARS"
+  - name: A25_34_T_20
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 25-34 YEARS"
+  - name: A25_34_T_21
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 25-34 YEARS"
+  - name: A25_34_T_YNS
+    title: "AGED_25_34_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 25-34 YEARS"
+  - name: A25_34_T_T
+    title: "AGED_25_34_YEARS_Total_Total"
+    description: "Total|AGED 25-34 YEARS"
+  - name: A35_44_SEO_B_05
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_SEO_05_10
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_SEO_11_15
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_SEO_16
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_SEO_17
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_SEO_18
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_SEO_19
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_SEO_20
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_SEO_21
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_SEO_YNS
+    title: "AGED_35_44_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_SEO_T
+    title: "AGED_35_44_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_B_05
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_05_10
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_11_15
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_16
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_17
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_18
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_19
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_20
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_21
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_YNS
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_VWW_T
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_B_05
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_05_10
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_11_15
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_16
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_17
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_18
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_19
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_20
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_21
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_YNS
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_NWNAA_T
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_B_05
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_05_10
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_11_15
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_16
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_17
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_18
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_19
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_20
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_21
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_YNS
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_PinE_NS_T
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_B_05
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_05_10
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_11_15
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_16
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_17
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_18
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_19
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_20
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_21
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_YNS
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_UOLSE_T_T
+    title: "AGED_35_44_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_B_05
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_05_10
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_11_15
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_16
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_17
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_18
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_19
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_20
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_21
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_YNS
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_L_PinE_NS_T
+    title: "AGED_35_44_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A35_44_T_B_05
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 35-44 YEARS"
+  - name: A35_44_T_05_10
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 35-44 YEARS"
+  - name: A35_44_T_11_15
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 35-44 YEARS"
+  - name: A35_44_T_16
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 35-44 YEARS"
+  - name: A35_44_T_17
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 35-44 YEARS"
+  - name: A35_44_T_18
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 35-44 YEARS"
+  - name: A35_44_T_19
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 35-44 YEARS"
+  - name: A35_44_T_20
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 35-44 YEARS"
+  - name: A35_44_T_21
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 35-44 YEARS"
+  - name: A35_44_T_YNS
+    title: "AGED_35_44_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 35-44 YEARS"
+  - name: A35_44_T_T
+    title: "AGED_35_44_YEARS_Total_Total"
+    description: "Total|AGED 35-44 YEARS"
+  - name: A45_54_SEO_B_05
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_SEO_05_10
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_SEO_11_15
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_SEO_16
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_SEO_17
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_SEO_18
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_SEO_19
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_SEO_20
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_SEO_21
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_SEO_YNS
+    title: "AGED_45_54_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_SEO_T
+    title: "AGED_45_54_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_B_05
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_05_10
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_11_15
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_16
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_17
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_18
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_19
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_20
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_21
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_YNS
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_VWW_T
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_B_05
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_05_10
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_11_15
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_16
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_17
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_18
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_19
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_20
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_21
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_YNS
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_NWNAA_T
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_B_05
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_05_10
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_11_15
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_16
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_17
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_18
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_19
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_20
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_21
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_YNS
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_PinE_NS_T
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_B_05
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_05_10
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_11_15
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_16
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_17
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_18
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_19
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_20
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_21
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_YNS
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_UOLSE_T_T
+    title: "AGED_45_54_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_B_05
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_05_10
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_11_15
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_16
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_17
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_18
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_19
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_20
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_21
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_YNS
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_L_PinE_NS_T
+    title: "AGED_45_54_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A45_54_T_B_05
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 45-54 YEARS"
+  - name: A45_54_T_05_10
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 45-54 YEARS"
+  - name: A45_54_T_11_15
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 45-54 YEARS"
+  - name: A45_54_T_16
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 45-54 YEARS"
+  - name: A45_54_T_17
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 45-54 YEARS"
+  - name: A45_54_T_18
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 45-54 YEARS"
+  - name: A45_54_T_19
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 45-54 YEARS"
+  - name: A45_54_T_20
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 45-54 YEARS"
+  - name: A45_54_T_21
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 45-54 YEARS"
+  - name: A45_54_T_YNS
+    title: "AGED_45_54_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 45-54 YEARS"
+  - name: A45_54_T_T
+    title: "AGED_45_54_YEARS_Total_Total"
+    description: "Total|AGED 45-54 YEARS"
+  - name: A55_64_SEO_B_05
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_SEO_05_10
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_SEO_11_15
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_SEO_16
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_SEO_17
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_SEO_18
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_SEO_19
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_SEO_20
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_SEO_21
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_SEO_YNS
+    title: "AGED_55_64_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_SEO_T
+    title: "AGED_55_64_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_B_05
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_05_10
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_11_15
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_16
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_17
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_18
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_19
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_20
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_21
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_YNS
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_VWW_T
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_B_05
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_05_10
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_11_15
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_16
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_17
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_18
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_19
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_20
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_21
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_YNS
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_NWNAA_T
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_B_05
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_05_10
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_11_15
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_16
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_17
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_18
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_19
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_20
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_21
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_YNS
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_PinE_NS_T
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_B_05
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_05_10
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_11_15
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_16
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_17
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_18
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_19
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_20
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_21
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_YNS
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_UOLSE_T_T
+    title: "AGED_55_64_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_B_05
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_05_10
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_11_15
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_16
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_17
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_18
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_19
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_20
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_21
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_YNS
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_L_PinE_NS_T
+    title: "AGED_55_64_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A55_64_T_B_05
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 55-64 YEARS"
+  - name: A55_64_T_05_10
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 55-64 YEARS"
+  - name: A55_64_T_11_15
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 55-64 YEARS"
+  - name: A55_64_T_16
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 55-64 YEARS"
+  - name: A55_64_T_17
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 55-64 YEARS"
+  - name: A55_64_T_18
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 55-64 YEARS"
+  - name: A55_64_T_19
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 55-64 YEARS"
+  - name: A55_64_T_20
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 55-64 YEARS"
+  - name: A55_64_T_21
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 55-64 YEARS"
+  - name: A55_64_T_YNS
+    title: "AGED_55_64_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 55-64 YEARS"
+  - name: A55_64_T_T
+    title: "AGED_55_64_YEARS_Total_Total"
+    description: "Total|AGED 55-64 YEARS"
+  - name: A65_74_SEO_B_05
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_SEO_05_10
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_SEO_11_15
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_SEO_16
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_SEO_17
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_SEO_18
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_SEO_19
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_SEO_20
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_SEO_21
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_SEO_YNS
+    title: "AGED_65_74_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_SEO_T
+    title: "AGED_65_74_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_B_05
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_05_10
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_11_15
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_16
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_17
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_18
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_19
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_20
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_21
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_YNS
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_VWW_T
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_B_05
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_05_10
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_11_15
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_16
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_17
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_18
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_19
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_20
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_21
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_YNS
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_NWNAA_T
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_B_05
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_05_10
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_11_15
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_16
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_17
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_18
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_19
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_20
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_21
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_YNS
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_PinE_NS_T
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_B_05
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_05_10
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_06
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_16
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_17
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_18
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_19
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_20
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_21
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_YNS
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_UOLSE_T_T
+    title: "AGED_65_74_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_B_05
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_05_10
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_11_15
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_16
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_17
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_18
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_19
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_20
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_21
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_YNS
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_L_PinE_NS_T
+    title: "AGED_65_74_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A65_74_T_B_05
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 65-74 YEARS"
+  - name: A65_74_T_05_10
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 65-74 YEARS"
+  - name: A65_74_T_11_15
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 65-74 YEARS"
+  - name: A65_74_T_16
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 65-74 YEARS"
+  - name: A65_74_T_17
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 65-74 YEARS"
+  - name: A65_74_T_18
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 65-74 YEARS"
+  - name: A65_74_T_19
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 65-74 YEARS"
+  - name: A65_74_T_20
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 65-74 YEARS"
+  - name: A65_74_T_21
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 65-74 YEARS"
+  - name: A65_74_T_YNS
+    title: "AGED_65_74_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 65-74 YEARS"
+  - name: A65_74_T_T
+    title: "AGED_65_74_YEARS_Total_Total"
+    description: "Total|AGED 65-74 YEARS"
+  - name: A75_84_SEO_B_05
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_SEO_05_10
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_SEO_11_15
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_SEO_16
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_SEO_17
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_SEO_18
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_SEO_19
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_SEO_20
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_SEO_21
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_SEO_YNS
+    title: "AGED_75_84_YEARS_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_SEO_T
+    title: "AGED_75_84_YEARS_Speaks_English_only_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_B_05
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_05_10
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_11_15
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_16
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_17
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_18
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_19
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_20
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_21
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_YNS
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_VWW_T
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_B_05
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_05_10
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_11_15
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_16
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_17
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_18
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_19
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_20
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_21
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_YNS
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_NWNAA_T
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_B_05
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_05_10
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_11_15
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_16
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_17
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_18
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_19
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_20
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_21
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_YNS
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_PinE_NS_T
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_B_05
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_05_10
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_11_15
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_16
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_17
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_18
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_19
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_20
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_21
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_YNS
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_UOLSE_T_T
+    title: "AGED_75_84_YEARS_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_B_05
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_05_10
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_11_15
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_16
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_17
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_18
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_19
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_20
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_21
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_YNS
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_L_PinE_NS_T
+    title: "AGED_75_84_YEARS_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A75_84_T_B_05
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 75-84 YEARS"
+  - name: A75_84_T_05_10
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 75-84 YEARS"
+  - name: A75_84_T_11_15
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 75-84 YEARS"
+  - name: A75_84_T_16
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 75-84 YEARS"
+  - name: A75_84_T_17
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 75-84 YEARS"
+  - name: A75_84_T_18
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 75-84 YEARS"
+  - name: A75_84_T_19
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 75-84 YEARS"
+  - name: A75_84_T_20
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 75-84 YEARS"
+  - name: A75_84_T_21
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 75-84 YEARS"
+  - name: A75_84_T_YNS
+    title: "AGED_75_84_YEARS_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 75-84 YEARS"
+  - name: A75_84_T_T
+    title: "AGED_75_84_YEARS_Total_Total"
+    description: "Total|AGED 75-84 YEARS"
+  - name: A85ov_SEO_B_05
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_05_10
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_11_15
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_16
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_17
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_18
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_19
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_20
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_21
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_YNS
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_SEO_T
+    title: "AGED_85_YEARS_AND_OVER_Speaks_English_only_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_B_05
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_05_10
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_11_15
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_16
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_17
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_18
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_19
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_20
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_21
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_YNS
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_VWW_T
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_B_05
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_05_10
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_11_15
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_16
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_17
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_18
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_19
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_20
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_21
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_YNS
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_NWNAA_T
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_B_05
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_05_10
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_11_15
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_16
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_17
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_18
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_19
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_20
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_21
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_YNS
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_PinE_NS_T
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_B_05
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_05_10
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_11_15
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_16
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_17
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_18
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_19
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_20
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_21
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_YNS
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_UOLSE_T_T
+    title: "AGED_85_YEARS_AND_OVER_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_B_05
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_05_10
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_11_15
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_16
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_17
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_18
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_19
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_20
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_21
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_YNS
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_L_PinE_NS_T
+    title: "AGED_85_YEARS_AND_OVER_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_B_05
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_05_10
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_11_15
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_16
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_17
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_18
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_19
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_20
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_21
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_YNS
+    title: "AGED_85_YEARS_AND_OVER_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|AGED 85 YEARS AND OVER"
+  - name: A85ov_T_T
+    title: "AGED_85_YEARS_AND_OVER_Total_Total"
+    description: "Total|AGED 85 YEARS AND OVER"
+  - name: T_SEO_B_05
+    title: "Total_Speaks_English_only_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_SEO_05_10
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_SEO_11_15
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_SEO_16
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_SEO_17
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_SEO_18
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_SEO_19
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_SEO_20
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_SEO_21
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_SEO_YNS
+    title: "TOTAL_Speaks_English_only_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_SEO_T
+    title: "TOTAL_Speaks_English_only_Total"
+    description: "Total|TOTAL"
+  - name: T_UOLSE_VWW_B_05
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_UOLSE_VWW_05_10
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_UOLSE_VWW_11_15
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_UOLSE_VWW_16
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_UOLSE_VWW_17
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_UOLSE_VWW_18
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_UOLSE_VWW_19
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_UOLSE_VWW_20
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_UOLSE_VWW_21
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_UOLSE_VWW_YNS
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_UOLSE_VWW_T
+    title: "TOTAL_Uses_other_language_and_speaks_English_Very_well_or_well_Total"
+    description: "Total|TOTAL"
+  - name: T_UOLSE_NWNAA_B_05
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_UOLSE_NWNAA_05_10
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_UOLSE_NWNAA_11_15
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_UOLSE_NWNAA_16
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_UOLSE_NWNAA_17
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_UOLSE_NWNAA_18
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_UOLSE_NWNAA_19
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_UOLSE_NWNAA_20
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_UOLSE_NWNAA_21
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_UOLSE_NWNAA_YNS
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_UOLSE_NWNAA_T
+    title: "TOTAL_Uses_other_language_and_speaks_English_Not_well_or_not_at_all_Total"
+    description: "Total|TOTAL"
+  - name: T_UOLSE_PinE_NS_B_05
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_UOLSE_PinE_NS_05_10
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_UOLSE_PinE_NS_11_15
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_UOLSE_PinE_NS_16
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_UOLSE_PinE_NS_17
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_UOLSE_PinE_NS_18
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_UOLSE_PinE_NS_19
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_UOLSE_PinE_NS_20
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_UOLSE_PinE_NS_21
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_UOLSE_PinE_NS_YNS
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_UOLSE_PinE_NS_T
+    title: "TOTAL_Uses_other_language_and_speaks_English_Proficiency_in_English_not_stated_Total"
+    description: "Total|TOTAL"
+  - name: T_UOLSE_T_B_05
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_UOLSE_T_05_10
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_UOLSE_T_11_15
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_UOLSE_T_16
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_UOLSE_T_17
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_UOLSE_T_18
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_UOLSE_T_19
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_UOLSE_T_20
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_UOLSE_T_21
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_UOLSE_T_YNS
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_UOLSE_T_T
+    title: "TOTAL_Uses_other_language_and_speaks_English_Total_Total"
+    description: "Total|TOTAL"
+  - name: T_L_PinE_NS_B_05
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_L_PinE_NS_05_10
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_L_PinE_NS_11_15
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_L_PinE_NS_16
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_L_PinE_NS_17
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_L_PinE_NS_18
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_L_PinE_NS_19
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_L_PinE_NS_20
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_L_PinE_NS_21
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_L_PinE_NS_YNS
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_L_PinE_NS_T
+    title: "TOTAL_Language_and_proficiency_in_English_not_stated_Total"
+    description: "Total|TOTAL"
+  - name: T_T_B_05
+    title: "TOTAL_Total_Year_of_arrival_Before_2005"
+    description: "Year of arrival: Before_2005|TOTAL"
+  - name: T_T_05_10
+    title: "TOTAL_Total_Year_of_arrival_2005_2010"
+    description: "Year of arrival: 2005_2010|TOTAL"
+  - name: T_T_11_15
+    title: "TOTAL_Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011_2015|TOTAL"
+  - name: T_T_16
+    title: "TOTAL_Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016|TOTAL"
+  - name: T_T_17
+    title: "TOTAL_Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017|TOTAL"
+  - name: T_T_18
+    title: "TOTAL_Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018|TOTAL"
+  - name: T_T_19
+    title: "TOTAL_Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019|TOTAL"
+  - name: T_T_20
+    title: "TOTAL_Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020|TOTAL"
+  - name: T_T_21
+    title: "TOTAL_Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021|TOTAL"
+  - name: T_T_YNS
+    title: "TOTAL_Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated|TOTAL"
+  - name: T_T_T
+    title: "TOTAL_Total_Total"
+    description: "Total|TOTAL"

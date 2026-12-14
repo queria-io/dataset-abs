@@ -1,0 +1,435 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G39 Mortgage Repayment (Monthly) by Family Composition"
+description: |-
+  G39 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Families in occupied private dwellings being purchased.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_0_149_CFNC
+    title: "0_149_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_0_149_CF_C_und15
+    title: "0_149_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_0_149_CFNC_und15
+    title: "0_149_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_0_149_1PF_C_und15
+    title: "0_149_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_0_149_1PFNC_und15
+    title: "0_149_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_0_149_OthF
+    title: "0_149_Other_family"
+    description: "Other family"
+  - name: M_0_149_Tot
+    title: "0_149_Total"
+    description: "Total"
+  - name: M_150_299_CFNC
+    title: "150_299_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_150_299_CF_C_und15
+    title: "150_299_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_150_299_CFNC_und15
+    title: "150_299_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_150_299_1PF_C_und15
+    title: "150_299_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_150_299_1PFNC_und15
+    title: "150_299_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_150_299_OthF
+    title: "150_299_Other_family"
+    description: "Other family"
+  - name: M_150_299_Tot
+    title: "150_299_Total"
+    description: "Total"
+  - name: M_300_449_CFNC
+    title: "300_449_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_300_449_CF_C_und15
+    title: "300_449_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_300_449_CFNC_und15
+    title: "300_449_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_300_449_1PF_C_und15
+    title: "300_449_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_300_449_1PFNC_und15
+    title: "300_449_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_300_449_OthF
+    title: "300_449_Other_family"
+    description: "Other family"
+  - name: M_300_449_Tot
+    title: "300_449_Total"
+    description: "Total"
+  - name: M_450_599_CFNC
+    title: "450_599_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_450_599_CF_C_und15
+    title: "450_599_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_450_599_CFNC_und15
+    title: "450_599_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_450_599_1PF_C_und15
+    title: "450_599_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_450_599_1PFNC_und15
+    title: "450_599_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_450_599_OthF
+    title: "450_599_Other_family"
+    description: "Other family"
+  - name: M_450_599_Tot
+    title: "450_599_Total"
+    description: "Total"
+  - name: M_600_799_CFNC
+    title: "600_799_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_600_799_CF_C_und15
+    title: "600_799_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_600_799_CFNC_und15
+    title: "600_799_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_600_799_1PF_C_und15
+    title: "600_799_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_600_799_1PFNC_und15
+    title: "600_799_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_600_799_OthF
+    title: "600_799_Other_family"
+    description: "Other family"
+  - name: M_600_799_Tot
+    title: "600_799_Total"
+    description: "Total"
+  - name: M_800_999_CFNC
+    title: "800_999_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_800_999_CF_C_und15
+    title: "800_999_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_800_999_CFNC_und15
+    title: "800_999_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_800_999_1PF_C_und15
+    title: "800_999_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_800_999_1PFNC_und15
+    title: "800_999_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_800_999_OthF
+    title: "800_999_Other_family"
+    description: "Other family"
+  - name: M_800_999_Tot
+    title: "800_999_Total"
+    description: "Total"
+  - name: M_1000_1199_CFNC
+    title: "1000_1199_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_1000_1199_CF_C_und15
+    title: "1000_1199_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_1000_1199_CFNC_und15
+    title: "1000_1199_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_1000_1199_1PF_C_und15
+    title: "1000_1199_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_1000_1199_1PFNC_und15
+    title: "1000_1199_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_1000_1199_OthF
+    title: "1000_1199_Other_family"
+    description: "Other family"
+  - name: M_1000_1199_Tot
+    title: "1000_1199_Total"
+    description: "Total"
+  - name: M_1200_1399_CFNC
+    title: "1200_1399_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_1200_1399_CF_C_und15
+    title: "1200_1399_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_1200_1399_CFNC_und15
+    title: "1200_1399_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_1200_1399_1PF_C_und15
+    title: "1200_1399_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_1200_1399_1PFNC_und15
+    title: "1200_1399_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_1200_1399_OthF
+    title: "1200_1399_Other_family"
+    description: "Other family"
+  - name: M_1200_1399_Tot
+    title: "1200_1399_Total"
+    description: "Total"
+  - name: M_1400_1599_CFNC
+    title: "1400_1599_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_1400_1599_CF_C_und15
+    title: "1400_1599_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_1400_1599_CFNC_und15
+    title: "1400_1599_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_1400_1599_1PF_C_und15
+    title: "1400_1599_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_1400_1599_1PFNC_und15
+    title: "1400_1599_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_1400_1599_OthF
+    title: "1400_1599_Other_family"
+    description: "Other family"
+  - name: M_1400_1599_Tot
+    title: "1400_1599_Total"
+    description: "Total"
+  - name: M_1600_1799_CFNC
+    title: "1600_1799_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_1600_1799_CF_C_und15
+    title: "1600_1799_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_1600_1799_CFNC_und15
+    title: "1600_1799_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_1600_1799_1PF_C_und15
+    title: "1600_1799_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_1600_1799_1PFNC_und15
+    title: "1600_1799_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_1600_1799_OthF
+    title: "1600_1799_Other_family"
+    description: "Other family"
+  - name: M_1600_1799_Tot
+    title: "1600_1799_Total"
+    description: "Total"
+  - name: M_1800_1999_CFNC
+    title: "1800_1999_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_1800_1999_CF_C_und15
+    title: "1800_1999_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_1800_1999_CFNC_und15
+    title: "1800_1999_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_1800_1999_1PF_C_und15
+    title: "1800_1999_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_1800_1999_1PFNC_und15
+    title: "1800_1999_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_1800_1999_OthF
+    title: "1800_1999_Other_family"
+    description: "Other family"
+  - name: M_1800_1999_Tot
+    title: "1800_1999_Total"
+    description: "Total"
+  - name: M_2000_2199_CFNC
+    title: "2000_2199_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_2000_2199_CF_C_und15
+    title: "2000_2199_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_2000_2199_CFNC_und15
+    title: "2000_2199_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_2000_2199_1PF_C_und15
+    title: "2000_2199_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_2000_2199_1PFNC_und15
+    title: "2000_2199_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_2000_2199_OthF
+    title: "2000_2199_Other_family"
+    description: "Other family"
+  - name: M_2000_2199_Tot
+    title: "2000_2199_Total"
+    description: "Total"
+  - name: M_2200_2399_CFNC
+    title: "2200_2399_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_2200_2399_CF_C_und15
+    title: "2200_2399_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_2200_2399_CFNC_und15
+    title: "2200_2399_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_2200_2399_1PF_C_und15
+    title: "2200_2399_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_2200_2399_1PFNC_und15
+    title: "2200_2399_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_2200_2399_OthF
+    title: "2200_2399_Other_family"
+    description: "Other family"
+  - name: M_2200_2399_Tot
+    title: "2200_2399_Total"
+    description: "Total"
+  - name: M_2400_2599_CFNC
+    title: "2400_2599_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_2400_2599_CF_C_und15
+    title: "2400_2599_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_2400_2599_CFNC_und15
+    title: "2400_2599_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_2400_2599_1PF_C_und15
+    title: "2400_2599_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_2400_2599_1PFNC_und15
+    title: "2400_2599_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_2400_2599_OthF
+    title: "2400_2599_Other_family"
+    description: "Other family"
+  - name: M_2400_2599_Tot
+    title: "2400_2599_Total"
+    description: "Total"
+  - name: M_2600_2999_CFNC
+    title: "2600_2999_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_2600_2999_CF_C_und15
+    title: "2600_2999_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_2600_2999_CFNC_und15
+    title: "2600_2999_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_2600_2999_1PF_C_und15
+    title: "2600_2999_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_2600_2999_1PFNC_und15
+    title: "2600_2999_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_2600_2999_OthF
+    title: "2600_2999_Other_family"
+    description: "Other family"
+  - name: M_2600_2999_Tot
+    title: "2600_2999_Total"
+    description: "Total"
+  - name: M_3000_3999_CFNC
+    title: "3000_3999_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_3000_3999_CF_C_und15
+    title: "3000_3999_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_3000_3999_CFNC_und15
+    title: "3000_3999_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_3000_3999_1PF_C_und15
+    title: "3000_3999_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_3000_3999_1PFNC_und15
+    title: "3000_3999_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_3000_3999_OthF
+    title: "3000_3999_Other_family"
+    description: "Other family"
+  - name: M_3000_3999_Tot
+    title: "3000_3999_Total"
+    description: "Total"
+  - name: M_4000_4999_CFNC
+    title: "4000_4999_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_4000_4999_CF_C_und15
+    title: "4000_4999_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_4000_4999_CFNC_und15
+    title: "4000_4999_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_4000_4999_1PF_C_und15
+    title: "4000_4999_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_4000_4999_1PFNC_und15
+    title: "4000_4999_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_4000_4999_OthF
+    title: "4000_4999_Other_family"
+    description: "Other family"
+  - name: M_4000_4999_Tot
+    title: "4000_4999_Total"
+    description: "Total"
+  - name: M_5000over_CFNC
+    title: "5000_and_over_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_5000over_CF_C_und15
+    title: "5000_and_over_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_5000over_CFNC_und15
+    title: "5000_and_over_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_5000over_1PF_C_und15
+    title: "5000_and_over_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_5000over_1PFNC_und15
+    title: "5000_and_over_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_5000over_OthF
+    title: "5000_and_over_Other_family"
+    description: "Other family"
+  - name: M_5000over_Tot
+    title: "5000_and_over_Total"
+    description: "Total"
+  - name: M_NS_CFNC
+    title: "Mortgage_repayment_not_stated_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: M_NS_CF_C_und15
+    title: "Mortgage_repayment_not_stated_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: M_NS_CFNC_und15
+    title: "Mortgage_repayment_not_stated_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: M_NS_1PF_C_und15
+    title: "Mortgage_repayment_not_stated_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: M_NS_1PFNC_und15
+    title: "Mortgage_repayment_not_stated_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: M_NS_OthF
+    title: "Mortgage_repayment_not_stated_Other_family"
+    description: "Other family"
+  - name: M_NS_Tot
+    title: "Mortgage_repayment_not_stated_Total"
+    description: "Total"
+  - name: Tot_CFNC
+    title: "Total_Couple_family_with_No_children"
+    description: "Couple family with no children"
+  - name: Tot_CF_C_und15
+    title: "Total_Couple_family_with_Children_under_15"
+    description: "Couple family with: Children under 15"
+  - name: Tot_CFNC_und15
+    title: "Total_Couple_family_with_No_children_under_15"
+    description: "Couple family with: No children under 15"
+  - name: Tot_1PF_C_und15
+    title: "Total_One_parent_family_with_Children_under_15"
+    description: "One parent family with: Children under 15"
+  - name: Tot_1PFNC_und15
+    title: "Total_One_parent_family_with_No_children_under_15"
+    description: "One parent family with: No children under 15"
+  - name: Tot_OthF
+    title: "Total_Other_family"
+    description: "Other family"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

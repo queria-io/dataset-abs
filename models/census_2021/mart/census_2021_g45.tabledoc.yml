@@ -1,0 +1,168 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G45 Place of Usual Residence 5 Years Ago by Sex"
+description: |-
+  G45 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 5 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Sme_Usl_ad_5_yr_ago_as_2021_M
+    title: "Same_usual_address_5_years_ago_as_in_2021_Males"
+    description: "Males"
+  - name: Sme_Usl_ad_5_yr_ago_as_2021_F
+    title: "Same_usual_address_5_years_ago_as_in_2021_Females"
+    description: "Females"
+  - name: Sme_Usl_ad_5_yr_ago_as_2021_P
+    title: "Same_usual_address_5_years_ago_as_in_2021_Persons"
+    description: "Persons"
+  - name: Dif_Usl_ad_5_yr_ago_Sme_SA2_M
+    title: "Different_usual_address_5_years_ago_Same_Statistical_Area_Level_2_SA2_Males"
+    description: "Males"
+  - name: Dif_Usl_ad_5_yr_ago_Sme_SA2_F
+    title: "Different_usual_address_5_years_ago_Same_Statistical_Area_Level_2_SA2_Females"
+    description: "Females"
+  - name: Dif_Usl_ad_5_yr_ago_Sme_SA2_P
+    title: "Different_usual_address_5_years_ago_Same_Statistical_Area_Level_2_SA2_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NSW_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_New_South_Wales_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NSW_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_New_South_Wales_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NSW_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_New_South_Wales_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Vic_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Victoria_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Vic_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Victoria_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Vic_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Victoria_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Qld_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Queensland_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Qld_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Queensland_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Qld_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Queensland_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_SA_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_South_Australia_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_SA_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_South_Australia_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_SA_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_South_Australia_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_WA_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Western_Australia_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_WA_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Western_Australia_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_WA_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Western_Australia_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tas_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Tasmania_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tas_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Tasmania_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tas_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Tasmania_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NT_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Northern_Territory_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NT_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Northern_Territory_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_NT_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Northern_Territory_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_ACT_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Australian_Capital_Territory_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_ACT_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Australian_Capital_Territory_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_ACT_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Australian_Capital_Territory_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_OT_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Other_Territories_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_OT_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Other_Territories_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_OT_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Other_Territories_Persons"
+    description: "Persons"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tot_M
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Total_Males"
+    description: "Males"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tot_F
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Total_Females"
+    description: "Females"
+  - name: Dif_Us_ad_5_ago_Dif_SA2_Tot_P
+    title: "Different_usual_address_5_years_ago_Different_SA2_in_Total_Persons"
+    description: "Persons"
+  - name: Difnt_Usl_add_5_yr_ago_OS_M
+    title: "Different_usual_address_5_years_ago_Overseas_Males"
+    description: "Males"
+  - name: Difnt_Usl_add_5_yr_ago_OS_F
+    title: "Different_usual_address_5_years_ago_Overseas_Females"
+    description: "Females"
+  - name: Difnt_Usl_add_5_yr_ago_OS_P
+    title: "Different_usual_address_5_years_ago_Overseas_Persons"
+    description: "Persons"
+  - name: Difnt_Usl_add_5_yr_ago_Ns_M
+    title: "Different_usual_address_5_years_ago_Not_stated_Males"
+    description: "Males"
+  - name: Difnt_Usl_add_5_yr_ago_Ns_F
+    title: "Different_usual_address_5_years_ago_Not_stated_Females"
+    description: "Females"
+  - name: Difnt_Usl_add_5_yr_ago_Ns_P
+    title: "Different_usual_address_5_years_ago_Not_stated_Persons"
+    description: "Persons"
+  - name: Difnt_Usl_add_5_yr_ago_Tot_M
+    title: "Different_usual_address_5_years_ago_Total_Males"
+    description: "Males"
+  - name: Difnt_Usl_add_5_yr_ago_Tot_F
+    title: "Different_usual_address_5_years_ago_Total_Females"
+    description: "Females"
+  - name: Difnt_Usl_add_5_yr_ago_Tot_P
+    title: "Different_usual_address_5_years_ago_Total_Persons"
+    description: "Persons"
+  - name: N_stated_M
+    title: "Not_stated_Males"
+    description: "Males"
+  - name: N_stated_F
+    title: "Not_stated_Females"
+    description: "Females"
+  - name: N_stated_P
+    title: "Not_stated_Persons"
+    description: "Persons"
+  - name: Tot_M
+    title: "Total_Males"
+    description: "Males"
+  - name: Tot_F
+    title: "Total_Females"
+    description: "Females"
+  - name: Tot_P
+    title: "Total_Persons"
+    description: "Persons"

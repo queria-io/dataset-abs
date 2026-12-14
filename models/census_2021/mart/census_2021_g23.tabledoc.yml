@@ -1,0 +1,375 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G23 Voluntary Work for an Organisation or Group by Age by Sex"
+description: |-
+  G23 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19_yr_Volunteer
+    title: "MALES_15_19_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_15_19_yr_N_a_volunteer
+    title: "MALES_15_19_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_15_19_yr_Voluntary_work_ns
+    title: "MALES_15_19_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_15_19_yr_Tot
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_yr_Volunteer
+    title: "MALES_20_24_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_20_24_yr_N_a_volunteer
+    title: "MALES_20_24_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_20_24_yr_Voluntary_work_ns
+    title: "MALES_20_24_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_20_24_yr_Tot
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_yr_Volunteer
+    title: "MALES_25_34_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_25_34_yr_N_a_volunteer
+    title: "MALES_25_34_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_25_34_yr_Voluntary_work_ns
+    title: "MALES_25_34_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_25_34_yr_Tot
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_yr_Volunteer
+    title: "MALES_35_44_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_35_44_yr_N_a_volunteer
+    title: "MALES_35_44_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_35_44_yr_Voluntary_work_ns
+    title: "MALES_35_44_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_35_44_yr_Tot
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_yr_Volunteer
+    title: "MALES_45_54_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_45_54_yr_N_a_volunteer
+    title: "MALES_45_54_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_45_54_yr_Voluntary_work_ns
+    title: "MALES_45_54_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_45_54_yr_Tot
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_yr_Volunteer
+    title: "MALES_55_64_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_55_64_yr_N_a_volunteer
+    title: "MALES_55_64_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_55_64_yr_Voluntary_work_ns
+    title: "MALES_55_64_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_55_64_yr_Tot
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_yr_Volunteer
+    title: "MALES_65_74_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_65_74_yr_N_a_volunteer
+    title: "MALES_65_74_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_65_74_yr_Voluntary_work_ns
+    title: "MALES_65_74_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_65_74_yr_Tot
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_yr_Volunteer
+    title: "MALES_75_84_years_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_75_84_yr_N_a_volunteer
+    title: "MALES_75_84_years_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_75_84_yr_Voluntary_work_ns
+    title: "MALES_75_84_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_75_84_yr_Tot
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85ov_Volunteer
+    title: "MALES_85_years_and_over_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_85ov_N_a_volunteer
+    title: "MALES_85_years_and_over_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_85_ov_Voluntary_work_ns
+    title: "MALES_85_years_and_over_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_85ov_Tot
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_Volunteer
+    title: "MALES_Total_Volunteer"
+    description: "Volunteer|MALES"
+  - name: M_Tot_N_a_volunteer
+    title: "MALES_Total_Not_a_volunteer"
+    description: "Not a volunteer|MALES"
+  - name: M_Tot_Voluntary_work_ns
+    title: "MALES_Total_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19_yr_Volunteer
+    title: "FEMALES_15_19_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_15_19_yr_N_a_volunteer
+    title: "FEMALES_15_19_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_15_19_yr_Voluntary_work_ns
+    title: "FEMALES_15_19_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_15_19_yr_Tot
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_yr_Volunteer
+    title: "FEMALES_20_24_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_20_24_yr_N_a_volunteer
+    title: "FEMALES_20_24_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_20_24_yr_Voluntary_work_ns
+    title: "FEMALES_20_24_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_20_24_yr_Tot
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_yr_Volunteer
+    title: "FEMALES_25_34_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_25_34_yr_N_a_volunteer
+    title: "FEMALES_25_34_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_25_34_yr_Voluntary_work_ns
+    title: "FEMALES_25_34_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_25_34_yr_Tot
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_yr_Volunteer
+    title: "FEMALES_35_44_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_35_44_yr_N_a_volunteer
+    title: "FEMALES_35_44_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_35_44_yr_Voluntary_work_ns
+    title: "FEMALES_35_44_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_35_44_yr_Tot
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_yr_Volunteer
+    title: "FEMALES_45_54_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_45_54_yr_N_a_volunteer
+    title: "FEMALES_45_54_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_45_54_yr_Voluntary_work_ns
+    title: "FEMALES_45_54_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_45_54_yr_Tot
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_yr_Volunteer
+    title: "FEMALES_55_64_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_55_64_yr_N_a_volunteer
+    title: "FEMALES_55_64_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_55_64_yr_Voluntary_work_ns
+    title: "FEMALES_55_64_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_55_64_yr_Tot
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_yr_Volunteer
+    title: "FEMALES_65_74_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_65_74_yr_N_a_volunteer
+    title: "FEMALES_65_74_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_65_74_yr_Voluntary_work_ns
+    title: "FEMALES_65_74_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_65_74_yr_Tot
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_yr_Volunteer
+    title: "FEMALES_75_84_years_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_75_84_yr_N_a_volunteer
+    title: "FEMALES_75_84_years_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_75_84_yr_Voluntary_work_ns
+    title: "FEMALES_75_84_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_75_84_yr_Tot
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85ov_Volunteer
+    title: "FEMALES_85_years_and_over_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_85ov_N_a_volunteer
+    title: "FEMALES_85_years_and_over_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_85_ov_Voluntary_work_ns
+    title: "FEMALES_85_years_and_over_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_85ov_Tot
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_Volunteer
+    title: "FEMALES_Total_Volunteer"
+    description: "Volunteer|FEMALES"
+  - name: F_Tot_N_a_volunteer
+    title: "FEMALES_Total_Not_a_volunteer"
+    description: "Not a volunteer|FEMALES"
+  - name: F_Tot_Voluntary_work_ns
+    title: "FEMALES_Total_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19_yr_Volunteer
+    title: "PERSONS_15_19_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_15_19_yr_N_a_volunteer
+    title: "PERSONS_15_19_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_15_19_yr_Voluntary_work_ns
+    title: "PERSONS_15_19_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_15_19_yr_Tot
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_yr_Volunteer
+    title: "PERSONS_20_24_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_20_24_yr_N_a_volunteer
+    title: "PERSONS_20_24_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_20_24_yr_Voluntary_work_ns
+    title: "PERSONS_20_24_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_20_24_yr_Tot
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_yr_Volunteer
+    title: "PERSONS_25_34_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_25_34_yr_N_a_volunteer
+    title: "PERSONS_25_34_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_25_34_yr_Voluntary_work_ns
+    title: "PERSONS_25_34_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_25_34_yr_Tot
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_yr_Volunteer
+    title: "PERSONS_35_44_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_35_44_yr_N_a_volunteer
+    title: "PERSONS_35_44_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_35_44_yr_Voluntary_work_ns
+    title: "PERSONS_35_44_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_35_44_yr_Tot
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_yr_Volunteer
+    title: "PERSONS_45_54_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_45_54_yr_N_a_volunteer
+    title: "PERSONS_45_54_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_45_54_yr_Voluntary_work_ns
+    title: "PERSONS_45_54_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_45_54_yr_Tot
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_yr_Volunteer
+    title: "PERSONS_55_64_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_55_64_yr_N_a_volunteer
+    title: "PERSONS_55_64_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_55_64_yr_Voluntary_work_ns
+    title: "PERSONS_55_64_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_55_64_yr_Tot
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_yr_Volunteer
+    title: "PERSONS_65_74_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_65_74_yr_N_a_volunteer
+    title: "PERSONS_65_74_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_65_74_yr_Voluntary_work_ns
+    title: "PERSONS_65_74_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_65_74_yr_Tot
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_yr_Volunteer
+    title: "PERSONS_75_84_years_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_75_84_yr_N_a_volunteer
+    title: "PERSONS_75_84_years_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_75_84_yr_Voluntary_work_ns
+    title: "PERSONS_75_84_years_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_75_84_yr_Tot
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85ov_Volunteer
+    title: "PERSONS_85_years_and_over_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_85ov_N_a_volunteer
+    title: "PERSONS_85_years_and_over_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_85_ov_Voluntary_work_ns
+    title: "PERSONS_85_years_and_over_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_85ov_Tot
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_Volunteer
+    title: "PERSONS_Total_Volunteer"
+    description: "Volunteer|PERSONS"
+  - name: P_Tot_N_a_volunteer
+    title: "PERSONS_Total_Not_a_volunteer"
+    description: "Not a volunteer|PERSONS"
+  - name: P_Tot_Voluntary_work_ns
+    title: "PERSONS_Total_Voluntary_work_not_stated"
+    description: "Voluntary work not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

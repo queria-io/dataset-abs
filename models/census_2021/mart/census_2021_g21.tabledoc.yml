@@ -1,0 +1,1611 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G21 Type of Long-Term Health Condition by Selected Person Characteristics"
+description: |-
+  G21 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: COB_Aus_Arth
+    title: "Country_of_birth_Australia_Arthritis"
+    description: "Arthritis"
+  - name: COB_Aus_Asth
+    title: "Country_of_birth_Australia_Asthma"
+    description: "Asthma"
+  - name: COB_Aus_Canc_rem
+    title: "Country_of_birth_Australia_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Aus_Dem_Alzh
+    title: "Country_of_birth_Australia_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Aus_Dia_ges_dia
+    title: "Country_of_birth_Australia_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Aus_HD_HA_ang
+    title: "Country_of_birth_Australia_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Aus_Kid_dis
+    title: "Country_of_birth_Australia_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Aus_LC_COPD_emph
+    title: "Country_of_birth_Australia_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Aus_MHC_dep_anx
+    title: "Country_of_birth_Australia_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Aus_Stroke
+    title: "Country_of_birth_Australia_Stroke"
+    description: "Stroke"
+  - name: COB_Aus_oth_LTHC
+    title: "Country_of_birth_Australia_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Aus_no_LTHC
+    title: "Country_of_birth_Australia_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_AUS_LTHC_NS
+    title: "Country_of_birth_Australia_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Aus_Tot
+    title: "Country_of_birth_Australia_Total"
+    description: "Total"
+  - name: COB_Bo_Ocea_Ant_Arth
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_Ocea_Ant_Asth
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_Ocea_Ant_Can_rem
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_Ocea_Ant_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_Ocea_Ant_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_Ocea_Ant_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_Ocea_Ant_Kid_dis
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_Ocea_Ant_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_Ocea_Ant_MHC_dep_anx
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_Ocea_Ant_Stroke
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_Ocea_Ant_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_Ocea_Ant_no_LTHC
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_Ocea_Ant_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_Ocea_Ant_Tot
+    title: "Country_of_birth_Born_overseas_Other_Oceania_and_Antarctica_Total"
+    description: "Total"
+  - name: COB_Bo_UK_CI_IM_Arth
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_UK_CI_IM_Asth
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_UK_CI_IM_Can_rem
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_UK_CI_IM_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_UK_CI_IM_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_UK_CI_IM_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_UK_CI_IM_Kid_dis
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_UK_CI_IM_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_UK_CI_IM_MHC_dep_anx
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_UK_CI_IM_Stroke
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_UK_CI_IM_oth_LTHC
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_UK_CI_IM_no_LTHC
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_UK_CI_IM_LTHC_NS
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_UK_CI_IM_Tot
+    title: "Country_of_birth_Born_overseas_United_Kingdom_Channel_Islands_and_Isle_of_Man_Total"
+    description: "Total"
+  - name: COB_Bo_NW_Eu_Arth
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_NW_Eu_Asth
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_NW_Eu_Can_rem
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_NW_Eu_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_NW_Eu_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_NW_Eu_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_NW_Eu_Kid_dis
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_NW_Eu_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_NW_Eu__MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_NW_Eu_Stroke
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_NW_Eu_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_NW_Eu_no_LTHC
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_NW_Eu_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_NW_Eu_Tot
+    title: "Country_of_birth_Born_overseas_Other_North_West_Europe_Total"
+    description: "Total"
+  - name: COB_Bo_SE_Eu_Asth
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_SE_Eu_Arth
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_SE_Eu_Can_rem
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_SE_Eu_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_SE_Eu_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_SE_Eu_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_SE_Eu_Kid_dis
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_SE_Eu_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_SE_Eu_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_SE_Eu_Stroke
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_SE_Eu_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_SE_Eu_no_LTHC
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_SE_Eu_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_SE_Eu_Tot
+    title: "Country_of_birth_Born_overseas_Southern_and_Eastern_Europe_Total"
+    description: "Total"
+  - name: COB_Bo_NA_ME_Asth
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_NA_ME_Arth
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_NA_ME_Can_rem
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_NA_ME_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_NA_ME_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_NA_ME_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_NA_ME_Kid_dis
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_NA_ME_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_NA_ME_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_NA_ME_Stroke
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_NA_ME_oth_LTHC
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_NA_ME_no_LTHC
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_NA_ME_LTHC_NS
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_NA_ME_Tot
+    title: "Country_of_birth_Born_overseas_North_Africa_and_the_Middle_East_Total"
+    description: "Total"
+  - name: COB_Bo_SE_Asia_Arth
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_SE_Asia_Asth
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_SE_Asia_Can_rem
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_SE_Asia_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_SE_Asia_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_SE_Asia_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_SE_Asia_Kid_dis
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_SE_Asia_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_SE_Asia_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_SE_Asia_Stroke
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_SE_Asia_oth_LTHC
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_SE_Asia_no_LTHC
+    title: "Country_of_birth_Born_overseas_South_East_Asia_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_SE_Asia_LTHC_NS
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_SE_Asia_Tot
+    title: "Country_of_birth_Born_overseas_South_East_Asia_Total"
+    description: "Total"
+  - name: COB_Bo_NE_Asia_Arth
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_NE_Asia_Asth
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_NE_Asia_Can_rem
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_NE_Asia_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_NE_Asia_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_NE_Asia_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_NE_Asia_Kid_dis
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_NE_Asia_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_NE_Asia_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_NE_Asia_Stroke
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_NE_Asia_oth_LTHC
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_NE_Asia_no_LTHC
+    title: "Country_of_birth_Born_overseas_North_East_Asia_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_NE_Asia_LTHC_NS
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_NE_Asia_Tot
+    title: "Country_of_birth_Born_overseas_North_East_Asia_Total"
+    description: "Total"
+  - name: COB_Bo_SC_Asia_Arth
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_SC_Asia_Asth
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_SC_Asia_Can_rem
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_SC_Asia_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_SC_Asia_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_SC_Asia_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_SC_Asia_Kid_dis
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_SC_Asia_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_SC_Asia_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_SC_Asia_Stroke
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_SC_Asia_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_SC_Asia_no_LTHC
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_SC_Asia_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_SC_Asia_Tot
+    title: "Country_of_birth_Born_overseas_Southern_and_Central_Asia_Total"
+    description: "Total"
+  - name: COB_Bo_Amer_Arth
+    title: "Country_of_birth_Born_overseas_Americas_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_Amer_Asth
+    title: "Country_of_birth_Born_overseas_Americas_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_Amer_Can_rem
+    title: "Country_of_birth_Born_overseas_Americas_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_Amer_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Americas_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_Amer_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Americas_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_Amer_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Americas_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_Amer_Kid_dis
+    title: "Country_of_birth_Born_overseas_Americas_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_Amer_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Americas_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_Amer_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Americas_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_Amer_Stroke
+    title: "Country_of_birth_Born_overseas_Americas_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_Amer_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Americas_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_Amer_no_LTHC
+    title: "Country_of_birth_Born_overseas_Americas_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_Amer_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Americas_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_Amer_Tot
+    title: "Country_of_birth_Born_overseas_Americas_Total"
+    description: "Total"
+  - name: COB_Bo_SS_Afr_Arth
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_SS_Afr_Asth
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_SS_Afr_Can_rem
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_SS_Afr_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_SS_Afr_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_SS_Afr_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_SS_Afr_Kid_dis
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_SS_Afr_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_SS_Afr_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_SS_Afr_Stroke
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_SS_Afr_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_SS_Afr_no_LTHC
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_SS_Afr_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_SS_Afr_Tot
+    title: "Country_of_birth_Born_overseas_Sub_Saharan_Africa_Total"
+    description: "Total"
+  - name: COB_Bo_Tot_ob_Arth
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Arthritis"
+    description: "Arthritis"
+  - name: COB_Bo_Tot_ob_Asth
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Asthma"
+    description: "Asthma"
+  - name: COB_Bo_Tot_ob_Can_rem
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Bo_Tot_ob_Dem_Alzh
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Bo_Tot_ob_Dia_ges_dia
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Bo_Tot_ob_HD_HA_ang
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Bo_Tot_ob_Kid_dis
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Bo_Tot_ob_LC_COPD_emph
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Bo_Tot_ob_MHC_Dep_anx
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Bo_Tot_ob_Stroke
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Stroke"
+    description: "Stroke"
+  - name: COB_Bo_Tot_ob_oth_LTHC
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Bo_Tot_ob_no_LTHC
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Bo_Tot_ob_LTHC_NS
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Bo_Tot_ob_Tot
+    title: "Country_of_birth_Born_overseas_Total_overseas_born_Total"
+    description: "Total"
+  - name: COB_COB_NS_Arth
+    title: "Country_of_birth_Country_of_birth_not_stated_Arthritis"
+    description: "Arthritis"
+  - name: COB_COB_NS_Asth
+    title: "Country_of_birth_Country_of_birth_not_stated_Asthma"
+    description: "Asthma"
+  - name: COB_COB_NS_Can_rem
+    title: "Country_of_birth_Country_of_birth_not_stated_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_COB_NS_Dem_Alzh
+    title: "Country_of_birth_Country_of_birth_not_stated_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_COB_NS_Dia_ges_dia
+    title: "Country_of_birth_Country_of_birth_not_stated_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_COB_NS_HD_HA_ang
+    title: "Country_of_birth_Country_of_birth_not_stated_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_COB_NS_Kid_dis
+    title: "Country_of_birth_Country_of_birth_not_stated_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_COB_NS_LC_COPD_emph
+    title: "Country_of_birth_Country_of_birth_not_stated_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_COB_NS__MHC_Dep_anx
+    title: "Country_of_birth_Country_of_birth_not_stated_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_COB_NS_Stroke
+    title: "Country_of_birth_Country_of_birth_not_stated_Stroke"
+    description: "Stroke"
+  - name: COB_COB_NS_oth_LTHC
+    title: "Country_of_birth_Country_of_birth_not_stated_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_COB_NS_no_LTHC
+    title: "Country_of_birth_Country_of_birth_not_stated_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_COB_NS_LTHC_NS
+    title: "Country_of_birth_Country_of_birth_not_stated_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_COB_NS_Tot
+    title: "Country_of_birth_Country_of_birth_not_stated_Total"
+    description: "Total"
+  - name: COB_Tot_Arth
+    title: "Country_of_birth_Total_Arthritis"
+    description: "Arthritis"
+  - name: COB_Tot_Asth
+    title: "Country_of_birth_Total_Asthma"
+    description: "Asthma"
+  - name: COB_Tot_Can_rem
+    title: "Country_of_birth_Total_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: COB_Tot_Dem_Alzh
+    title: "Country_of_birth_Total_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: COB_Tot_Dia_ges_dia
+    title: "Country_of_birth_Total_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: COB_Tot_HD_HA_ang
+    title: "Country_of_birth_Total_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: COB_Tot_Kid_dis
+    title: "Country_of_birth_Total_Kidney_disease"
+    description: "Kidney disease"
+  - name: COB_Tot_LC_COPD_emph
+    title: "Country_of_birth_Total_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: COB_Tot_MHC_Dep_anx
+    title: "Country_of_birth_Total_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: COB_Tot_Stroke
+    title: "Country_of_birth_Total_Stroke"
+    description: "Stroke"
+  - name: COB_Tot_oth_LTHC
+    title: "Country_of_birth_Total_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: COB_Tot_no_LTHC
+    title: "Country_of_birth_Total_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: COB_Tot_LTHC_NS
+    title: "Country_of_birth_Total_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: COB_Tot_Tot
+    title: "Country_of_birth_Total_Total"
+    description: "Total"
+  - name: LFS_Emp_Arth
+    title: "Labour_force_status_Employed_Arthritis"
+    description: "Arthritis"
+  - name: LFS_Emp_Asth
+    title: "Labour_force_status_Employed_Asthma"
+    description: "Asthma"
+  - name: LFS_Emp_Can_rem
+    title: "Labour_force_status_Employed_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: LFS_Emp_Dem_Alzh
+    title: "Labour_force_status_Employed_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: LFS_Emp_Dia_ges_dia
+    title: "Labour_force_status_Employed_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: LFS_Emp_HD_HA_ang
+    title: "Labour_force_status_Employed_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: LFS_Emp_Kid_dis
+    title: "Labour_force_status_Employed_Kidney_disease"
+    description: "Kidney disease"
+  - name: LFS_Emp_LC_COPD_emph
+    title: "Labour_force_status_Employed_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: LFS_Emp_MHC_dep_anx
+    title: "Labour_force_status_Employed_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: LFS_Emp_Stroke
+    title: "Labour_force_status_Employed_Stroke"
+    description: "Stroke"
+  - name: LFS_Emp_oth_LTHC
+    title: "Labour_force_status_Employed_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: LFS_Emp_no_LTHC
+    title: "Labour_force_status_Employed_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: LFS_Emp_LTHC_NS
+    title: "Labour_force_status_Employed_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: LFS_Emp_Tot
+    title: "Labour_force_status_Employed_Total"
+    description: "Total"
+  - name: LFS_Unemp_Arth
+    title: "Labour_force_status_Unemployed_Arthritis"
+    description: "Arthritis"
+  - name: LFS_Unemp_Asth
+    title: "Labour_force_status_Unemployed_Asthma"
+    description: "Asthma"
+  - name: LFS_Unemp_Can_rem
+    title: "Labour_force_status_Unemployed_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: LFS_Unemp_Dem_Alzh
+    title: "Labour_force_status_Unemployed_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: LFS_Unemp_Dia_ges_dia
+    title: "Labour_force_status_Unemployed_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: LFS_Unemp_HD_HA_ang
+    title: "Labour_force_status_Unemployed_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: LFS_Unemp_Kid_dis
+    title: "Labour_force_status_Unemployed_Kidney_disease"
+    description: "Kidney disease"
+  - name: LFS_Unemp_LC_COPD_emph
+    title: "Labour_force_status_Unemployed_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: LFS_Unemp_MHC_dep_anx
+    title: "Labour_force_status_Unemployed_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: LFS_Unemp_Stroke
+    title: "Labour_force_status_Unemployed_Stroke"
+    description: "Stroke"
+  - name: LFS_Unemp_oth_LTHC
+    title: "Labour_force_status_Unemployed_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: LFS_Unemp_no_LTHC
+    title: "Labour_force_status_Unemployed_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: LFS_Unemp_LTHC_NS
+    title: "Labour_force_status_Unemployed_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: LFS_Unemp_Tot
+    title: "Labour_force_status_Unemployed_Total"
+    description: "Total"
+  - name: LFS_NLF_Arth
+    title: "Labour_force_status_Not_in_the_labour_force_Arthritis"
+    description: "Arthritis"
+  - name: LFS_NLF_Asth
+    title: "Labour_force_status_Not_in_the_labour_force_Asthma"
+    description: "Asthma"
+  - name: LFS_NLF_Can_rem
+    title: "Labour_force_status_Not_in_the_labour_force_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: LFS_NLF_Dem_Alzh
+    title: "Labour_force_status_Not_in_the_labour_force_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: LFS_NLF_Dia_ges_dia
+    title: "Labour_force_status_Not_in_the_labour_force_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: LFS_NLF_HD_HA_ang
+    title: "Labour_force_status_Not_in_the_labour_force_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: LFS_NLF_Kid_dis
+    title: "Labour_force_status_Not_in_the_labour_force_Kidney_disease"
+    description: "Kidney disease"
+  - name: LFS_NLF_LC_COPD_emph
+    title: "Labour_force_status_Not_in_the_labour_force_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: LFS_NLF_MHC_dep_anx
+    title: "Labour_force_status_Not_in_the_labour_force_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: LFS_NLF_Stroke
+    title: "Labour_force_status_Not_in_the_labour_force_Stroke"
+    description: "Stroke"
+  - name: LFS_NLF_oth_LTHC
+    title: "Labour_force_status_Not_in_the_labour_force_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: LFS_NLF_no_LTHC
+    title: "Labour_force_status_Not_in_the_labour_force_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: LFS_NLF_LTHC_NS
+    title: "Labour_force_status_Not_in_the_labour_force_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: LFS_NLF_Tot
+    title: "Labour_force_status_Not_in_the_labour_force_Total"
+    description: "Total"
+  - name: LFS_NS_Arth
+    title: "Labour_force_status_Labour_force_status_not_stated_Arthritis"
+    description: "Arthritis"
+  - name: LFS_NS_Asth
+    title: "Labour_force_status_Labour_force_status_not_stated_Asthma"
+    description: "Asthma"
+  - name: LFS_NS_Can_rem
+    title: "Labour_force_status_Labour_force_status_not_stated_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: LFS_NS_Dem_Alzh
+    title: "Labour_force_status_Labour_force_status_not_stated_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: LFS_NS_Dia_ges_dia
+    title: "Labour_force_status_Labour_force_status_not_stated_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: LFS_NS_HD_HA_ang
+    title: "Labour_force_status_Labour_force_status_not_stated_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: LFS_NS_Kid_dis
+    title: "Labour_force_status_Labour_force_status_not_stated_Kidney_disease"
+    description: "Kidney disease"
+  - name: LFS_NS_LC_COPD_emph
+    title: "Labour_force_status_Labour_force_status_not_stated_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: LFS_NS_MHC_dep_anx
+    title: "Labour_force_status_Labour_force_status_not_stated_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: LFS_NS_Stroke
+    title: "Labour_force_status_Labour_force_status_not_stated_Stroke"
+    description: "Stroke"
+  - name: LFS_NS_oth_LTHC
+    title: "Labour_force_status_Labour_force_status_not_stated_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: LFS_NS_no_LTHC
+    title: "Labour_force_status_Labour_force_status_not_stated_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: LFS_NS_LTHC_NS
+    title: "Labour_force_status_Labour_force_status_not_stated_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: LFS_NS_Tot
+    title: "Labour_force_status_Labour_force_status_not_stated_Total"
+    description: "Total"
+  - name: LFS_Tot_Arth
+    title: "Labour_force_status_Total_Arthritis"
+    description: "Arthritis"
+  - name: LFS_Tot_Asth
+    title: "Labour_force_status_Total_Asthma"
+    description: "Asthma"
+  - name: LFS_Tot_Can_rem
+    title: "Labour_force_status_Total_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: LFS_Tot_Dem_Alzh
+    title: "Labour_force_status_Total_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: LFS_Tot_Dia_ges_dia
+    title: "Labour_force_status_Total_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: LFS_Tot_HD_HA_ang
+    title: "Labour_force_status_Total_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: LFS_Tot_Kid_dis
+    title: "Labour_force_status_Total_Kidney_disease"
+    description: "Kidney disease"
+  - name: LFS_Tot_LC_COPD_emph
+    title: "Labour_force_status_Total_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: LFS_Tot_MHC_dep_anx
+    title: "Labour_force_status_Total_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: LFS_Tot_Stroke
+    title: "Labour_force_status_Total_Stroke"
+    description: "Stroke"
+  - name: LFS_Tot_oth_LTHC
+    title: "Labour_force_status_Total_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: LFS_Tot_no_LTHC
+    title: "Labour_force_status_Total_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: LFS_Tot_LTHC_NS
+    title: "Labour_force_status_Total_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: LFS_Tot_Tot
+    title: "Labour_force_status_Total_Total"
+    description: "Total"
+  - name: TPI_wk_NNI_Arth
+    title: "Total_personal_income_weekly_Nil_Negative_income_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_NNI_Asth
+    title: "Total_personal_income_weekly_Nil_Negative_income_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_NNI_Can_rem
+    title: "Total_personal_income_weekly_Nil_Negative_income_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_NNI_Dem_Alzh
+    title: "Total_personal_income_weekly_Nil_Negative_income_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_NNI_Dia_ges_dia
+    title: "Total_personal_income_weekly_Nil_Negative_income_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_NNI_HD_HA_ang
+    title: "Total_personal_income_weekly_Nil_Negative_income_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_NNI_Kid_dis
+    title: "Total_personal_income_weekly_Nil_Negative_income_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_NNI_LC_COPD_emph
+    title: "Total_personal_income_weekly_Nil_Negative_income_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_NNI_MHC_dep_anx
+    title: "Total_personal_income_weekly_Nil_Negative_income_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_NNI_Stroke
+    title: "Total_personal_income_weekly_Nil_Negative_income_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_NNI_oth_LTHC
+    title: "Total_personal_income_weekly_Nil_Negative_income_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_NNI_no_LTHC
+    title: "Total_personal_income_weekly_Nil_Negative_income_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_NNI_LTHC_NS
+    title: "Total_personal_income_weekly_Nil_Negative_income_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_NNI_Tot
+    title: "Total_personal_income_weekly_Nil_Negative_income_Total"
+    description: "Total"
+  - name: TPI_wk_1_299_Arth
+    title: "Total_personal_income_weekly_1_299_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_1_299_Asth
+    title: "Total_personal_income_weekly_1_299_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_1_299_Can_rem
+    title: "Total_personal_income_weekly_1_299_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_1_299_Dem_Alzh
+    title: "Total_personal_income_weekly_1_299_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_1_299_Dia_ges_dia
+    title: "Total_personal_income_weekly_1_299_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_1_299_HD_HA_ang
+    title: "Total_personal_income_weekly_1_299_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_1_299_Kid_dis
+    title: "Total_personal_income_weekly_1_299_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_1_299_LC_COPD_emph
+    title: "Total_personal_income_weekly_1_299_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_1_299_MHC_dep_anx
+    title: "Total_personal_income_weekly_1_299_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_1_299_Stroke
+    title: "Total_personal_income_weekly_1_299_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_1_299_oth_LTHC
+    title: "Total_personal_income_weekly_1_299_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_1_299_no_LTHC
+    title: "Total_personal_income_weekly_1_299_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_1_299_LTHC_NS
+    title: "Total_personal_income_weekly_1_299_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_1_299_Tot
+    title: "Total_personal_income_weekly_1_299_Total"
+    description: "Total"
+  - name: TPI_wk_300_649_Arth
+    title: "Total_personal_income_weekly_300_649_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_300_649_Asth
+    title: "Total_personal_income_weekly_300_649_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_300_649_Can_rem
+    title: "Total_personal_income_weekly_300_649_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_300_649_Dem_Alzh
+    title: "Total_personal_income_weekly_300_649_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_300_649_Dia_ges_dia
+    title: "Total_personal_income_weekly_300_649_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_300_649_HD_HA_ang
+    title: "Total_personal_income_weekly_300_649_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_300_649_Kid_dis
+    title: "Total_personal_income_weekly_300_649_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_300_649_LC_COPD_emph
+    title: "Total_personal_income_weekly_300_649_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_300_649_MHC_dep_anx
+    title: "Total_personal_income_weekly_300_649_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_300_649_Stroke
+    title: "Total_personal_income_weekly_300_649_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_300_649_oth_LTHC
+    title: "Total_personal_income_weekly_300_649_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_300_649_no_LTHC
+    title: "Total_personal_income_weekly_300_649_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_300_649_LTHC_NS
+    title: "Total_personal_income_weekly_300_649_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_300_649_Tot
+    title: "Total_personal_income_weekly_300_649_Total"
+    description: "Total"
+  - name: TPI_wk_650_999_Arth
+    title: "Total_personal_income_weekly_650_999_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_650_999_Asth
+    title: "Total_personal_income_weekly_650_999_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_650_999_Can_rem
+    title: "Total_personal_income_weekly_650_999_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_650_999_Dem_Alzh
+    title: "Total_personal_income_weekly_650_999_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_650_999_Dia_ges_dia
+    title: "Total_personal_income_weekly_650_999_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_650_999_HD_HA_ang
+    title: "Total_personal_income_weekly_650_999_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_650_999_Kid_dis
+    title: "Total_personal_income_weekly_650_999_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_650_999_LC_COPD_emph
+    title: "Total_personal_income_weekly_650_999_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_650_999_MHC_dep_anx
+    title: "Total_personal_income_weekly_650_999_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_650_999_Stroke
+    title: "Total_personal_income_weekly_650_999_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_650_999_oth_LTHC
+    title: "Total_personal_income_weekly_650_999_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_650_999_no_LTHC
+    title: "Total_personal_income_weekly_650_999_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_650_999_LTHC_NS
+    title: "Total_personal_income_weekly_650_999_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_650_999_Tot
+    title: "Total_personal_income_weekly_650_999_Total"
+    description: "Total"
+  - name: TPI_wk_1000_1749_Arth
+    title: "Total_personal_income_weekly_1000_1749_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_1000_1749_Asth
+    title: "Total_personal_income_weekly_1000_1749_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_1000_1749_Can_rem
+    title: "Total_personal_income_weekly_1000_1749_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_1000_1749_Dem_Alzh
+    title: "Total_personal_income_weekly_1000_1749_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_1000_1749_Dia_ges_dia
+    title: "Total_personal_income_weekly_1000_1749_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_1000_1749_HD_HA_ang
+    title: "Total_personal_income_weekly_1000_1749_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_1000_1749_Kid_dis
+    title: "Total_personal_income_weekly_1000_1749_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_1000_1749_LC_COPD_emph
+    title: "Total_personal_income_weekly_1000_1749_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_1000_1749_MHC_dep_anx
+    title: "Total_personal_income_weekly_1000_1749_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_1000_1749_Stroke
+    title: "Total_personal_income_weekly_1000_1749_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_1000_1749_oth_LTHC
+    title: "Total_personal_income_weekly_1000_1749_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_1000_1749_no_LTHC
+    title: "Total_personal_income_weekly_1000_1749_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_1000_1749_LTHC_NS
+    title: "Total_personal_income_weekly_1000_1749_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_1000_1749_Tot
+    title: "Total_personal_income_weekly_1000_1749_Total"
+    description: "Total"
+  - name: TPI_wk_1750_2999_Arth
+    title: "Total_personal_income_weekly_1750_2999_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_1750_2999_Asth
+    title: "Total_personal_income_weekly_1750_2999_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_1750_2999_Can_rem
+    title: "Total_personal_income_weekly_1750_2999_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_1750_2999_Dem_Alzh
+    title: "Total_personal_income_weekly_1750_2999_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_1750_2999_Dia_ges_dia
+    title: "Total_personal_income_weekly_1750_2999_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_1750_2999_HD_HA_ang
+    title: "Total_personal_income_weekly_1750_2999_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_1750_2999_Kid_dis
+    title: "Total_personal_income_weekly_1750_2999_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_1750_2999_LC_COPD_emph
+    title: "Total_personal_income_weekly_1750_2999_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_1750_2999_MHC_dep_anx
+    title: "Total_personal_income_weekly_1750_2999_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_1750_2999_Stroke
+    title: "Total_personal_income_weekly_1750_2999_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_1750_2999_oth_LTHC
+    title: "Total_personal_income_weekly_1750_2999_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_1750_2999_no_LTHC
+    title: "Total_personal_income_weekly_1750_2999_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_1750_2999_LTHC_NS
+    title: "Total_personal_income_weekly_1750_2999_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_1750_2999_Tot
+    title: "Total_personal_income_weekly_1750_2999_Total"
+    description: "Total"
+  - name: TPI_wk_3000_more_Arth
+    title: "Total_personal_income_weekly_3000_or_more_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_3000_more_Asth
+    title: "Total_personal_income_weekly_3000_or_more_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_3000_more_Can_rem
+    title: "Total_personal_income_weekly_3000_or_more_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_3000_more_Dem_Alzh
+    title: "Total_personal_income_weekly_3000_or_more_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_3000_more_Dia_ges_dia
+    title: "Total_personal_income_weekly_3000_or_more_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_3000_more_HD_HA_ang
+    title: "Total_personal_income_weekly_3000_or_more_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_3000_more_Kid_dis
+    title: "Total_personal_income_weekly_3000_or_more_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_3000_more_LC_COPD_emph
+    title: "Total_personal_income_weekly_3000_or_more_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_3000_more_MHC_dep_anx
+    title: "Total_personal_income_weekly_3000_or_more_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_3000_more_Stroke
+    title: "Total_personal_income_weekly_3000_or_more_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_3000_more_oth_LTHC
+    title: "Total_personal_income_weekly_3000_or_more_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_3000_more_no_LTHC
+    title: "Total_personal_income_weekly_3000_or_more_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_3000_more_LTHC_NS
+    title: "Total_personal_income_weekly_3000_or_more_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_3000_more_Tot
+    title: "Total_personal_income_weekly_3000_or_more_Total"
+    description: "Total"
+  - name: TPI_wk_NS_Arth
+    title: "Total_personal_income_weekly_Income_not_stated_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_NS_Asth
+    title: "Total_personal_income_weekly_Income_not_stated_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_NS_Can_rem
+    title: "Total_personal_income_weekly_Income_not_stated_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_NS_Dem_Alzh
+    title: "Total_personal_income_weekly_Income_not_stated_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_NS_Dia_ges_dia
+    title: "Total_personal_income_weekly_Income_not_stated_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_NS_HD_HA_ang
+    title: "Total_personal_income_weekly_Income_not_stated_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_NS_Kid_dis
+    title: "Total_personal_income_weekly_Income_not_stated_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_NS_LC_COPD_emph
+    title: "Total_personal_income_weekly_Income_not_stated_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_NS_MHC_dep_anx
+    title: "Total_personal_income_weekly_Income_not_stated_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_NS_Stroke
+    title: "Total_personal_income_weekly_Income_not_stated_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_NS_oth_LTHC
+    title: "Total_personal_income_weekly_Income_not_stated_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_NS_no_LTHC
+    title: "Total_personal_income_weekly_Income_not_stated_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_NS_LTHC_NS
+    title: "Total_personal_income_weekly_Income_not_stated_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_NS_Tot
+    title: "Total_personal_income_weekly_Income_not_stated_Total"
+    description: "Total"
+  - name: TPI_wk_Tot_Arth
+    title: "Total_personal_income_weekly_Total_Arthritis"
+    description: "Arthritis"
+  - name: TPI_wk_Tot_Asth
+    title: "Total_personal_income_weekly_Total_Asthma"
+    description: "Asthma"
+  - name: TPI_wk_Tot_Can_rem
+    title: "Total_personal_income_weekly_Total_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: TPI_wk_Tot_Dem_Alzh
+    title: "Total_personal_income_weekly_Total_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: TPI_wk_Tot_Dia_ges_dia
+    title: "Total_personal_income_weekly_Total_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: TPI_wk_Tot_HD_HA_ang
+    title: "Total_personal_income_weekly_Total_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: TPI_wk_Tot_Kid_dis
+    title: "Total_personal_income_weekly_Total_Kidney_disease"
+    description: "Kidney disease"
+  - name: TPI_wk_Tot_LC_COPD_emph
+    title: "Total_personal_income_weekly_Total_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: TPI_wk_Tot_MHC_dep_anx
+    title: "Total_personal_income_weekly_Total_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: TPI_wk_Tot_Stroke
+    title: "Total_personal_income_weekly_Total_Stroke"
+    description: "Stroke"
+  - name: TPI_wk_Tot_oth_LTHC
+    title: "Total_personal_income_weekly_Total_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: TPI_wk_Tot_no_LTHC
+    title: "Total_personal_income_weekly_Total_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: TPI_wk_Tot_LTHC_NS
+    title: "Total_personal_income_weekly_Total_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: TPI_wk_Tot_Total
+    title: "Total_personal_income_weekly_Total_Total"
+    description: "Total"
+  - name: CANA_HNA_Arth
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Arthritis"
+    description: "Arthritis"
+  - name: CANA_HNA_Asth
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Asthma"
+    description: "Asthma"
+  - name: CANA_HNA_Can_rem
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: CANA_HNA_Dem_Alzh
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: CANA_HNA_Dia_ges_dia
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: CANA_HNA_HD_HA_ang
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: CANA_HNA_Kid_dis
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Kidney_disease"
+    description: "Kidney disease"
+  - name: CANA_HNA_LC_COPD_emph
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: CANA_HNA_MHC_dep_anx
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: CANA_HNA_Stroke
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Stroke"
+    description: "Stroke"
+  - name: CANA_HNA_oth_LTHC
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: CANA_HNA_no_LTHC
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: CANA_HNA_LTHC_NS
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: CANA_HNA_Tot
+    title: "Core_activity_need_for_assistance_Has_need_for_assistance_Total"
+    description: "Total"
+  - name: CANA_dsnt_HNA_Arth
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Arthritis"
+    description: "Arthritis"
+  - name: CANA_dsnt_HNA_Asth
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Asthma"
+    description: "Asthma"
+  - name: CANA_dsnt_HNA_Can_rem
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: CANA_dsnt_HNA_Dem_Alzh
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: CANA_dsnt_HNA_Dis_ges_dia
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: CANA_dsnt_HNA_HD_HA_ang
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: CANA_dsnt_HNA_Kid_dis
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Kidney_disease"
+    description: "Kidney disease"
+  - name: CANA_dsnt_HNA_LC_COPD_emph
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: CANA_dsnt_HNA_MHC_dep_anx
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: CANA_dsnt_HNA_Stroke
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Stroke"
+    description: "Stroke"
+  - name: CANA_dsnt_HNA_oth_LTHC
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: CANA_dsnt_HNA_no_LTHC
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: CANA_dsnt_HNA_LTHC_NS
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: CANA_dsnt_HNA_Tot
+    title: "Core_activity_need_for_assistance_Does_not_have_a_need_for_assistance_Total"
+    description: "Total"
+  - name: CANA_NFA_NS_Arth
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Arthritis"
+    description: "Arthritis"
+  - name: CANA_NFA_NS_Asth
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Asthma"
+    description: "Asthma"
+  - name: CANA_NFA_NS_Can_rem
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: CANA_NFA_NS_Dem_Alzh
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: CANA_NFA_NS_Dia_ges_dia
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: CANA_NFA_NS_HD_HA_ang
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: CANA_NFA_NS_Kid_dis
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Kidney_disease"
+    description: "Kidney disease"
+  - name: CANA_NFA_NS_LC_COPD_emph
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: CANA_NFA_NS_MHC_dep_anx
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: CANA_NFA_NS_Stroke
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Stroke"
+    description: "Stroke"
+  - name: CANA_NFA_NS_oth_LTHC
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: CANA_NFA_NS_no_LTHC
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: CANA_NFA_NS_LTHC_NS
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: CANA_NFA_NS_Tot
+    title: "Core_activity_need_for_assistance_Need_for_assistance_not_stated_Total"
+    description: "Total"
+  - name: CANA_Tot_Arth
+    title: "Core_activity_need_for_assistance_Total_Arthritis"
+    description: "Arthritis"
+  - name: CANA_Tot_Asth
+    title: "Core_activity_need_for_assistance_Total_Asthma"
+    description: "Asthma"
+  - name: CANA_Tot_Can_rem
+    title: "Core_activity_need_for_assistance_Total_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: CANA_Tot_Dem_Alzh
+    title: "Core_activity_need_for_assistance_Total_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: CANA_Tot_Dia_ges_dia
+    title: "Core_activity_need_for_assistance_Total_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: CANA_Tot_HD_HA_ang
+    title: "Core_activity_need_for_assistance_Total_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: CANA_Tot_Kid_dis
+    title: "Core_activity_need_for_assistance_Total_Kidney_disease"
+    description: "Kidney disease"
+  - name: CANA_Tot_LC_COPD_emph
+    title: "Core_activity_need_for_assistance_Total_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: CANA_Tot_MHC_dep_anx
+    title: "Core_activity_need_for_assistance_Total_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: CANA_Tot_Stroke
+    title: "Core_activity_need_for_assistance_Total_Stroke"
+    description: "Stroke"
+  - name: CANA_Tot_oth_LTHC
+    title: "Core_activity_need_for_assistance_Total_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: CANA_Tot_no_LTHC
+    title: "Core_activity_need_for_assistance_Total_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: CANA_Tot_LTHC_NS
+    title: "Core_activity_need_for_assistance_Total_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: CANA_Tot_Tot
+    title: "Core_activity_need_for_assistance_Total_Total"
+    description: "Total"
+  - name: ADFS_CS_Arth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_CS_Asth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Asthma"
+    description: "Asthma"
+  - name: ADFS_CS_Can_rem
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_CS_Dem_Alzh
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_CS_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_CS_HD_HA_ang
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_CS_Kid_dis
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_CS_LC_COPD_emph
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_CS_MHC_dep_anx
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_CS_Stroke
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Stroke"
+    description: "Stroke"
+  - name: ADFS_CS_oth_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_CS_no_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_CS_LTHC_NS
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_CS_Tot
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Currently_serving_Total"
+    description: "Total"
+  - name: ADFS_PS_NCS_Arth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_PS_NCS_Asth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Asthma"
+    description: "Asthma"
+  - name: ADFS_PS_NCS_Can_rem
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_PS_NCS_Dem_Alzh
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_PS_NCS_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_PS_NCS_HD_HA_ang
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_PS_NCS_Kid_dis
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_PS_NCS_LC_COPD_emph
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_PS_NCSMHC_dep_anx
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_PS_NCS_Stroke
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Stroke"
+    description: "Stroke"
+  - name: ADFS_PS_NCS_oth_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_PS_NCS_no_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_PS_NCS_LTHC_NS
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_PS_NCS_Tot
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Previously_served_and_not_currently_serving_Total"
+    description: "Total"
+  - name: ADFS_Tot_Ser_Arth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_Tot_Ser_Asth
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Asthma"
+    description: "Asthma"
+  - name: ADFS_Tot_Ser_Can_rem
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_Tot_Ser_Dem_Alzh
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_Tot_Ser_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_Tot_Ser_HD_HA_ang
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_Tot_Ser_Kid_dis
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_Tot_Ser_LC_COPD_emph
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_Tot_SerMHC_dep_anx
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_Tot_Ser_Stroke
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Stroke"
+    description: "Stroke"
+  - name: ADFS_Tot_Ser_oth_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_Tot_Ser_no_LTHC
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_Tot_Ser_LTHC_NS
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_Tot_Ser_Tot
+    title: "Australian_Defence_Force_service_Has_served_in_the_Australian_Defence_Force_Total_ever_served_Total"
+    description: "Total"
+  - name: ADFS_HNS_Arth
+    title: "Australian_Defence_Force_service_Has_never_served_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_HNS_Asth
+    title: "Australian_Defence_Force_service_Has_never_served_Asthma"
+    description: "Asthma"
+  - name: ADFS_HNS_Can_rem
+    title: "Australian_Defence_Force_service_Has_never_served_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_HNS_Dem_Alzh
+    title: "Australian_Defence_Force_service_Has_never_served_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_HNS_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Has_never_served_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_HNS_HD_HA_ang
+    title: "Australian_Defence_Force_service_Has_never_served_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_HNS_Kid_dis
+    title: "Australian_Defence_Force_service_Has_never_served_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_HNS_LC_COPD_emph
+    title: "Australian_Defence_Force_service_Has_never_served_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_HNS_MHC_dep_anx
+    title: "Australian_Defence_Force_service_Has_never_served_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_HNS_Stroke
+    title: "Australian_Defence_Force_service_Has_never_served_Stroke"
+    description: "Stroke"
+  - name: ADFS_HNS_oth_LTHC
+    title: "Australian_Defence_Force_service_Has_never_served_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_HNS_no_LTHC
+    title: "Australian_Defence_Force_service_Has_never_served_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_HNS_LTHC_NS
+    title: "Australian_Defence_Force_service_Has_never_served_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_HNS_Tot
+    title: "Australian_Defence_Force_service_Has_never_served_Total"
+    description: "Total"
+  - name: ADFS_NS_Arth
+    title: "Australian_Defence_Force_service_Not_stated_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_NS_Asth
+    title: "Australian_Defence_Force_service_Not_stated_Asthma"
+    description: "Asthma"
+  - name: ADFS_NS_Can_rem
+    title: "Australian_Defence_Force_service_Not_stated_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_NS_Dem_Alzh
+    title: "Australian_Defence_Force_service_Not_stated_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_NS_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Not_stated_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_NS_HD_HA_ang
+    title: "Australian_Defence_Force_service_Not_stated_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_NS_Kid_dis
+    title: "Australian_Defence_Force_service_Not_stated_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_NS_LC_COPD_ang
+    title: "Australian_Defence_Force_service_Not_stated_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_NS_MHC_dep_anx
+    title: "Australian_Defence_Force_service_Not_stated_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_NS_Stroke
+    title: "Australian_Defence_Force_service_Not_stated_Stroke"
+    description: "Stroke"
+  - name: ADFS_NS_oth_LTHC
+    title: "Australian_Defence_Force_service_Not_stated_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_NS_no_LTHC
+    title: "Australian_Defence_Force_service_Not_stated_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_NS_LTHC_NS
+    title: "Australian_Defence_Force_service_Not_stated_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_NS_Tot
+    title: "Australian_Defence_Force_service_Not_stated_Total"
+    description: "Total"
+  - name: ADFS_Tot_Arth
+    title: "Australian_Defence_Force_service_Total_Arthritis"
+    description: "Arthritis"
+  - name: ADFS_Tot_Asth
+    title: "Australian_Defence_Force_service_Total_Asthma"
+    description: "Asthma"
+  - name: ADFS_Tot_Can_rem
+    title: "Australian_Defence_Force_service_Total_Cancer_including_remission"
+    description: "Cancer (including remission)"
+  - name: ADFS_Tot_Dem_Alzh
+    title: "Australian_Defence_Force_service_Total_Dementia_including_Alzheimers"
+    description: "Dementia (including Alzheimers)"
+  - name: ADFS_Tot_Dia_ges_dia
+    title: "Australian_Defence_Force_service_Total_Diabetes_excluding_gestational_diabetes"
+    description: "Diabetes (excluding gestational diabetes)"
+  - name: ADFS_Tot_HD_HA_ang
+    title: "Australian_Defence_Force_service_Total_Heart_disease_including_heart_attack_or_angina"
+    description: "Heart disease (including heart attack or angina)"
+  - name: ADFS_Tot_Kid_dis
+    title: "Australian_Defence_Force_service_Total_Kidney_disease"
+    description: "Kidney disease"
+  - name: ADFS_Tot_LC_COPD_emph
+    title: "Australian_Defence_Force_service_Total_Lung_condition_including_COPD_or_emphysema"
+    description: "Lung condition (including COPD or emphysema)"
+  - name: ADFS_Tot_MHC_dep_anx
+    title: "Australian_Defence_Force_service_Total_Mental_health_condition_including_depression_or_anxiety"
+    description: "Mental health condition (including depression or anxiety)"
+  - name: ADFS_Tot_Stroke
+    title: "Australian_Defence_Force_service_Total_Stroke"
+    description: "Stroke"
+  - name: ADFS_Tot_oth_LTHC
+    title: "Australian_Defence_Force_service_Total_Any_other_long_term_health_conditions"
+    description: "Any other long-term health conditions"
+  - name: ADFS_Tot_no_LTHC
+    title: "Australian_Defence_Force_service_Total_No_long_term_health_conditions"
+    description: "No long-term health conditions"
+  - name: ADFS_Tot_LTHC_NS
+    title: "Australian_Defence_Force_service_Total_Long_term_health_conditions_Not_stated"
+    description: "Not stated"
+  - name: ADFS_Tot_Tot
+    title: "Australian_Defence_Force_service_Total_Total"
+    description: "Total"

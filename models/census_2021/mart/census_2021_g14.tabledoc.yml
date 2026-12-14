@@ -1,0 +1,321 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G14 Religious Affiliation by Sex"
+description: |-
+  G14 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Buddhism_M
+    title: "Buddhism_Males"
+    description: "Males"
+  - name: Buddhism_F
+    title: "Buddhism_Females"
+    description: "Females"
+  - name: Buddhism_P
+    title: "Buddhism_Persons"
+    description: "Persons"
+  - name: Christianity_Anglican_M
+    title: "Christianity_Anglican_Males"
+    description: "Males"
+  - name: Christianity_Anglican_F
+    title: "Christianity_Anglican_Females"
+    description: "Females"
+  - name: Christianity_Anglican_P
+    title: "Christianity_Anglican_Persons"
+    description: "Persons"
+  - name: Christianity_Asyrin_Apstlic_M
+    title: "Christianity_Assyrian_Apostolic_Males"
+    description: "Males"
+  - name: Christianity_Asyrin_Apstlic_F
+    title: "Christianity_Assyrian_Apostolic_Females"
+    description: "Females"
+  - name: Christianity_Asyrin_Apstlic_P
+    title: "Christianity_Assyrian_Apostolic_Persons"
+    description: "Persons"
+  - name: Christianity_Baptist_M
+    title: "Christianity_Baptist_Males"
+    description: "Males"
+  - name: Christianity_Baptist_F
+    title: "Christianity_Baptist_Females"
+    description: "Females"
+  - name: Christianity_Baptist_P
+    title: "Christianity_Baptist_Persons"
+    description: "Persons"
+  - name: Christianity_Brethren_M
+    title: "Christianity_Brethren_Males"
+    description: "Males"
+  - name: Christianity_Brethren_F
+    title: "Christianity_Brethren_Females"
+    description: "Females"
+  - name: Christianity_Brethren_P
+    title: "Christianity_Brethren_Persons"
+    description: "Persons"
+  - name: Christianity_Catholic_M
+    title: "Christianity_Catholic_Males"
+    description: "Males"
+  - name: Christianity_Catholic_F
+    title: "Christianity_Catholic_Females"
+    description: "Females"
+  - name: Christianity_Catholic_P
+    title: "Christianity_Catholic_Persons"
+    description: "Persons"
+  - name: Christianity_Church_Christ_M
+    title: "Christianity_Churches_of_Christ_Males"
+    description: "Males"
+  - name: Christianity_Church_Christ_F
+    title: "Christianity_Churches_of_Christ_Females"
+    description: "Females"
+  - name: Christianity_Church_Christ_P
+    title: "Christianity_Churches_of_Christ_Persons"
+    description: "Persons"
+  - name: Christianity_Eastrn_Orthdox_M
+    title: "Christianity_Eastern_Orthodox_Males"
+    description: "Males"
+  - name: Christianity_Eastrn_Orthdox_F
+    title: "Christianity_Eastern_Orthodox_Females"
+    description: "Females"
+  - name: Christianity_Eastrn_Orthdox_P
+    title: "Christianity_Eastern_Orthodox_Persons"
+    description: "Persons"
+  - name: Christinty_Jehvahs_Witnses_M
+    title: "Christianity_Jehovahs_Witnesses_Males"
+    description: "Males"
+  - name: Christinty_Jehvahs_Witnses_F
+    title: "Christianity_Jehovahs_Witnesses_Females"
+    description: "Females"
+  - name: Christinty_Jehvahs_Witnses_P
+    title: "Christianity_Jehovahs_Witnesses_Persons"
+    description: "Persons"
+  - name: Christianity_Lattr_day_Snts_M
+    title: "Christianity_Latter_day_Saints_Males"
+    description: "Males"
+  - name: Christianity_Lattr_day_Snts_F
+    title: "Christianity_Latter_day_Saints_Females"
+    description: "Females"
+  - name: Christianity_Lattr_day_Snts_P
+    title: "Christianity_Latter_day_Saints_Persons"
+    description: "Persons"
+  - name: Christianity_Lutheran_M
+    title: "Christianity_Lutheran_Males"
+    description: "Males"
+  - name: Christianity_Lutheran_F
+    title: "Christianity_Lutheran_Females"
+    description: "Females"
+  - name: Christianity_Lutheran_P
+    title: "Christianity_Lutheran_Persons"
+    description: "Persons"
+  - name: Christianity_Orintal_Orthdx_M
+    title: "Christianity_Oriental_Orthodox_Males"
+    description: "Males"
+  - name: Christianity_Orintal_Orthdx_F
+    title: "Christianity_Oriental_Orthodox_Females"
+    description: "Females"
+  - name: Christianity_Orintal_Orthdx_P
+    title: "Christianity_Oriental_Orthodox_Persons"
+    description: "Persons"
+  - name: Christianity_Othr_Protestnt_M
+    title: "Christianity_Other_Protestant_Males"
+    description: "Males"
+  - name: Christianity_Othr_Protestnt_F
+    title: "Christianity_Other_Protestant_Females"
+    description: "Females"
+  - name: Christianity_Othr_Protestnt_P
+    title: "Christianity_Other_Protestant_Persons"
+    description: "Persons"
+  - name: Christianity_Pentecostal_M
+    title: "Christianity_Pentecostal_Males"
+    description: "Males"
+  - name: Christianity_Pentecostal_F
+    title: "Christianity_Pentecostal_Females"
+    description: "Females"
+  - name: Christianity_Pentecostal_P
+    title: "Christianity_Pentecostal_Persons"
+    description: "Persons"
+  - name: Christinty_Prsbytrin_Refrmd_M
+    title: "Christianity_Presbyterian_and_Reformed_Males"
+    description: "Males"
+  - name: Christinty_Prsbytrin_Refrmd_F
+    title: "Christianity_Presbyterian_and_Reformed_Females"
+    description: "Females"
+  - name: Christinty_Prsbytrin_Refrmd_P
+    title: "Christianity_Presbyterian_and_Reformed_Persons"
+    description: "Persons"
+  - name: Christianity_Salvation_Army_M
+    title: "Christianity_Salvation_Army_Males"
+    description: "Males"
+  - name: Christianity_Salvation_Army_F
+    title: "Christianity_Salvation_Army_Females"
+    description: "Females"
+  - name: Christianity_Salvation_Army_P
+    title: "Christianity_Salvation_Army_Persons"
+    description: "Persons"
+  - name: Christnty_Sevnth_dy_Advntst_M
+    title: "Christianity_Seventh_day_Adventist_Males"
+    description: "Males"
+  - name: Christnty_Sevnth_dy_Advntst_F
+    title: "Christianity_Seventh_day_Adventist_Females"
+    description: "Females"
+  - name: Christnty_Sevnth_dy_Advntst_P
+    title: "Christianity_Seventh_day_Adventist_Persons"
+    description: "Persons"
+  - name: Christianity_Uniting_Church_M
+    title: "Christianity_Uniting_Church_Males"
+    description: "Males"
+  - name: Christianity_Uniting_Church_F
+    title: "Christianity_Uniting_Church_Females"
+    description: "Females"
+  - name: Christianity_Uniting_Church_P
+    title: "Christianity_Uniting_Church_Persons"
+    description: "Persons"
+  - name: Christianity_Christian_nfd_M
+    title: "Christianity_Christianity_nfd_Males"
+    description: "Males"
+  - name: Christianity_Christian_nfd_F
+    title: "Christianity_Christianity_nfd_Females"
+    description: "Females"
+  - name: Christianity_Christian_nfd_P
+    title: "Christianity_Christianity_nfd_Persons"
+    description: "Persons"
+  - name: Christianity_Othr_Christian_M
+    title: "Christianity_Other_Christian_Males"
+    description: "Males"
+  - name: Christianity_Othr_Christian_F
+    title: "Christianity_Other_Christian_Females"
+    description: "Females"
+  - name: Christianity_Othr_Christian_P
+    title: "Christianity_Other_Christian_Persons"
+    description: "Persons"
+  - name: Christianity_Tot_M
+    title: "Christianity_Total_Males"
+    description: "Males"
+  - name: Christianity_Tot_F
+    title: "Christianity_Total_Females"
+    description: "Females"
+  - name: Christianity_Tot_P
+    title: "Christianity_Total_Persons"
+    description: "Persons"
+  - name: Hinduism_M
+    title: "Hinduism_Males"
+    description: "Males"
+  - name: Hinduism_F
+    title: "Hinduism_Females"
+    description: "Females"
+  - name: Hinduism_P
+    title: "Hinduism_Persons"
+    description: "Persons"
+  - name: Islam_M
+    title: "Islam_Males"
+    description: "Males"
+  - name: Islam_F
+    title: "Islam_Females"
+    description: "Females"
+  - name: Islam_P
+    title: "Islam_Persons"
+    description: "Persons"
+  - name: Judaism_M
+    title: "Judaism_Males"
+    description: "Males"
+  - name: Judaism_F
+    title: "Judaism_Females"
+    description: "Females"
+  - name: Judaism_P
+    title: "Judaism_Persons"
+    description: "Persons"
+  - name: Othr_Rel_Aust_Abor_Trad_Rel_M
+    title: "Other_Religions_Australian_Aboriginal_Traditional_Religions_Males"
+    description: "Males"
+  - name: Othr_Rel_Aust_Abor_Trad_Rel_F
+    title: "Other_Religions_Australian_Aboriginal_Traditional_Religions_Females"
+    description: "Females"
+  - name: Othr_Rel_Aust_Abor_Trad_Rel_P
+    title: "Other_Religions_Australian_Aboriginal_Traditional_Religions_Persons"
+    description: "Persons"
+  - name: Othr_Rel_Sikhism_M
+    title: "Other_Religions_Sikhism_Males"
+    description: "Males"
+  - name: Othr_Rel_Sikhism_F
+    title: "Other_Religions_Sikhism_Females"
+    description: "Females"
+  - name: Othr_Rel_Sikhism_P
+    title: "Other_Religions_Sikhism_Persons"
+    description: "Persons"
+  - name: Othr_Reln_Other_reln_groups_M
+    title: "Other_Religions_Other_Religious_Groups_Males"
+    description: "Males"
+  - name: Othr_Reln_Other_reln_groups_F
+    title: "Other_Religions_Other_Religious_Groups_Females"
+    description: "Females"
+  - name: Othr_Reln_Other_reln_groups_P
+    title: "Other_Religions_Other_Religious_Groups_Persons"
+    description: "Persons"
+  - name: Other_Religions_Tot_M
+    title: "Other_Religions_Total_Males"
+    description: "Males"
+  - name: Other_Religions_Tot_F
+    title: "Other_Religions_Total_Females"
+    description: "Females"
+  - name: Other_Religions_Tot_P
+    title: "Other_Religions_Total_Persons"
+    description: "Persons"
+  - name: SB_OSB_NRA_NR_M
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_No_Religion_So_described_Males"
+    description: "Males"
+  - name: SB_OSB_NRA_NR_F
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_No_Religion_So_described_Females"
+    description: "Females"
+  - name: SB_OSB_NRA_NR_P
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_No_Religion_So_described_Persons"
+    description: "Persons"
+  - name: SB_OSB_NRA_SB_M
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Secular_Beliefs_Males"
+    description: "Males"
+  - name: SB_OSB_NRA_SB_F
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Secular_Beliefs_Females"
+    description: "Females"
+  - name: SB_OSB_NRA_SB_P
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Secular_Beliefs_Persons"
+    description: "Persons"
+  - name: SB_OSB_NRA_OSB_M
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Other_Spiritual_Beliefs_Males"
+    description: "Males"
+  - name: SB_OSB_NRA_OSB_F
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Other_Spiritual_Beliefs_Females"
+    description: "Females"
+  - name: SB_OSB_NRA_OSB_P
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Other_Spiritual_Beliefs_Persons"
+    description: "Persons"
+  - name: SB_OSB_NRA_Tot_M
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Total_Males"
+    description: "Males"
+  - name: SB_OSB_NRA_Tot_F
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Total_Females"
+    description: "Females"
+  - name: SB_OSB_NRA_Tot_P
+    title: "Secular_Beliefs_and_Other_Spiritual_Beliefs_and_No_Religious_Affiliation_Total_Persons"
+    description: "Persons"
+  - name: Religious_affiliation_ns_M
+    title: "Religious_affiliation_not_stated_Males"
+    description: "Males"
+  - name: Religious_affiliation_ns_F
+    title: "Religious_affiliation_not_stated_Females"
+    description: "Females"
+  - name: Religious_affiliation_ns_P
+    title: "Religious_affiliation_not_stated_Persons"
+    description: "Persons"
+  - name: Tot_M
+    title: "Total_Males"
+    description: "Males"
+  - name: Tot_F
+    title: "Total_Females"
+    description: "Females"
+  - name: Tot_P
+    title: "Total_Persons"
+    description: "Persons"

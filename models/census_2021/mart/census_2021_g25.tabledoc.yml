@@ -1,0 +1,375 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G25 Unpaid Assistance to a Person with a Disability Health Condition or Due to Old Age by Age by Sex"
+description: |-
+  G25 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_15_19_Prvided_unpaid_assist
+    title: "MALES_15_19_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_15_19_No_unpad_asst_prvided
+    title: "MALES_15_19_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_15_19_Unpaid_assist_ns
+    title: "MALES_15_19_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_15_19_Tot
+    title: "MALES_15_19_years_Total"
+    description: "Total|MALES"
+  - name: M_20_24_Prvided_unpaid_assist
+    title: "MALES_20_24_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_20_24_No_unpad_asst_prvided
+    title: "MALES_20_24_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_20_24_Unpaid_assist_ns
+    title: "MALES_20_24_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_20_24_Tot
+    title: "MALES_20_24_years_Total"
+    description: "Total|MALES"
+  - name: M_25_34_Prvided_unpaid_assist
+    title: "MALES_25_34_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_25_34_No_unpad_asst_prvided
+    title: "MALES_25_34_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_25_34_Unpaid_assist_ns
+    title: "MALES_25_34_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_25_34_Tot
+    title: "MALES_25_34_years_Total"
+    description: "Total|MALES"
+  - name: M_35_44_Prvided_unpaid_assist
+    title: "MALES_35_44_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_35_44_No_unpad_asst_prvided
+    title: "MALES_35_44_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_35_44_Unpaid_assist_ns
+    title: "MALES_35_44_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_35_44_Tot
+    title: "MALES_35_44_years_Total"
+    description: "Total|MALES"
+  - name: M_45_54_Prvided_unpaid_assist
+    title: "MALES_45_54_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_45_54_No_unpad_asst_prvided
+    title: "MALES_45_54_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_45_54_Unpaid_assist_ns
+    title: "MALES_45_54_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_45_54_Tot
+    title: "MALES_45_54_years_Total"
+    description: "Total|MALES"
+  - name: M_55_64_Prvided_unpaid_assist
+    title: "MALES_55_64_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_55_64_No_unpad_asst_prvided
+    title: "MALES_55_64_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_55_64_Unpaid_assist_ns
+    title: "MALES_55_64_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_55_64_Tot
+    title: "MALES_55_64_years_Total"
+    description: "Total|MALES"
+  - name: M_65_74_Prvided_unpaid_assist
+    title: "MALES_65_74_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_65_74_No_unpad_asst_prvided
+    title: "MALES_65_74_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_65_74_Unpaid_assist_ns
+    title: "MALES_65_74_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_65_74_Tot
+    title: "MALES_65_74_years_Total"
+    description: "Total|MALES"
+  - name: M_75_84_Prvided_unpaid_assist
+    title: "MALES_75_84_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_75_84_No_unpad_asst_prvided
+    title: "MALES_75_84_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_75_84_Unpaid_assist_ns
+    title: "MALES_75_84_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_75_84_Tot
+    title: "MALES_75_84_years_Total"
+    description: "Total|MALES"
+  - name: M_85_ov_Prvided_unpaid_assist
+    title: "MALES_85_years_and_over_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_85_ov_No_unpad_asst_prvided
+    title: "MALES_85_years_and_over_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_85_ov_Unpaid_assist_ns
+    title: "MALES_85_years_and_over_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_85_ov_Tot
+    title: "MALES_85_years_and_over_Total"
+    description: "Total|MALES"
+  - name: M_Tot_prvided_unpaid_assist
+    title: "MALES_Total_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|MALES"
+  - name: M_Tot_No_unpaid_asst_prvided
+    title: "MALES_Total_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|MALES"
+  - name: M_Tot_Unpaid_assist_ns
+    title: "MALES_Total_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_15_19_Prvided_unpaid_assist
+    title: "FEMALES_15_19_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_15_19_No_unpad_asst_prvided
+    title: "FEMALES_15_19_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_15_19_Unpaid_assist_ns
+    title: "FEMALES_15_19_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_15_19_Tot
+    title: "FEMALES_15_19_years_Total"
+    description: "Total|FEMALES"
+  - name: F_20_24_Prvided_unpaid_assist
+    title: "FEMALES_20_24_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_20_24_No_unpad_asst_prvided
+    title: "FEMALES_20_24_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_20_24_Unpaid_assist_ns
+    title: "FEMALES_20_24_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_20_24_Tot
+    title: "FEMALES_20_24_years_Total"
+    description: "Total|FEMALES"
+  - name: F_25_34_Prvided_unpaid_assist
+    title: "FEMALES_25_34_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_25_34_No_unpad_asst_prvided
+    title: "FEMALES_25_34_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_25_34_Unpaid_assist_ns
+    title: "FEMALES_25_34_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_25_34_Tot
+    title: "FEMALES_25_34_years_Total"
+    description: "Total|FEMALES"
+  - name: F_35_44_Prvided_unpaid_assist
+    title: "FEMALES_35_44_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_35_44_No_unpad_asst_prvided
+    title: "FEMALES_35_44_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_35_44_Unpaid_assist_ns
+    title: "FEMALES_35_44_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_35_44_Tot
+    title: "FEMALES_35_44_years_Total"
+    description: "Total|FEMALES"
+  - name: F_45_54_Prvided_unpaid_assist
+    title: "FEMALES_45_54_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_45_54_No_unpad_asst_prvided
+    title: "FEMALES_45_54_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_45_54_Unpaid_assist_ns
+    title: "FEMALES_45_54_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_45_54_Tot
+    title: "FEMALES_45_54_years_Total"
+    description: "Total|FEMALES"
+  - name: F_55_64_Prvided_unpaid_assist
+    title: "FEMALES_55_64_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_55_64_No_unpad_asst_prvided
+    title: "FEMALES_55_64_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_55_64_Unpaid_assist_ns
+    title: "FEMALES_55_64_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_55_64_Tot
+    title: "FEMALES_55_64_years_Total"
+    description: "Total|FEMALES"
+  - name: F_65_74_Prvided_unpaid_assist
+    title: "FEMALES_65_74_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_65_74_No_unpad_asst_prvided
+    title: "FEMALES_65_74_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_65_74_Unpaid_assist_ns
+    title: "FEMALES_65_74_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_65_74_Tot
+    title: "FEMALES_65_74_years_Total"
+    description: "Total|FEMALES"
+  - name: F_75_84_Prvided_unpaid_assist
+    title: "FEMALES_75_84_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_75_84_No_unpad_asst_prvided
+    title: "FEMALES_75_84_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_75_84_Unpaid_assist_ns
+    title: "FEMALES_75_84_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_75_84_Tot
+    title: "FEMALES_75_84_years_Total"
+    description: "Total|FEMALES"
+  - name: F_85_ov_Prvided_unpaid_assist
+    title: "FEMALES_85_years_and_over_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_85_ov_No_unpad_asst_prvided
+    title: "FEMALES_85_years_and_over_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_85_ov_Unpaid_assist_ns
+    title: "FEMALES_85_years_and_over_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_85_ov_Tot
+    title: "FEMALES_85_years_and_over_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_prvided_unpaid_assist
+    title: "FEMALES_Total_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|FEMALES"
+  - name: F_Tot_No_unpaid_asst_prvided
+    title: "FEMALES_Total_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|FEMALES"
+  - name: F_Tot_Unpaid_assist_ns
+    title: "FEMALES_Total_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_15_19_Prvided_unpaid_assist
+    title: "PERSONS_15_19_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_15_19_No_unpad_asst_prvided
+    title: "PERSONS_15_19_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_15_19_Unpaid_assist_ns
+    title: "PERSONS_15_19_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_15_19_Tot
+    title: "PERSONS_15_19_years_Total"
+    description: "Total|PERSONS"
+  - name: P_20_24_Prvided_unpaid_assist
+    title: "PERSONS_20_24_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_20_24_No_unpad_asst_prvided
+    title: "PERSONS_20_24_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_20_24_Unpaid_assist_ns
+    title: "PERSONS_20_24_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_20_24_Tot
+    title: "PERSONS_20_24_years_Total"
+    description: "Total|PERSONS"
+  - name: P_25_34_Prvided_unpaid_assist
+    title: "PERSONS_25_34_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_25_34_No_unpad_asst_prvided
+    title: "PERSONS_25_34_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_25_34_Unpaid_assist_ns
+    title: "PERSONS_25_34_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_25_34_Tot
+    title: "PERSONS_25_34_years_Total"
+    description: "Total|PERSONS"
+  - name: P_35_44_Prvided_unpaid_assist
+    title: "PERSONS_35_44_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_35_44_No_unpad_asst_prvided
+    title: "PERSONS_35_44_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_35_44_Unpaid_assist_ns
+    title: "PERSONS_35_44_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_35_44_Tot
+    title: "PERSONS_35_44_years_Total"
+    description: "Total|PERSONS"
+  - name: P_45_54_Prvided_unpaid_assist
+    title: "PERSONS_45_54_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_45_54_No_unpad_asst_prvided
+    title: "PERSONS_45_54_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_45_54_Unpaid_assist_ns
+    title: "PERSONS_45_54_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_45_54_Tot
+    title: "PERSONS_45_54_years_Total"
+    description: "Total|PERSONS"
+  - name: P_55_64_Prvided_unpaid_assist
+    title: "PERSONS_55_64_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_55_64_No_unpad_asst_prvided
+    title: "PERSONS_55_64_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_55_64_Unpaid_assist_ns
+    title: "PERSONS_55_64_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_55_64_Tot
+    title: "PERSONS_55_64_years_Total"
+    description: "Total|PERSONS"
+  - name: P_65_74_Prvided_unpaid_assist
+    title: "PERSONS_65_74_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_65_74_No_unpad_asst_prvided
+    title: "PERSONS_65_74_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_65_74_Unpaid_assist_ns
+    title: "PERSONS_65_74_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_65_74_Tot
+    title: "PERSONS_65_74_years_Total"
+    description: "Total|PERSONS"
+  - name: P_75_84_Prvided_unpaid_assist
+    title: "PERSONS_75_84_years_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_75_84_No_unpad_asst_prvided
+    title: "PERSONS_75_84_years_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_75_84_Unpaid_assist_ns
+    title: "PERSONS_75_84_years_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_75_84_Tot
+    title: "PERSONS_75_84_years_Total"
+    description: "Total|PERSONS"
+  - name: P_85_ov_Prvided_unpaid_assist
+    title: "PERSONS_85_years_and_over_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_85_ov_No_unpad_asst_prvided
+    title: "PERSONS_85_years_and_over_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_85_ov_Unpaid_assist_ns
+    title: "PERSONS_85_years_and_over_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_85_ov_Tot
+    title: "PERSONS_85_years_and_over_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_prvided_unpaid_assist
+    title: "PERSONS_Total_Provided_unpaid_assistance"
+    description: "Provided unpaid assistance|PERSONS"
+  - name: P_Tot_No_unpaid_asst_prvided
+    title: "PERSONS_Total_No_unpaid_assistance_provided"
+    description: "No unpaid assistance provided|PERSONS"
+  - name: P_Tot_Unpaid_assist_ns
+    title: "PERSONS_Total_Unpaid_assistance_not_stated"
+    description: "Unpaid assistance not stated|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

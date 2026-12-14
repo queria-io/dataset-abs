@@ -1,0 +1,933 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G04 Age by Sex"
+description: |-
+  G04 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Age_yr_0_M
+    title: "Age_years_0_Males"
+    description: "Males"
+  - name: Age_yr_0_F
+    title: "Age_years_0_Females"
+    description: "Females"
+  - name: Age_yr_0_P
+    title: "Age_years_0_Persons"
+    description: "Persons"
+  - name: Age_yr_1_M
+    title: "Age_years_1_Males"
+    description: "Males"
+  - name: Age_yr_1_F
+    title: "Age_years_1_Females"
+    description: "Females"
+  - name: Age_yr_1_P
+    title: "Age_years_1_Persons"
+    description: "Persons"
+  - name: Age_yr_2_M
+    title: "Age_years_2_Males"
+    description: "Males"
+  - name: Age_yr_2_F
+    title: "Age_years_2_Females"
+    description: "Females"
+  - name: Age_yr_2_P
+    title: "Age_years_2_Persons"
+    description: "Persons"
+  - name: Age_yr_3_M
+    title: "Age_years_3_Males"
+    description: "Males"
+  - name: Age_yr_3_F
+    title: "Age_years_3_Females"
+    description: "Females"
+  - name: Age_yr_3_P
+    title: "Age_years_3_Persons"
+    description: "Persons"
+  - name: Age_yr_4_M
+    title: "Age_years_4_Males"
+    description: "Males"
+  - name: Age_yr_4_F
+    title: "Age_years_4_Females"
+    description: "Females"
+  - name: Age_yr_4_P
+    title: "Age_years_4_Persons"
+    description: "Persons"
+  - name: Age_yr_0_4_M
+    title: "Age_years_0_4_years_Males"
+    description: "Males"
+  - name: Age_yr_0_4_F
+    title: "Age_years_0_4_years_Females"
+    description: "Females"
+  - name: Age_yr_0_4_P
+    title: "Age_years_0_4_years_Persons"
+    description: "Persons"
+  - name: Age_yr_5_M
+    title: "Age_years_5_Males"
+    description: "Males"
+  - name: Age_yr_5_F
+    title: "Age_years_5_Females"
+    description: "Females"
+  - name: Age_yr_5_P
+    title: "Age_years_5_Persons"
+    description: "Persons"
+  - name: Age_yr_6_M
+    title: "Age_years_6_Males"
+    description: "Males"
+  - name: Age_yr_6_F
+    title: "Age_years_6_Females"
+    description: "Females"
+  - name: Age_yr_6_P
+    title: "Age_years_6_Persons"
+    description: "Persons"
+  - name: Age_yr_7_M
+    title: "Age_years_7_Males"
+    description: "Males"
+  - name: Age_yr_7_F
+    title: "Age_years_7_Females"
+    description: "Females"
+  - name: Age_yr_7_P
+    title: "Age_years_7_Persons"
+    description: "Persons"
+  - name: Age_yr_8_M
+    title: "Age_years_8_Males"
+    description: "Males"
+  - name: Age_yr_8_F
+    title: "Age_years_8_Females"
+    description: "Females"
+  - name: Age_yr_8_P
+    title: "Age_years_8_Persons"
+    description: "Persons"
+  - name: Age_yr_9_M
+    title: "Age_years_9_Males"
+    description: "Males"
+  - name: Age_yr_9_F
+    title: "Age_years_9_Females"
+    description: "Females"
+  - name: Age_yr_9_P
+    title: "Age_years_9_Persons"
+    description: "Persons"
+  - name: Age_yr_5_9_M
+    title: "Age_years_5_9_years_Males"
+    description: "Males"
+  - name: Age_yr_5_9_F
+    title: "Age_years_5_9_years_Females"
+    description: "Females"
+  - name: Age_yr_5_9_P
+    title: "Age_years_5_9_years_Persons"
+    description: "Persons"
+  - name: Age_yr_10_M
+    title: "Age_years_10_Males"
+    description: "Males"
+  - name: Age_yr_10_F
+    title: "Age_years_10_Females"
+    description: "Females"
+  - name: Age_yr_10_P
+    title: "Age_years_10_Persons"
+    description: "Persons"
+  - name: Age_yr_11_M
+    title: "Age_years_11_Males"
+    description: "Males"
+  - name: Age_yr_11_F
+    title: "Age_years_11_Females"
+    description: "Females"
+  - name: Age_yr_11_P
+    title: "Age_years_11_Persons"
+    description: "Persons"
+  - name: Age_yr_12_M
+    title: "Age_years_12_Males"
+    description: "Males"
+  - name: Age_yr_12_F
+    title: "Age_years_12_Females"
+    description: "Females"
+  - name: Age_yr_12_P
+    title: "Age_years_12_Persons"
+    description: "Persons"
+  - name: Age_yr_13_M
+    title: "Age_years_13_Males"
+    description: "Males"
+  - name: Age_yr_13_F
+    title: "Age_years_13_Females"
+    description: "Females"
+  - name: Age_yr_13_P
+    title: "Age_years_13_Persons"
+    description: "Persons"
+  - name: Age_yr_14_M
+    title: "Age_years_14_Males"
+    description: "Males"
+  - name: Age_yr_14_F
+    title: "Age_years_14_Females"
+    description: "Females"
+  - name: Age_yr_14_P
+    title: "Age_years_14_Persons"
+    description: "Persons"
+  - name: Age_yr_10_14_M
+    title: "Age_years_10_14_years_Males"
+    description: "Males"
+  - name: Age_yr_10_14_F
+    title: "Age_years_10_14_years_Females"
+    description: "Females"
+  - name: Age_yr_10_14_P
+    title: "Age_years_10_14_years_Persons"
+    description: "Persons"
+  - name: Age_yr_15_M
+    title: "Age_years_15_Males"
+    description: "Males"
+  - name: Age_yr_15_F
+    title: "Age_years_15_Females"
+    description: "Females"
+  - name: Age_yr_15_P
+    title: "Age_years_15_Persons"
+    description: "Persons"
+  - name: Age_yr_16_M
+    title: "Age_years_16_Males"
+    description: "Males"
+  - name: Age_yr_16_F
+    title: "Age_years_16_Females"
+    description: "Females"
+  - name: Age_yr_16_P
+    title: "Age_years_16_Persons"
+    description: "Persons"
+  - name: Age_yr_17_M
+    title: "Age_years_17_Males"
+    description: "Males"
+  - name: Age_yr_17_F
+    title: "Age_years_17_Females"
+    description: "Females"
+  - name: Age_yr_17_P
+    title: "Age_years_17_Persons"
+    description: "Persons"
+  - name: Age_yr_18_M
+    title: "Age_years_18_Males"
+    description: "Males"
+  - name: Age_yr_18_F
+    title: "Age_years_18_Females"
+    description: "Females"
+  - name: Age_yr_18_P
+    title: "Age_years_18_Persons"
+    description: "Persons"
+  - name: Age_yr_19_M
+    title: "Age_years_19_Males"
+    description: "Males"
+  - name: Age_yr_19_F
+    title: "Age_years_19_Females"
+    description: "Females"
+  - name: Age_yr_19_P
+    title: "Age_years_19_Persons"
+    description: "Persons"
+  - name: Age_yr_15_19_M
+    title: "Age_years_15_19_years_Males"
+    description: "Males"
+  - name: Age_yr_15_19_F
+    title: "Age_years_15_19_years_Females"
+    description: "Females"
+  - name: Age_yr_15_19_P
+    title: "Age_years_15_19_years_Persons"
+    description: "Persons"
+  - name: Age_yr_20_M
+    title: "Age_years_20_Males"
+    description: "Males"
+  - name: Age_yr_20_F
+    title: "Age_years_20_Females"
+    description: "Females"
+  - name: Age_yr_20_P
+    title: "Age_years_20_Persons"
+    description: "Persons"
+  - name: Age_yr_21_M
+    title: "Age_years_21_Males"
+    description: "Males"
+  - name: Age_yr_21_F
+    title: "Age_years_21_Females"
+    description: "Females"
+  - name: Age_yr_21_P
+    title: "Age_years_21_Persons"
+    description: "Persons"
+  - name: Age_yr_22_M
+    title: "Age_years_22_Males"
+    description: "Males"
+  - name: Age_yr_22_F
+    title: "Age_years_22_Females"
+    description: "Females"
+  - name: Age_yr_22_P
+    title: "Age_years_22_Persons"
+    description: "Persons"
+  - name: Age_yr_23_M
+    title: "Age_years_23_Males"
+    description: "Males"
+  - name: Age_yr_23_F
+    title: "Age_years_23_Females"
+    description: "Females"
+  - name: Age_yr_23_P
+    title: "Age_years_23_Persons"
+    description: "Persons"
+  - name: Age_yr_24_M
+    title: "Age_years_24_Males"
+    description: "Males"
+  - name: Age_yr_24_F
+    title: "Age_years_24_Females"
+    description: "Females"
+  - name: Age_yr_24_P
+    title: "Age_years_24_Persons"
+    description: "Persons"
+  - name: Age_yr_20_24_M
+    title: "Age_years_20_24_years_Males"
+    description: "Males"
+  - name: Age_yr_20_24_F
+    title: "Age_years_20_24_years_Females"
+    description: "Females"
+  - name: Age_yr_20_24_P
+    title: "Age_years_20_24_years_Persons"
+    description: "Persons"
+  - name: Age_yr_25_M
+    title: "Age_years_25_Males"
+    description: "Males"
+  - name: Age_yr_25_F
+    title: "Age_years_25_Females"
+    description: "Females"
+  - name: Age_yr_25_P
+    title: "Age_years_25_Persons"
+    description: "Persons"
+  - name: Age_yr_26_M
+    title: "Age_years_26_Males"
+    description: "Males"
+  - name: Age_yr_26_F
+    title: "Age_years_26_Females"
+    description: "Females"
+  - name: Age_yr_26_P
+    title: "Age_years_26_Persons"
+    description: "Persons"
+  - name: Age_yr_27_M
+    title: "Age_years_27_Males"
+    description: "Males"
+  - name: Age_yr_27_F
+    title: "Age_years_27_Females"
+    description: "Females"
+  - name: Age_yr_27_P
+    title: "Age_years_27_Persons"
+    description: "Persons"
+  - name: Age_yr_28_M
+    title: "Age_years_28_Males"
+    description: "Males"
+  - name: Age_yr_28_F
+    title: "Age_years_28_Females"
+    description: "Females"
+  - name: Age_yr_28_P
+    title: "Age_years_28_Persons"
+    description: "Persons"
+  - name: Age_yr_29_M
+    title: "Age_years_29_Males"
+    description: "Males"
+  - name: Age_yr_29_F
+    title: "Age_years_29_Females"
+    description: "Females"
+  - name: Age_yr_29_P
+    title: "Age_years_29_Persons"
+    description: "Persons"
+  - name: Age_yr_25_29_M
+    title: "Age_years_25_29_years_Males"
+    description: "Males"
+  - name: Age_yr_25_29_F
+    title: "Age_years_25_29_years_Females"
+    description: "Females"
+  - name: Age_yr_25_29_P
+    title: "Age_years_25_29_years_Persons"
+    description: "Persons"
+  - name: Age_yr_30_M
+    title: "Age_years_30_Males"
+    description: "Males"
+  - name: Age_yr_30_F
+    title: "Age_years_30_Females"
+    description: "Females"
+  - name: Age_yr_30_P
+    title: "Age_years_30_Persons"
+    description: "Persons"
+  - name: Age_yr_31_M
+    title: "Age_years_31_Males"
+    description: "Males"
+  - name: Age_yr_31_F
+    title: "Age_years_31_Females"
+    description: "Females"
+  - name: Age_yr_31_P
+    title: "Age_years_31_Persons"
+    description: "Persons"
+  - name: Age_yr_32_M
+    title: "Age_years_32_Males"
+    description: "Males"
+  - name: Age_yr_32_F
+    title: "Age_years_32_Females"
+    description: "Females"
+  - name: Age_yr_32_P
+    title: "Age_years_32_Persons"
+    description: "Persons"
+  - name: Age_yr_33_M
+    title: "Age_years_33_Males"
+    description: "Males"
+  - name: Age_yr_33_F
+    title: "Age_years_33_Females"
+    description: "Females"
+  - name: Age_yr_33_P
+    title: "Age_years_33_Persons"
+    description: "Persons"
+  - name: Age_yr_34_M
+    title: "Age_years_34_Males"
+    description: "Males"
+  - name: Age_yr_34_F
+    title: "Age_years_34_Females"
+    description: "Females"
+  - name: Age_yr_34_P
+    title: "Age_years_34_Persons"
+    description: "Persons"
+  - name: Age_yr_30_34_M
+    title: "Age_years_30_34_years_Males"
+    description: "Males"
+  - name: Age_yr_30_34_F
+    title: "Age_years_30_34_years_Females"
+    description: "Females"
+  - name: Age_yr_30_34_P
+    title: "Age_years_30_34_years_Persons"
+    description: "Persons"
+  - name: Age_yr_35_M
+    title: "Age_years_35_Males"
+    description: "Males"
+  - name: Age_yr_35_F
+    title: "Age_years_35_Females"
+    description: "Females"
+  - name: Age_yr_35_P
+    title: "Age_years_35_Persons"
+    description: "Persons"
+  - name: Age_yr_36_M
+    title: "Age_years_36_Males"
+    description: "Males"
+  - name: Age_yr_36_F
+    title: "Age_years_36_Females"
+    description: "Females"
+  - name: Age_yr_36_P
+    title: "Age_years_36_Persons"
+    description: "Persons"
+  - name: Age_yr_37_M
+    title: "Age_years_37_Males"
+    description: "Males"
+  - name: Age_yr_37_F
+    title: "Age_years_37_Females"
+    description: "Females"
+  - name: Age_yr_37_P
+    title: "Age_years_37_Persons"
+    description: "Persons"
+  - name: Age_yr_38_M
+    title: "Age_years_38_Males"
+    description: "Males"
+  - name: Age_yr_38_F
+    title: "Age_years_38_Females"
+    description: "Females"
+  - name: Age_yr_38_P
+    title: "Age_years_38_Persons"
+    description: "Persons"
+  - name: Age_yr_39_M
+    title: "Age_years_39_Males"
+    description: "Males"
+  - name: Age_yr_39_F
+    title: "Age_years_39_Females"
+    description: "Females"
+  - name: Age_yr_39_P
+    title: "Age_years_39_Persons"
+    description: "Persons"
+  - name: Age_yr_35_39_M
+    title: "Age_years_35_39_years_Males"
+    description: "Males"
+  - name: Age_yr_35_39_F
+    title: "Age_years_35_39_years_Females"
+    description: "Females"
+  - name: Age_yr_35_39_P
+    title: "Age_years_35_39_years_Persons"
+    description: "Persons"
+  - name: Age_yr_40_M
+    title: "Age_years_40_Males"
+    description: "Males"
+  - name: Age_yr_40_F
+    title: "Age_years_40_Females"
+    description: "Females"
+  - name: Age_yr_40_P
+    title: "Age_years_40_Persons"
+    description: "Persons"
+  - name: Age_yr_41_M
+    title: "Age_years_41_Males"
+    description: "Males"
+  - name: Age_yr_41_F
+    title: "Age_years_41_Females"
+    description: "Females"
+  - name: Age_yr_41_P
+    title: "Age_years_41_Persons"
+    description: "Persons"
+  - name: Age_yr_42_M
+    title: "Age_years_42_Males"
+    description: "Males"
+  - name: Age_yr_42_F
+    title: "Age_years_42_Females"
+    description: "Females"
+  - name: Age_yr_42_P
+    title: "Age_years_42_Persons"
+    description: "Persons"
+  - name: Age_yr_43_M
+    title: "Age_years_43_Males"
+    description: "Males"
+  - name: Age_yr_43_F
+    title: "Age_years_43_Females"
+    description: "Females"
+  - name: Age_yr_43_P
+    title: "Age_years_43_Persons"
+    description: "Persons"
+  - name: Age_yr_44_M
+    title: "Age_years_44_Males"
+    description: "Males"
+  - name: Age_yr_44_F
+    title: "Age_years_44_Females"
+    description: "Females"
+  - name: Age_yr_44_P
+    title: "Age_years_44_Persons"
+    description: "Persons"
+  - name: Age_yr_40_44_M
+    title: "Age_years_40_44_years_Males"
+    description: "Males"
+  - name: Age_yr_40_44_F
+    title: "Age_years_40_44_years_Females"
+    description: "Females"
+  - name: Age_yr_40_44_P
+    title: "Age_years_40_44_years_Persons"
+    description: "Persons"
+  - name: Age_yr_45_M
+    title: "Age_years_45_Males"
+    description: "Males"
+  - name: Age_yr_45_F
+    title: "Age_years_45_Females"
+    description: "Females"
+  - name: Age_yr_45_P
+    title: "Age_years_45_Persons"
+    description: "Persons"
+  - name: Age_yr_46_M
+    title: "Age_years_46_Males"
+    description: "Males"
+  - name: Age_yr_46_F
+    title: "Age_years_46_Females"
+    description: "Females"
+  - name: Age_yr_46_P
+    title: "Age_years_46_Persons"
+    description: "Persons"
+  - name: Age_yr_47_M
+    title: "Age_years_47_Males"
+    description: "Males"
+  - name: Age_yr_47_F
+    title: "Age_years_47_Females"
+    description: "Females"
+  - name: Age_yr_47_P
+    title: "Age_years_47_Persons"
+    description: "Persons"
+  - name: Age_yr_48_M
+    title: "Age_years_48_Males"
+    description: "Males"
+  - name: Age_yr_48_F
+    title: "Age_years_48_Females"
+    description: "Females"
+  - name: Age_yr_48_P
+    title: "Age_years_48_Persons"
+    description: "Persons"
+  - name: Age_yr_49_M
+    title: "Age_years_49_Males"
+    description: "Males"
+  - name: Age_yr_49_F
+    title: "Age_years_49_Females"
+    description: "Females"
+  - name: Age_yr_49_P
+    title: "Age_years_49_Persons"
+    description: "Persons"
+  - name: Age_yr_45_49_M
+    title: "Age_years_45_49_years_Males"
+    description: "Males"
+  - name: Age_yr_45_49_F
+    title: "Age_years_45_49_years_Females"
+    description: "Females"
+  - name: Age_yr_45_49_P
+    title: "Age_years_45_49_years_Persons"
+    description: "Persons"
+  - name: Age_yr_50_M
+    title: "Age_years_50_Males"
+    description: "Males"
+  - name: Age_yr_50_F
+    title: "Age_years_50_Females"
+    description: "Females"
+  - name: Age_yr_50_P
+    title: "Age_years_50_Persons"
+    description: "Persons"
+  - name: Age_yr_51_M
+    title: "Age_years_51_Males"
+    description: "Males"
+  - name: Age_yr_51_F
+    title: "Age_years_51_Females"
+    description: "Females"
+  - name: Age_yr_51_P
+    title: "Age_years_51_Persons"
+    description: "Persons"
+  - name: Age_yr_52_M
+    title: "Age_years_52_Males"
+    description: "Males"
+  - name: Age_yr_52_F
+    title: "Age_years_52_Females"
+    description: "Females"
+  - name: Age_yr_52_P
+    title: "Age_years_52_Persons"
+    description: "Persons"
+  - name: Age_yr_53_M
+    title: "Age_years_53_Males"
+    description: "Males"
+  - name: Age_yr_53_F
+    title: "Age_years_53_Females"
+    description: "Females"
+  - name: Age_yr_53_P
+    title: "Age_years_53_Persons"
+    description: "Persons"
+  - name: Age_yr_54_M
+    title: "Age_years_54_Males"
+    description: "Males"
+  - name: Age_yr_54_F
+    title: "Age_years_54_Females"
+    description: "Females"
+  - name: Age_yr_54_P
+    title: "Age_years_54_Persons"
+    description: "Persons"
+  - name: Age_yr_50_54_M
+    title: "Age_years_50_54_years_Males"
+    description: "Males"
+  - name: Age_yr_50_54_F
+    title: "Age_years_50_54_years_Females"
+    description: "Females"
+  - name: Age_yr_50_54_P
+    title: "Age_years_50_54_years_Persons"
+    description: "Persons"
+  - name: Age_yr_55_M
+    title: "Age_years_55_Males"
+    description: "Males"
+  - name: Age_yr_55_F
+    title: "Age_years_55_Females"
+    description: "Females"
+  - name: Age_yr_55_P
+    title: "Age_years_55_Persons"
+    description: "Persons"
+  - name: Age_yr_56_M
+    title: "Age_years_56_Males"
+    description: "Males"
+  - name: Age_yr_56_F
+    title: "Age_years_56_Females"
+    description: "Females"
+  - name: Age_yr_56_P
+    title: "Age_years_56_Persons"
+    description: "Persons"
+  - name: Age_yr_57_M
+    title: "Age_years_57_Males"
+    description: "Males"
+  - name: Age_yr_57_F
+    title: "Age_years_57_Females"
+    description: "Females"
+  - name: Age_yr_57_P
+    title: "Age_years_57_Persons"
+    description: "Persons"
+  - name: Age_yr_58_M
+    title: "Age_years_58_Males"
+    description: "Males"
+  - name: Age_yr_58_F
+    title: "Age_years_58_Females"
+    description: "Females"
+  - name: Age_yr_58_P
+    title: "Age_years_58_Persons"
+    description: "Persons"
+  - name: Age_yr_59_M
+    title: "Age_years_59_Males"
+    description: "Males"
+  - name: Age_yr_59_F
+    title: "Age_years_59_Females"
+    description: "Females"
+  - name: Age_yr_59_P
+    title: "Age_years_59_Persons"
+    description: "Persons"
+  - name: Age_yr_55_59_M
+    title: "Age_years_55_59_years_Males"
+    description: "Males"
+  - name: Age_yr_55_59_F
+    title: "Age_years_55_59_years_Females"
+    description: "Females"
+  - name: Age_yr_55_59_P
+    title: "Age_years_55_59_years_Persons"
+    description: "Persons"
+  - name: Age_yr_60_M
+    title: "Age_years_60_Males"
+    description: "Males"
+  - name: Age_yr_60_F
+    title: "Age_years_60_Females"
+    description: "Females"
+  - name: Age_yr_60_P
+    title: "Age_years_60_Persons"
+    description: "Persons"
+  - name: Age_yr_61_M
+    title: "Age_years_61_Males"
+    description: "Males"
+  - name: Age_yr_61_F
+    title: "Age_years_61_Females"
+    description: "Females"
+  - name: Age_yr_61_P
+    title: "Age_years_61_Persons"
+    description: "Persons"
+  - name: Age_yr_62_M
+    title: "Age_years_62_Males"
+    description: "Males"
+  - name: Age_yr_62_F
+    title: "Age_years_62_Females"
+    description: "Females"
+  - name: Age_yr_62_P
+    title: "Age_years_62_Persons"
+    description: "Persons"
+  - name: Age_yr_63_M
+    title: "Age_years_63_Males"
+    description: "Males"
+  - name: Age_yr_63_F
+    title: "Age_years_63_Females"
+    description: "Females"
+  - name: Age_yr_63_P
+    title: "Age_years_63_Persons"
+    description: "Persons"
+  - name: Age_yr_64_M
+    title: "Age_years_64_Males"
+    description: "Males"
+  - name: Age_yr_64_F
+    title: "Age_years_64_Females"
+    description: "Females"
+  - name: Age_yr_64_P
+    title: "Age_years_64_Persons"
+    description: "Persons"
+  - name: Age_yr_60_64_M
+    title: "Age_years_60_64_years_Males"
+    description: "Males"
+  - name: Age_yr_60_64_F
+    title: "Age_years_60_64_years_Females"
+    description: "Females"
+  - name: Age_yr_60_64_P
+    title: "Age_years_60_64_years_Persons"
+    description: "Persons"
+  - name: Age_yr_65_M
+    title: "Age_years_65_Males"
+    description: "Males"
+  - name: Age_yr_65_F
+    title: "Age_years_65_Females"
+    description: "Females"
+  - name: Age_yr_65_P
+    title: "Age_years_65_Persons"
+    description: "Persons"
+  - name: Age_yr_66_M
+    title: "Age_years_66_Males"
+    description: "Males"
+  - name: Age_yr_66_F
+    title: "Age_years_66_Females"
+    description: "Females"
+  - name: Age_yr_66_P
+    title: "Age_years_66_Persons"
+    description: "Persons"
+  - name: Age_yr_67_M
+    title: "Age_years_67_Males"
+    description: "Males"
+  - name: Age_yr_67_F
+    title: "Age_years_67_Females"
+    description: "Females"
+  - name: Age_yr_67_P
+    title: "Age_years_67_Persons"
+    description: "Persons"
+  - name: Age_yr_68_M
+    title: "Age_years_68_Males"
+    description: "Males"
+  - name: Age_yr_68_F
+    title: "Age_years_68_Females"
+    description: "Females"
+  - name: Age_yr_68_P
+    title: "Age_years_68_Persons"
+    description: "Persons"
+  - name: Age_yr_69_M
+    title: "Age_years_69_Males"
+    description: "Males"
+  - name: Age_yr_69_F
+    title: "Age_years_69_Females"
+    description: "Females"
+  - name: Age_yr_69_P
+    title: "Age_years_69_Persons"
+    description: "Persons"
+  - name: Age_yr_65_69_M
+    title: "Age_years_65_69_years_Males"
+    description: "Males"
+  - name: Age_yr_65_69_F
+    title: "Age_years_65_69_years_Females"
+    description: "Females"
+  - name: Age_yr_65_69_P
+    title: "Age_years_65_69_years_Persons"
+    description: "Persons"
+  - name: Age_yr_70_M
+    title: "Age_years_70_Males"
+    description: "Males"
+  - name: Age_yr_70_F
+    title: "Age_years_70_Females"
+    description: "Females"
+  - name: Age_yr_70_P
+    title: "Age_years_70_Persons"
+    description: "Persons"
+  - name: Age_yr_71_M
+    title: "Age_years_71_Males"
+    description: "Males"
+  - name: Age_yr_71_F
+    title: "Age_years_71_Females"
+    description: "Females"
+  - name: Age_yr_71_P
+    title: "Age_years_71_Persons"
+    description: "Persons"
+  - name: Age_yr_72_M
+    title: "Age_years_72_Males"
+    description: "Males"
+  - name: Age_yr_72_F
+    title: "Age_years_72_Females"
+    description: "Females"
+  - name: Age_yr_72_P
+    title: "Age_years_72_Persons"
+    description: "Persons"
+  - name: Age_yr_73_M
+    title: "Age_years_73_Males"
+    description: "Males"
+  - name: Age_yr_73_F
+    title: "Age_years_73_Females"
+    description: "Females"
+  - name: Age_yr_73_P
+    title: "Age_years_73_Persons"
+    description: "Persons"
+  - name: Age_yr_74_M
+    title: "Age_years_74_Males"
+    description: "Males"
+  - name: Age_yr_74_F
+    title: "Age_years_74_Females"
+    description: "Females"
+  - name: Age_yr_74_P
+    title: "Age_years_74_Persons"
+    description: "Persons"
+  - name: Age_yr_70_74_M
+    title: "Age_years_70_74_years_Males"
+    description: "Males"
+  - name: Age_yr_70_74_F
+    title: "Age_years_70_74_years_Females"
+    description: "Females"
+  - name: Age_yr_70_74_P
+    title: "Age_years_70_74_years_Persons"
+    description: "Persons"
+  - name: Age_yr_75_M
+    title: "Age_years_75_Males"
+    description: "Males"
+  - name: Age_yr_75_F
+    title: "Age_years_75_Females"
+    description: "Females"
+  - name: Age_yr_75_P
+    title: "Age_years_75_Persons"
+    description: "Persons"
+  - name: Age_yr_76_M
+    title: "Age_years_76_Males"
+    description: "Males"
+  - name: Age_yr_76_F
+    title: "Age_years_76_Females"
+    description: "Females"
+  - name: Age_yr_76_P
+    title: "Age_years_76_Persons"
+    description: "Persons"
+  - name: Age_yr_77_M
+    title: "Age_years_77_Males"
+    description: "Males"
+  - name: Age_yr_77_F
+    title: "Age_years_77_Females"
+    description: "Females"
+  - name: Age_yr_77_P
+    title: "Age_years_77_Persons"
+    description: "Persons"
+  - name: Age_yr_78_M
+    title: "Age_years_78_Males"
+    description: "Males"
+  - name: Age_yr_78_F
+    title: "Age_years_78_Females"
+    description: "Females"
+  - name: Age_yr_78_P
+    title: "Age_years_78_Persons"
+    description: "Persons"
+  - name: Age_yr_79_M
+    title: "Age_years_79_Males"
+    description: "Males"
+  - name: Age_yr_79_F
+    title: "Age_years_79_Females"
+    description: "Females"
+  - name: Age_yr_79_P
+    title: "Age_years_79_Persons"
+    description: "Persons"
+  - name: Age_yr_75_79_M
+    title: "Age_years_75_79_years_Males"
+    description: "Males"
+  - name: Age_yr_75_79_F
+    title: "Age_years_75_79_years_Females"
+    description: "Females"
+  - name: Age_yr_75_79_P
+    title: "Age_years_75_79_years_Persons"
+    description: "Persons"
+  - name: Age_yr_80_84_M
+    title: "Age_years_80_84_years_Males"
+    description: "Males"
+  - name: Age_yr_80_84_F
+    title: "Age_years_80_84_years_Females"
+    description: "Females"
+  - name: Age_yr_80_84_P
+    title: "Age_years_80_84_years_Persons"
+    description: "Persons"
+  - name: Age_yr_85_89_M
+    title: "Age_years_85_89_years_Males"
+    description: "Males"
+  - name: Age_yr_85_89_F
+    title: "Age_years_85_89_years_Females"
+    description: "Females"
+  - name: Age_yr_85_89_P
+    title: "Age_years_85_89_years_Persons"
+    description: "Persons"
+  - name: Age_yr_90_94_M
+    title: "Age_years_90_94_years_Males"
+    description: "Males"
+  - name: Age_yr_90_94_F
+    title: "Age_years_90_94_years_Females"
+    description: "Females"
+  - name: Age_yr_90_94_P
+    title: "Age_years_90_94_years_Persons"
+    description: "Persons"
+  - name: Age_yr_95_99_M
+    title: "Age_years_95_99_years_Males"
+    description: "Males"
+  - name: Age_yr_95_99_F
+    title: "Age_years_95_99_years_Females"
+    description: "Females"
+  - name: Age_yr_95_99_P
+    title: "Age_years_95_99_years_Persons"
+    description: "Persons"
+  - name: Age_yr_100_yr_over_M
+    title: "Age_years_100_years_and_over_Males"
+    description: "Males"
+  - name: Age_yr_100_yr_over_F
+    title: "Age_years_100_years_and_over_Females"
+    description: "Females"
+  - name: Age_yr_100_yr_over_P
+    title: "Age_years_100_years_and_over_Persons"
+    description: "Persons"
+  - name: Tot_M
+    title: "Total_Males"
+    description: "Males"
+  - name: Tot_F
+    title: "Total_Females"
+    description: "Females"
+  - name: Tot_P
+    title: "Total_Persons"
+    description: "Persons"

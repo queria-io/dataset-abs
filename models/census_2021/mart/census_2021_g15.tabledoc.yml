@@ -1,0 +1,267 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G15 Type of Educational Institution Attending (Full-time/Part-Time Student Status by Age) by Sex"
+description: |-
+  G15 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons attending an educational institution.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Preschool_M
+    title: "Preschool_Males"
+    description: "Males"
+  - name: Preschool_F
+    title: "Preschool_Females"
+    description: "Females"
+  - name: Preschool_P
+    title: "Preschool_Persons"
+    description: "Persons"
+  - name: Primary_Government_M
+    title: "Primary_Government_Males"
+    description: "Males"
+  - name: Primary_Government_F
+    title: "Primary_Government_Females"
+    description: "Females"
+  - name: Primary_Government_P
+    title: "Primary_Government_Persons"
+    description: "Persons"
+  - name: Primary_Catholic_M
+    title: "Primary_Catholic_Males"
+    description: "Males"
+  - name: Primary_Catholic_F
+    title: "Primary_Catholic_Females"
+    description: "Females"
+  - name: Primary_Catholic_P
+    title: "Primary_Catholic_Persons"
+    description: "Persons"
+  - name: Primry_Othr_non_Govt_M
+    title: "Primary_Other_non_Government_Males"
+    description: "Males"
+  - name: Primry_Othr_non_Govt_F
+    title: "Primary_Other_non_Government_Females"
+    description: "Females"
+  - name: Primry_Othr_non_Govt_P
+    title: "Primary_Other_non_Government_Persons"
+    description: "Persons"
+  - name: Primary_Tot_Primary_M
+    title: "Primary_Total_Primary_Males"
+    description: "Males"
+  - name: Primary_Tot_Primary_F
+    title: "Primary_Total_Primary_Females"
+    description: "Females"
+  - name: Primary_Tot_Primary_P
+    title: "Primary_Total_Primary_Persons"
+    description: "Persons"
+  - name: Secondary_Government_M
+    title: "Secondary_Government_Males"
+    description: "Males"
+  - name: Secondary_Government_F
+    title: "Secondary_Government_Females"
+    description: "Females"
+  - name: Secondary_Government_P
+    title: "Secondary_Government_Persons"
+    description: "Persons"
+  - name: Secondary_Catholic_M
+    title: "Secondary_Catholic_Males"
+    description: "Males"
+  - name: Secondary_Catholic_F
+    title: "Secondary_Catholic_Females"
+    description: "Females"
+  - name: Secondary_Catholic_P
+    title: "Secondary_Catholic_Persons"
+    description: "Persons"
+  - name: Secondary_Other_non_Govt_M
+    title: "Secondary_Other_non_Government_Males"
+    description: "Males"
+  - name: Secondary_Other_non_Govt_F
+    title: "Secondary_Other_non_Government_Females"
+    description: "Females"
+  - name: Secondary_Other_non_Govt_P
+    title: "Secondary_Other_non_Government_Persons"
+    description: "Persons"
+  - name: Secondary_Tot_Secondary_M
+    title: "Secondary_Total_Secondary_Males"
+    description: "Males"
+  - name: Secondary_Tot_Secondary_F
+    title: "Secondary_Total_Secondary_Females"
+    description: "Females"
+  - name: Secondary_Tot_Secondary_P
+    title: "Secondary_Total_Secondary_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_Ft_15_24_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_15_24_years_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_Ft_15_24_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_15_24_years_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_Ft_15_24_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_15_24_years_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_Ft_25_ov_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_25_years_and_over_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_Ft_25_ov_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_25_years_and_over_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_Ft_25_ov_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_student_Aged_25_years_and_over_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_Pt_15_24_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_15_24_years_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_Pt_15_24_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_15_24_years_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_Pt_15_24_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_15_24_years_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_Pt_25_ov_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_25_years_and_over_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_Pt_25_ov_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_25_years_and_over_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_Pt_25_ov_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Part_time_student_Aged_25_years_and_over_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_F_Pt_ns_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_Part_time_student_status_not_stated_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_F_Pt_ns_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_Part_time_student_status_not_stated_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_F_Pt_ns_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Full_time_Part_time_student_status_not_stated_Persons"
+    description: "Persons"
+  - name: Tert_Voc_edu_Tot_M
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Total_Males"
+    description: "Males"
+  - name: Tert_Voc_edu_Tot_F
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Total_Females"
+    description: "Females"
+  - name: Tert_Voc_edu_Tot_P
+    title: "Tertiary_Vocational_education_including_TAFE_and_private_training_providers_Total_Persons"
+    description: "Persons"
+  - name: Tert_Uni_oth_h_edu_Ft_15_24_M
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_15_24_years_Males"
+    description: "Males"
+  - name: Tert_Uni_oth_h_edu_Ft_15_24_F
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_15_24_years_Females"
+    description: "Females"
+  - name: Tert_Uni_oth_h_edu_Ft_15_24_P
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_15_24_years_Persons"
+    description: "Persons"
+  - name: Tert_Uni_oth_h_edu_Ft_25_ov_M
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_25_years_and_over_Males"
+    description: "Males"
+  - name: Tert_Uni_oth_h_edu_Ft_25_ov_F
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_25_years_and_over_Females"
+    description: "Females"
+  - name: Tert_Uni_oth_h_edu_Ft_25_ov_P
+    title: "Tertiary_University_or_other_higher_education_Full_time_student_Aged_25_years_and_over_Persons"
+    description: "Persons"
+  - name: Tert_Uni_oth_h_edu_Pt_15_24_M
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_15_24_years_Males"
+    description: "Males"
+  - name: Tert_Uni_oth_h_edu_Pt_15_24_F
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_15_24_years_Females"
+    description: "Females"
+  - name: Tert_Uni_oth_h_edu_Pt_15_24_P
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_15_24_years_Persons"
+    description: "Persons"
+  - name: Tert_Uni_oth_h_edu_Pt_25_ov_M
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_25_years_and_over_Males"
+    description: "Males"
+  - name: Tert_Uni_oth_h_edu_Pt_25_ov_F
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_25_years_and_over_Females"
+    description: "Females"
+  - name: Tert_Uni_oth_h_edu_Pt_25_ov_P
+    title: "Tertiary_University_or_other_higher_education_Part_time_student_Aged_25_years_and_over_Persons"
+    description: "Persons"
+  - name: Tert_Uni_oth_h_edu_F_Pt_ns_M
+    title: "Tertiary_University_or_other_higher_education_Full_Part_time_student_status_not_stated_Males"
+    description: "Males"
+  - name: Tert_Uni_oth_h_edu_F_Pt_ns_F
+    title: "Tertiary_University_or_other_higher_education_Full_Part_time_student_status_not_stated_Females"
+    description: "Females"
+  - name: Tert_Uni_oth_h_edu_F_Pt_ns_P
+    title: "Tertiary_University_or_other_higher_education_Full_Part_time_student_status_not_stated_Persons"
+    description: "Persons"
+  - name: Tert_Uni_other_high_edu_Tot_M
+    title: "Tertiary_University_or_other_higher_education_Total_Males"
+    description: "Males"
+  - name: Tert_Uni_other_high_edu_Tot_F
+    title: "Tertiary_University_or_other_higher_education_Total_Females"
+    description: "Females"
+  - name: Tert_Uni_other_high_edu_Tot_P
+    title: "Tertiary_University_or_other_higher_education_Total_Persons"
+    description: "Persons"
+  - name: Tert_Tot_Tert_M
+    title: "Tertiary_Total_Tertiary_Males"
+    description: "Males"
+  - name: Tert_Tot_Tert_F
+    title: "Tertiary_Total_Tertiary_Females"
+    description: "Females"
+  - name: Tert_Tot_Tert_P
+    title: "Tertiary_Total_Tertiary_Persons"
+    description: "Persons"
+  - name: Othr_typ_educ_inst_Ft_stud_M
+    title: "Other_type_of_education_institution_Full_time_student_Males"
+    description: "Males"
+  - name: Othr_typ_educ_inst_Ft_stud_F
+    title: "Other_type_of_education_institution_Full_time_student_Females"
+    description: "Females"
+  - name: Othr_typ_educ_inst_Ft_stud_P
+    title: "Other_type_of_education_institution_Full_time_student_Persons"
+    description: "Persons"
+  - name: Othr_typ_educ_inst_Pt_stud_M
+    title: "Other_type_of_education_institution_Part_time_student_Males"
+    description: "Males"
+  - name: Othr_typ_educ_inst_Pt_stud_F
+    title: "Other_type_of_education_institution_Part_time_student_Females"
+    description: "Females"
+  - name: Othr_typ_educ_inst_Pt_stud_P
+    title: "Other_type_of_education_institution_Part_time_student_Persons"
+    description: "Persons"
+  - name: Oth_typ_ed_instit_F_Pt_ns_M
+    title: "Other_type_of_education_institution_Full_time_Part_time_student_status_not_stated_Males"
+    description: "Males"
+  - name: Oth_typ_ed_instit_F_Pt_ns_F
+    title: "Other_type_of_education_institution_Full_time_Part_time_student_status_not_stated_Females"
+    description: "Females"
+  - name: Oth_typ_ed_instit_F_Pt_ns_P
+    title: "Other_type_of_education_institution_Full_time_Part_time_student_status_not_stated_Persons"
+    description: "Persons"
+  - name: Other_type_educ_instit_Tot_M
+    title: "Other_type_of_education_institution_Total_Males"
+    description: "Males"
+  - name: Other_type_educ_instit_Tot_F
+    title: "Other_type_of_education_institution_Total_Females"
+    description: "Females"
+  - name: Other_type_educ_instit_Tot_P
+    title: "Other_type_of_education_institution_Total_Persons"
+    description: "Persons"
+  - name: Type_educanl_institution_ns_M
+    title: "Type_of_education_institution_not_stated_Males"
+    description: "Males"
+  - name: Type_educanl_institution_ns_F
+    title: "Type_of_education_institution_not_stated_Females"
+    description: "Females"
+  - name: Type_educanl_institution_ns_P
+    title: "Type_of_education_institution_not_stated_Persons"
+    description: "Persons"
+  - name: Tot_M
+    title: "Total_Males"
+    description: "Males"
+  - name: Tot_F
+    title: "Total_Females"
+    description: "Females"
+  - name: Tot_P
+    title: "Total_Persons"
+    description: "Persons"

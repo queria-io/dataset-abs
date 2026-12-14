@@ -1,0 +1,1230 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G50 Highest Non-School Qualification: Field of Study by Age by Sex"
+description: |-
+  G50 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons aged 15 years and over with a non-school qualification.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_NatPhyl_Scn_15_24
+    title: "MALES_Natural_and_Physical_Sciences_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_NatPhyl_Scn_25_34
+    title: "MALES_Natural_and_Physical_Sciences_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_NatPhyl_Scn_35_44
+    title: "MALES_Natural_and_Physical_Sciences_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_NatPhyl_Scn_45_54
+    title: "MALES_Natural_and_Physical_Sciences_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_NatPhyl_Scn_55_64
+    title: "MALES_Natural_and_Physical_Sciences_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_NatPhyl_Scn_65_74
+    title: "MALES_Natural_and_Physical_Sciences_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_NatPhyl_Scn_75_84
+    title: "MALES_Natural_and_Physical_Sciences_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_NatPhyl_Scn_85ov
+    title: "MALES_Natural_and_Physical_Sciences_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_NatPhyl_Scn_Tot
+    title: "MALES_Natural_and_Physical_Sciences_Total"
+    description: "Total|MALES"
+  - name: M_InfoTech_15_24
+    title: "MALES_Information_Technology_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_InfoTech_25_34
+    title: "MALES_Information_Technology_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_InfoTech_35_44
+    title: "MALES_Information_Technology_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_InfoTech_45_54
+    title: "MALES_Information_Technology_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_InfoTech_55_64
+    title: "MALES_Information_Technology_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_InfoTech_65_74
+    title: "MALES_Information_Technology_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_InfoTech_75_84
+    title: "MALES_Information_Technology_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_InfoTech_85ov
+    title: "MALES_Information_Technology_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_InfoTech_Tot
+    title: "MALES_Information_Technology_Total"
+    description: "Total|MALES"
+  - name: M_Eng_RelTec_15_24
+    title: "MALES_Engineering_and_Related_Technologies_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Eng_RelTec_25_34
+    title: "MALES_Engineering_and_Related_Technologies_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Eng_RelTec_35_44
+    title: "MALES_Engineering_and_Related_Technologies_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Eng_RelTec_45_54
+    title: "MALES_Engineering_and_Related_Technologies_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Eng_RelTec_55_64
+    title: "MALES_Engineering_and_Related_Technologies_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Eng_RelTec_65_74
+    title: "MALES_Engineering_and_Related_Technologies_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Eng_RelTec_75_84
+    title: "MALES_Engineering_and_Related_Technologies_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Eng_RelTec_85ov
+    title: "MALES_Engineering_and_Related_Technologies_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Eng_RelTec_Tot
+    title: "MALES_Engineering_and_Related_Technologies_Total"
+    description: "Total|MALES"
+  - name: M_ArchtBldng_15_24
+    title: "MALES_Architecture_and_Building_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_ArchtBldng_25_34
+    title: "MALES_Architecture_and_Building_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_ArchtBldng_35_44
+    title: "MALES_Architecture_and_Building_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_ArchtBldng_45_54
+    title: "MALES_Architecture_and_Building_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_ArchtBldng_55_64
+    title: "MALES_Architecture_and_Building_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_ArchtBldng_65_74
+    title: "MALES_Architecture_and_Building_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_ArchtBldng_75_84
+    title: "MALES_Architecture_and_Building_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_ArchtBldng_85ov
+    title: "MALES_Architecture_and_Building_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_ArchtBldng_Tot
+    title: "MALES_Architecture_and_Building_Total"
+    description: "Total|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_15_24
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_25_34
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_35_44
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_45_54
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_55_64
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_65_74
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_75_84
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_85ov
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Ag_Envir_Rltd_Sts_Tot
+    title: "MALES_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|MALES"
+  - name: M_Health_15_24
+    title: "MALES_Health_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Health_25_34
+    title: "MALES_Health_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Health_35_44
+    title: "MALES_Health_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Health_45_54
+    title: "MALES_Health_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Health_55_64
+    title: "MALES_Health_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Health_65_74
+    title: "MALES_Health_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Health_75_84
+    title: "MALES_Health_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Health_85ov
+    title: "MALES_Health_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Health_Tot
+    title: "MALES_Health_Total"
+    description: "Total|MALES"
+  - name: M_Educ_15_24
+    title: "MALES_Education_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Educ_25_34
+    title: "MALES_Education_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Educ_35_44
+    title: "MALES_Education_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Educ_45_54
+    title: "MALES_Education_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Educ_55_64
+    title: "MALES_Education_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Educ_65_74
+    title: "MALES_Education_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Educ_75_84
+    title: "MALES_Education_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Educ_85_years_and_over
+    title: "MALES_Education_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Educ_Tot
+    title: "MALES_Education_Total"
+    description: "Total|MALES"
+  - name: M_Mgnt_Com_15_24
+    title: "MALES_Management_and_Commerce_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Mgnt_Com_25_34
+    title: "MALES_Management_and_Commerce_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Mgnt_Com_35_44
+    title: "MALES_Management_and_Commerce_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Mgnt_Com_45_54
+    title: "MALES_Management_and_Commerce_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Mgnt_Com_55_64
+    title: "MALES_Management_and_Commerce_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Mgnt_Com_65_74
+    title: "MALES_Management_and_Commerce_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Mgnt_Com_75_84
+    title: "MALES_Management_and_Commerce_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Mgnt_Com_85ov
+    title: "MALES_Management_and_Commerce_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Mgnt_Com_Tot
+    title: "MALES_Management_and_Commerce_Total"
+    description: "Total|MALES"
+  - name: M_Society_Cult_15_24
+    title: "MALES_Society_and_Culture_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Society_Cult_25_34
+    title: "MALES_Society_and_Culture_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Society_Cult_35_44
+    title: "MALES_Society_and_Culture_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Society_Cult_45_54
+    title: "MALES_Society_and_Culture_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Society_Cult_55_64
+    title: "MALES_Society_and_Culture_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Society_Cult_65_74
+    title: "MALES_Society_and_Culture_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Society_Cult_75_84
+    title: "MALES_Society_and_Culture_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Society_Cult_85ov
+    title: "MALES_Society_and_Culture_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Society_Cult_Tot
+    title: "MALES_Society_and_Culture_Total"
+    description: "Total|MALES"
+  - name: M_Creative_Arts_15_24
+    title: "MALES_Creative_Arts_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Creative_Arts_25_34
+    title: "MALES_Creative_Arts_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Creative_Arts_35_44
+    title: "MALES_Creative_Arts_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Creative_Arts_45_54
+    title: "MALES_Creative_Arts_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Creative_Arts_55_64
+    title: "MALES_Creative_Arts_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Creative_Arts_65_74
+    title: "MALES_Creative_Arts_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Creative_Arts_75_84
+    title: "MALES_Creative_Arts_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Creative_Arts_85ov
+    title: "MALES_Creative_Arts_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Creative_Arts_Tot
+    title: "MALES_Creative_Arts_Total"
+    description: "Total|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_15_24
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_25_34
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_35_44
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_45_54
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_55_64
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_65_74
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_75_84
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_85ov
+    title: "MALES_Food_Hospitality_and_Personal_Services_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Fd_Hosp_Psnl_Svcs_Tot
+    title: "MALES_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|MALES"
+  - name: M_MixFld_Prgm_15_24
+    title: "MALES_Mixed_Field_Programmes_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_MixFld_Prgm_25_34
+    title: "MALES_Mixed_Field_Programmes_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_MixFld_Prgm_35_44
+    title: "MALES_Mixed_Field_Programmes_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_MixFld_Prgm_45_54
+    title: "MALES_Mixed_Field_Programmes_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_MixFld_Prgm_55_64
+    title: "MALES_Mixed_Field_Programmes_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_MixFld_Prgm_65_74
+    title: "MALES_Mixed_Field_Programmes_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_MixFld_Prgm_75_84
+    title: "MALES_Mixed_Field_Programmes_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_MixFld_Prgm_85ov
+    title: "MALES_Mixed_Field_Programmes_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_MixFld_Prgm_Tot
+    title: "MALES_Mixed_Field_Programmes_Total"
+    description: "Total|MALES"
+  - name: M_FldStd_InadDes_15_24
+    title: "MALES_Field_of_study_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_FldStd_InadDes_25_34
+    title: "MALES_Field_of_study_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_FldStd_InadDes_35_44
+    title: "MALES_Field_of_study_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_FldStd_InadDes_45_54
+    title: "MALES_Field_of_study_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_FldStd_InadDes_55_64
+    title: "MALES_Field_of_study_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_FldStd_InadDes_65_74
+    title: "MALES_Field_of_study_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_FldStd_InadDes_75_84
+    title: "MALES_Field_of_study_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_FldStd_InadDes_85ov
+    title: "MALES_Field_of_study_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_FldStd_InadDes_Tot
+    title: "MALES_Field_of_study_inadequately_described_Total"
+    description: "Total|MALES"
+  - name: M_FldStd_NS_15_24
+    title: "MALES_Field_of_study_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_FldStd_NS_25_34
+    title: "MALES_Field_of_study_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_FldStd_NS_35_44
+    title: "MALES_Field_of_study_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_FldStd_NS_45_54
+    title: "MALES_Field_of_study_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_FldStd_NS_55_64
+    title: "MALES_Field_of_study_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_FldStd_NS_65_74
+    title: "MALES_Field_of_study_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_FldStd_NS_75_84
+    title: "MALES_Field_of_study_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_FldStd_NS_85ov
+    title: "MALES_Field_of_study_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_FldStd_NS_Tot
+    title: "MALES_Field_of_study_not_stated_Total"
+    description: "Total|MALES"
+  - name: M_Tot_15_24
+    title: "MALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|MALES"
+  - name: M_Tot_25_34
+    title: "MALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|MALES"
+  - name: M_Tot_35_44
+    title: "MALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|MALES"
+  - name: M_Tot_45_54
+    title: "MALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|MALES"
+  - name: M_Tot_55_64
+    title: "MALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|MALES"
+  - name: M_Tot_65_74
+    title: "MALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|MALES"
+  - name: M_Tot_75_84
+    title: "MALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|MALES"
+  - name: M_Tot_85_years_and_over
+    title: "MALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|MALES"
+  - name: M_Tot_Tot
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_NatPhyl_Scn_15_24
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_NatPhyl_Scn_25_34
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_NatPhyl_Scn_35_44
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_NatPhyl_Scn_45_54
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_NatPhyl_Scn_55_64
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_NatPhyl_Scn_65_74
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_NatPhyl_Scn_75_84
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_NatPhyl_Scn_85ov
+    title: "FEMALES_Natural_and_Physical_Sciences_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_NatPhyl_Scn_Tot
+    title: "FEMALES_Natural_and_Physical_Sciences_Total"
+    description: "Total|FEMALES"
+  - name: F_InfoTech_15_24
+    title: "FEMALES_Information_Technology_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_InfoTech_25_34
+    title: "FEMALES_Information_Technology_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_InfoTech_35_44
+    title: "FEMALES_Information_Technology_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_InfoTech_45_54
+    title: "FEMALES_Information_Technology_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_InfoTech_55_64
+    title: "FEMALES_Information_Technology_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_InfoTech_65_74
+    title: "FEMALES_Information_Technology_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_InfoTech_75_84
+    title: "FEMALES_Information_Technology_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_InfoTech_85ov
+    title: "FEMALES_Information_Technology_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_InfoTech_Tot
+    title: "FEMALES_Information_Technology_Total"
+    description: "Total|FEMALES"
+  - name: F_Eng_RelTec_15_24
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Eng_RelTec_25_34
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Eng_RelTec_35_44
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Eng_RelTec_45_54
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Eng_RelTec_55_64
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Eng_RelTec_65_74
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Eng_RelTec_75_84
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Eng_RelTec_85ov
+    title: "FEMALES_Engineering_and_Related_Technologies_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Eng_RelTec_Tot
+    title: "FEMALES_Engineering_and_Related_Technologies_Total"
+    description: "Total|FEMALES"
+  - name: F_ArchtBldng_15_24
+    title: "FEMALES_Architecture_and_Building_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_ArchtBldng_25_34
+    title: "FEMALES_Architecture_and_Building_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_ArchtBldng_35_44
+    title: "FEMALES_Architecture_and_Building_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_ArchtBldng_45_54
+    title: "FEMALES_Architecture_and_Building_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_ArchtBldng_55_64
+    title: "FEMALES_Architecture_and_Building_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_ArchtBldng_65_74
+    title: "FEMALES_Architecture_and_Building_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_ArchtBldng_75_84
+    title: "FEMALES_Architecture_and_Building_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_ArchtBldng_85ov
+    title: "FEMALES_Architecture_and_Building_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_ArchtBldng_Tot
+    title: "FEMALES_Architecture_and_Building_Total"
+    description: "Total|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_15_24
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_25_34
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_35_44
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_45_54
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_55_64
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_65_74
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_75_84
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_85ov
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Ag_Envir_Rltd_Sts_Tot
+    title: "FEMALES_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|FEMALES"
+  - name: F_Health_15_24
+    title: "FEMALES_Health_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Health_25_34
+    title: "FEMALES_Health_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Health_35_44
+    title: "FEMALES_Health_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Health_45_54
+    title: "FEMALES_Health_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Health_55_64
+    title: "FEMALES_Health_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Health_65_74
+    title: "FEMALES_Health_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Health_75_84
+    title: "FEMALES_Health_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Health_85ov
+    title: "FEMALES_Health_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Health_Tot
+    title: "FEMALES_Health_Total"
+    description: "Total|FEMALES"
+  - name: F_Educ_15_24
+    title: "FEMALES_Education_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Educ_25_34
+    title: "FEMALES_Education_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Educ_35_44
+    title: "FEMALES_Education_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Educ_45_54
+    title: "FEMALES_Education_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Educ_55_64
+    title: "FEMALES_Education_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Educ_65_74
+    title: "FEMALES_Education_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Educ_75_84
+    title: "FEMALES_Education_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Educ_85ov
+    title: "FEMALES_Education_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Educ_Tot
+    title: "FEMALES_Education_Total"
+    description: "Total|FEMALES"
+  - name: F_Mgnt_Com_15_24
+    title: "FEMALES_Management_and_Commerce_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Mgnt_Com_25_34
+    title: "FEMALES_Management_and_Commerce_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Mgnt_Com_35_44
+    title: "FEMALES_Management_and_Commerce_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Mgnt_Com_45_54
+    title: "FEMALES_Management_and_Commerce_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Mgnt_Com_55_64
+    title: "FEMALES_Management_and_Commerce_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Mgnt_Com_65_74
+    title: "FEMALES_Management_and_Commerce_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Mgnt_Com_75_84
+    title: "FEMALES_Management_and_Commerce_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Mgnt_Com_85ov
+    title: "FEMALES_Management_and_Commerce_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Mgnt_Com_Tot
+    title: "FEMALES_Management_and_Commerce_Total"
+    description: "Total|FEMALES"
+  - name: F_Society_Cult_15_24
+    title: "FEMALES_Society_and_Culture_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Society_Cult_25_34
+    title: "FEMALES_Society_and_Culture_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Society_Cult_35_44
+    title: "FEMALES_Society_and_Culture_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Society_Cult_45_54
+    title: "FEMALES_Society_and_Culture_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Society_Cult_55_64
+    title: "FEMALES_Society_and_Culture_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Society_Cult_65_74
+    title: "FEMALES_Society_and_Culture_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Society_Cult_75_84
+    title: "FEMALES_Society_and_Culture_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Society_Cult_85ov
+    title: "FEMALES_Society_and_Culture_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Society_Cult_Tot
+    title: "FEMALES_Society_and_Culture_Total"
+    description: "Total|FEMALES"
+  - name: F_Creative_Arts_15_24
+    title: "FEMALES_Creative_Arts_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Creative_Arts_25_34
+    title: "FEMALES_Creative_Arts_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Creative_Arts_35_44
+    title: "FEMALES_Creative_Arts_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Creative_Arts_45_54
+    title: "FEMALES_Creative_Arts_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Creative_Arts_55_64
+    title: "FEMALES_Creative_Arts_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Creative_Arts_65_74
+    title: "FEMALES_Creative_Arts_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Creative_Arts_75_84
+    title: "FEMALES_Creative_Arts_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Creative_Arts_85ov
+    title: "FEMALES_Creative_Arts_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Creative_Arts_Tot
+    title: "FEMALES_Creative_Arts_Total"
+    description: "Total|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_15_24
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_25_34
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_35_44
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_45_54
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_55_64
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_65_74
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_75_84
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_85ov
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Fd_Hosp_Psnl_Svcs_Tot
+    title: "FEMALES_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_MixFld_Prgm_15_24
+    title: "FEMALES_Mixed_Field_Programmes_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_MixFld_Prgm_25_34
+    title: "FEMALES_Mixed_Field_Programmes_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_MixFld_Prgm_35_44
+    title: "FEMALES_Mixed_Field_Programmes_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_MixFld_Prgm_45_54
+    title: "FEMALES_Mixed_Field_Programmes_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_MixFld_Prgm_55_64
+    title: "FEMALES_Mixed_Field_Programmes_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_MixFld_Prgm_65_74
+    title: "FEMALES_Mixed_Field_Programmes_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_MixFld_Prgm_75_84
+    title: "FEMALES_Mixed_Field_Programmes_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_MixFld_Prgm_85ov
+    title: "FEMALES_Mixed_Field_Programmes_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_MixFld_Prgm_Tot
+    title: "FEMALES_Mixed_Field_Programmes_Total"
+    description: "Total|FEMALES"
+  - name: F_FldStd_InadDes_15_24
+    title: "FEMALES_Field_of_study_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_FldStd_InadDes_25_34
+    title: "FEMALES_Field_of_study_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_FldStd_InadDes_35_44
+    title: "FEMALES_Field_of_study_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_FldStd_InadDes_45_54
+    title: "FEMALES_Field_of_study_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_FldStd_InadDes_55_64
+    title: "FEMALES_Field_of_study_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_FldStd_InadDes_65_74
+    title: "FEMALES_Field_of_study_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_FldStd_InadDes_75_84
+    title: "FEMALES_Field_of_study_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_FldStd_InadDes_85ov
+    title: "FEMALES_Field_of_study_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_FldStd_InadDes_Tot
+    title: "FEMALES_Field_of_study_inadequately_described_Total"
+    description: "Total|FEMALES"
+  - name: F_FldStd_NS_15_24
+    title: "FEMALES_Field_of_study_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_FldStd_NS_25_34
+    title: "FEMALES_Field_of_study_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_FldStd_NS_35_44
+    title: "FEMALES_Field_of_study_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_FldStd_NS_45_54
+    title: "FEMALES_Field_of_study_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_FldStd_NS_55_64
+    title: "FEMALES_Field_of_study_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_FldStd_NS_65_74
+    title: "FEMALES_Field_of_study_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_FldStd_NS_75_84
+    title: "FEMALES_Field_of_study_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_FldStd_NS_85ov
+    title: "FEMALES_Field_of_study_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_FldStd_NS_Tot
+    title: "FEMALES_Field_of_study_not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_Tot_15_24
+    title: "FEMALES_Total_Age_15_24_years"
+    description: "Age: 15-24 years|FEMALES"
+  - name: F_Tot_25_34
+    title: "FEMALES_Total_Age_25_34_years"
+    description: "Age: 25-34 years|FEMALES"
+  - name: F_Tot_35_44
+    title: "FEMALES_Total_Age_35_44_years"
+    description: "Age: 35-44 years|FEMALES"
+  - name: F_Tot_45_54
+    title: "FEMALES_Total_Age_45_54_years"
+    description: "Age: 45-54 years|FEMALES"
+  - name: F_Tot_55_64
+    title: "FEMALES_Total_Age_55_64_years"
+    description: "Age: 55-64 years|FEMALES"
+  - name: F_Tot_65_74
+    title: "FEMALES_Total_Age_65_74_years"
+    description: "Age: 65-74 years|FEMALES"
+  - name: F_Tot_75_84
+    title: "FEMALES_Total_Age_75_84_years"
+    description: "Age: 75-84 years|FEMALES"
+  - name: F_Tot_85ov
+    title: "FEMALES_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|FEMALES"
+  - name: F_Tot_Tot
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_NatPhyl_Scn_15_24
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_NatPhyl_Scn_25_34
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_NatPhyl_Scn_35_44
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_NatPhyl_Scn_45_54
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_NatPhyl_Scn_55_64
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_NatPhyl_Scn_65_74
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_NatPhyl_Scn_75_84
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_NatPhyl_Scn_85ov
+    title: "PERSONS_Natural_and_Physical_Sciences_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_NatPhyl_Scn_Tot
+    title: "PERSONS_Natural_and_Physical_Sciences_Total"
+    description: "Total|PERSONS"
+  - name: P_InfoTech_15_24
+    title: "PERSONS_Information_Technology_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_InfoTech_25_34
+    title: "PERSONS_Information_Technology_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_InfoTech_35_44
+    title: "PERSONS_Information_Technology_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_InfoTech_45_54
+    title: "PERSONS_Information_Technology_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_InfoTech_55_64
+    title: "PERSONS_Information_Technology_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_InfoTech_65_74
+    title: "PERSONS_Information_Technology_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_InfoTech_75_84
+    title: "PERSONS_Information_Technology_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_InfoTech_85ov
+    title: "PERSONS_Information_Technology_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_InfoTech_Tot
+    title: "PERSONS_Information_Technology_Total"
+    description: "Total|PERSONS"
+  - name: P_Eng_RelTec_15_24
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Eng_RelTec_25_34
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Eng_RelTec_35_44
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Eng_RelTec_45_54
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Eng_RelTec_55_64
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Eng_RelTec_65_74
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Eng_RelTec_75_84
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Eng_RelTec_85ov
+    title: "PERSONS_Engineering_and_Related_Technologies_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Eng_RelTec_Tot
+    title: "PERSONS_Engineering_and_Related_Technologies_Total"
+    description: "Total|PERSONS"
+  - name: P_ArchtBldng_15_24
+    title: "PERSONS_Architecture_and_Building_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_ArchtBldng_25_34
+    title: "PERSONS_Architecture_and_Building_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_ArchtBldng_35_44
+    title: "PERSONS_Architecture_and_Building_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_ArchtBldng_45_54
+    title: "PERSONS_Architecture_and_Building_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_ArchtBldng_55_64
+    title: "PERSONS_Architecture_and_Building_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_ArchtBldng_65_74
+    title: "PERSONS_Architecture_and_Building_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_ArchtBldng_75_84
+    title: "PERSONS_Architecture_and_Building_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_ArchtBldng_85ov
+    title: "PERSONS_Architecture_and_Building_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_ArchtBldng_Tot
+    title: "PERSONS_Architecture_and_Building_Total"
+    description: "Total|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_15_24
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_25_34
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_35_44
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_45_54
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_55_64
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_65_74
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_75_84
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_85ov
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Ag_Envir_Rltd_Sts_Tot
+    title: "PERSONS_Agriculture_Environmental_and_Related_Studies_Total"
+    description: "Total|PERSONS"
+  - name: P_Health_15_24
+    title: "PERSONS_Health_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Health_25_34
+    title: "PERSONS_Health_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Health_35_44
+    title: "PERSONS_Health_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Health_45_54
+    title: "PERSONS_Health_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Health_55_64
+    title: "PERSONS_Health_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Health_65_74
+    title: "PERSONS_Health_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Health_75_84
+    title: "PERSONS_Health_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Health_85ov
+    title: "PERSONS_Health_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Health_Tot
+    title: "PERSONS_Health_Total"
+    description: "Total|PERSONS"
+  - name: P_Educ_15_24
+    title: "PERSONS_Education_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Educ_25_34
+    title: "PERSONS_Education_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Educ_35_44
+    title: "PERSONS_Education_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Educ_45_54
+    title: "PERSONS_Education_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Educ_55_64
+    title: "PERSONS_Education_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Educ_65_74
+    title: "PERSONS_Education_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Educ_75_84
+    title: "PERSONS_Education_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Educ_85ov
+    title: "PERSONS_Education_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Educ_Tot
+    title: "PERSONS_Education_Total"
+    description: "Total|PERSONS"
+  - name: P_Mgnt_Com_15_24
+    title: "PERSONS_Management_and_Commerce_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Mgnt_Com_25_34
+    title: "PERSONS_Management_and_Commerce_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Mgnt_Com_35_44
+    title: "PERSONS_Management_and_Commerce_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Mgnt_Com_45_54
+    title: "PERSONS_Management_and_Commerce_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Mgnt_Com_55_64
+    title: "PERSONS_Management_and_Commerce_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Mgnt_Com_65_74
+    title: "PERSONS_Management_and_Commerce_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Mgnt_Com_75_84
+    title: "PERSONS_Management_and_Commerce_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Mgnt_Com_85ov
+    title: "PERSONS_Management_and_Commerce_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Mgnt_Com_Tot
+    title: "PERSONS_Management_and_Commerce_Total"
+    description: "Total|PERSONS"
+  - name: P_Society_Cult_15_24
+    title: "PERSONS_Society_and_Culture_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Society_Cult_25_34
+    title: "PERSONS_Society_and_Culture_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Society_Cult_35_44
+    title: "PERSONS_Society_and_Culture_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Society_Cult_45_54
+    title: "PERSONS_Society_and_Culture_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Society_Cult_55_64
+    title: "PERSONS_Society_and_Culture_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Society_Cult_65_74
+    title: "PERSONS_Society_and_Culture_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Society_Cult_75_84
+    title: "PERSONS_Society_and_Culture_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Society_Cult_85ov
+    title: "PERSONS_Society_and_Culture_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Society_Cult_Tot
+    title: "PERSONS_Society_and_Culture_Total"
+    description: "Total|PERSONS"
+  - name: P_Creative_Arts_15_24
+    title: "PERSONS_Creative_Arts_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Creative_Arts_25_34
+    title: "PERSONS_Creative_Arts_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Creative_Arts_35_44
+    title: "PERSONS_Creative_Arts_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Creative_Arts_45_54
+    title: "PERSONS_Creative_Arts_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Creative_Arts_55_64
+    title: "PERSONS_Creative_Arts_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Creative_Arts_65_74
+    title: "PERSONS_Creative_Arts_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Creative_Arts_75_84
+    title: "PERSONS_Creative_Arts_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Creative_Arts_85ov
+    title: "PERSONS_Creative_Arts_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Creative_Arts_Tot
+    title: "PERSONS_Creative_Arts_Total"
+    description: "Total|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_15_24
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_25_34
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_35_44
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_45_54
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_55_64
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_65_74
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_75_84
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_85ov
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Fd_Hosp_Psnl_Svcs_Tot
+    title: "PERSONS_Food_Hospitality_and_Personal_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_MixFld_Prgm_15_24
+    title: "PERSONS_Mixed_Field_Programmes_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_MixFld_Prgm_25_34
+    title: "PERSONS_Mixed_Field_Programmes_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_MixFld_Prgm_35_44
+    title: "PERSONS_Mixed_Field_Programmes_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_MixFld_Prgm_45_54
+    title: "PERSONS_Mixed_Field_Programmes_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_MixFld_Prgm_55_64
+    title: "PERSONS_Mixed_Field_Programmes_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_MixFld_Prgm_65_74
+    title: "PERSONS_Mixed_Field_Programmes_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_MixFld_Prgm_75_84
+    title: "PERSONS_Mixed_Field_Programmes_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_MixFld_Prgm_85ov
+    title: "PERSONS_Mixed_Field_Programmes_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_MixFld_Prgm_Tot
+    title: "PERSONS_Mixed_Field_Programmes_Total"
+    description: "Total|PERSONS"
+  - name: P_FldStd_InadDes_15_24
+    title: "PERSONS_Field_of_study_inadequately_described_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_FldStd_InadDes_25_34
+    title: "PERSONS_Field_of_study_inadequately_described_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_FldStd_InadDes_35_44
+    title: "PERSONS_Field_of_study_inadequately_described_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_FldStd_InadDes_45_54
+    title: "PERSONS_Field_of_study_inadequately_described_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_FldStd_InadDes_55_64
+    title: "PERSONS_Field_of_study_inadequately_described_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_FldStd_InadDes_65_74
+    title: "PERSONS_Field_of_study_inadequately_described_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_FldStd_InadDes_75_84
+    title: "PERSONS_Field_of_study_inadequately_described_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_FldStd_InadDes_85ov
+    title: "PERSONS_Field_of_study_inadequately_described_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_FldStd_InadDes_Tot
+    title: "PERSONS_Field_of_study_inadequately_described_Total"
+    description: "Total|PERSONS"
+  - name: P_FldStd_NS_15_24
+    title: "PERSONS_Field_of_study_not_stated_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_FldStd_NS_25_34
+    title: "PERSONS_Field_of_study_not_stated_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_FldStd_NS_35_44
+    title: "PERSONS_Field_of_study_not_stated_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_FldStd_NS_45_54
+    title: "PERSONS_Field_of_study_not_stated_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_FldStd_NS_55_64
+    title: "PERSONS_Field_of_study_not_stated_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_FldStd_NS_65_74
+    title: "PERSONS_Field_of_study_not_stated_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_FldStd_NS_75_84
+    title: "PERSONS_Field_of_study_not_stated_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_FldStd_NS_85ov
+    title: "PERSONS_Field_of_study_not_stated_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_FldStd_NS_Tot
+    title: "PERSONS_Field_of_study_not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_Tot_15_24
+    title: "PERSONS_Total_Age_15_24_years"
+    description: "Age: 15-24 years|PERSONS"
+  - name: P_Tot_25_34
+    title: "PERSONS_Total_Age_25_34_years"
+    description: "Age: 25-34 years|PERSONS"
+  - name: P_Tot_35_44
+    title: "PERSONS_Total_Age_35_44_years"
+    description: "Age: 35-44 years|PERSONS"
+  - name: P_Tot_45_54
+    title: "PERSONS_Total_Age_45_54_years"
+    description: "Age: 45-54 years|PERSONS"
+  - name: P_Tot_55_64
+    title: "PERSONS_Total_Age_55_64_years"
+    description: "Age: 55-64 years|PERSONS"
+  - name: P_Tot_65_74
+    title: "PERSONS_Total_Age_65_74_years"
+    description: "Age: 65-74 years|PERSONS"
+  - name: P_Tot_75_84
+    title: "PERSONS_Total_Age_75_84_years"
+    description: "Age: 75-84 years|PERSONS"
+  - name: P_Tot_85ov
+    title: "PERSONS_Total_Age_85_years_and_over"
+    description: "Age: 85 years and over|PERSONS"
+  - name: P_Tot_Tot
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

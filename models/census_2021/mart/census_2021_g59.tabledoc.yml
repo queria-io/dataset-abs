@@ -1,0 +1,675 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G59 Total Family Income (Weekly) by Labour Force Status of Parent for One Parent Families"
+description: |-
+  G59 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts One parent families.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: NegNil_inc_Emp_WFT
+    title: "Negative_Nil_income_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: NegNil_inc_Emp_WPT
+    title: "Negative_Nil_income_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: NegNil_inc_Emp_AW
+    title: "Negative_Nil_income_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: NegNil_inc_E_T
+    title: "Negative_Nil_income_Employed_Total"
+    description: "Employed: Total"
+  - name: NegNil_inc_UnE_lfw_FTW
+    title: "Negative_Nil_income_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: NegNil_inc_UnE_lfw_PTW
+    title: "Negative_Nil_income_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: NegNil_inc_UnE_lfw_Tot
+    title: "Negative_Nil_income_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: NegNil_inc_T_LF
+    title: "Negative_Nil_income_Total_labour_force"
+    description: "Total labour force"
+  - name: NegNil_inc_Notin_LF
+    title: "Negative_Nil_income_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: NegNil_inc_LF_sta_NS
+    title: "Negative_Nil_income_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: NegNil_inc_Tot
+    title: "Negative_Nil_income_Total"
+    description: "Total"
+  - name: I_1_149_Emp_WFT
+    title: "1_149_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_1_149_Emp_WPT
+    title: "1_149_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_1_149_Emp_AW
+    title: "1_149_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_1_149_E_T
+    title: "1_149_Employed_Total"
+    description: "Employed: Total"
+  - name: I_1_149_UnE_lfw_FTW
+    title: "1_149_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_1_149_UnE_lfw_PTW
+    title: "1_149_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_1_149_UnE_lfw_Tot
+    title: "1_149_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_1_149_T_LF
+    title: "1_149_Total_labour_force"
+    description: "Total labour force"
+  - name: I_1_149_Notin_LF
+    title: "1_149_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_1_149_LF_sta_NS
+    title: "1_149_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1_149_Tot
+    title: "1_149_Total"
+    description: "Total"
+  - name: I_150_299_Emp_WFT
+    title: "150_299_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_150_299_Emp_WPT
+    title: "150_299_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_150_299_Emp_AW
+    title: "150_299_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_150_299_E_T
+    title: "150_299_Employed_Total"
+    description: "Employed: Total"
+  - name: I_150_299_UnE_lfw_FTW
+    title: "150_299_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_150_299_UnE_lfw_PTW
+    title: "150_299_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_150_299_UnE_lfw_Tot
+    title: "150_299_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_150_299_T_LF
+    title: "150_299_Total_labour_force"
+    description: "Total labour force"
+  - name: I_150_299_Notin_LF
+    title: "150_299_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_150_299_LF_sta_NS
+    title: "150_299_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_150_299_Tot
+    title: "150_299_Total"
+    description: "Total"
+  - name: I_300_399_Emp_WFT
+    title: "300_399_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_300_399_Emp_WPT
+    title: "300_399_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_300_399_Emp_AW
+    title: "300_399_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_300_399_E_T
+    title: "300_399_Employed_Total"
+    description: "Employed: Total"
+  - name: I_300_399_UnE_lfw_FTW
+    title: "300_399_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_300_399_UnE_lfw_PTW
+    title: "300_399_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_300_399_UnE_lfw_Tot
+    title: "300_399_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_300_399_T_LF
+    title: "300_399_Total_labour_force"
+    description: "Total labour force"
+  - name: I_300_399_Notin_LF
+    title: "300_399_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_300_399_LF_sta_NS
+    title: "300_399_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_300_399_Tot
+    title: "300_399_Total"
+    description: "Total"
+  - name: I_400_499_Emp_WFT
+    title: "400_499_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_400_499_Emp_WPT
+    title: "400_499_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_400_499_Emp_AW
+    title: "400_499_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_400_499_E_T
+    title: "400_499_Employed_Total"
+    description: "Employed: Total"
+  - name: I_400_499_UnE_lfw_FTW
+    title: "400_499_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_400_499_UnE_lfw_PTW
+    title: "400_499_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_400_499_UnE_lfw_Tot
+    title: "400_499_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_400_499_T_LF
+    title: "400_499_Total_labour_force"
+    description: "Total labour force"
+  - name: I_400_499_Notin_LF
+    title: "400_499_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_400_499_LF_sta_NS
+    title: "400_499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_400_499_Tot
+    title: "400_499_Total"
+    description: "Total"
+  - name: I_500_649_Emp_WFT
+    title: "500_649_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_500_649_Emp_WPT
+    title: "500_649_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_500_649_Emp_AW
+    title: "500_649_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_500_649_E_T
+    title: "500_649_Employed_Total"
+    description: "Employed: Total"
+  - name: I_500_649_UnE_lfw_FTW
+    title: "500_649_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_500_649_UnE_lfw_PTW
+    title: "500_649_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_500_649_UnE_lfw_Tot
+    title: "500_649_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_500_649_T_LF
+    title: "500_649_Total_labour_force"
+    description: "Total labour force"
+  - name: I_500_649_Notin_LF
+    title: "500_649_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_500_649_LF_sta_NS
+    title: "500_649_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_500_649_Tot
+    title: "500_649_Total"
+    description: "Total"
+  - name: I_650_799_Emp_WFT
+    title: "650_799_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_650_799_Emp_WPT
+    title: "650_799_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_650_799_Emp_AW
+    title: "650_799_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_650_799_E_T
+    title: "650_799_Employed_Total"
+    description: "Employed: Total"
+  - name: I_650_799_UnE_lfw_FTW
+    title: "650_799_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_650_799_UnE_lfw_PTW
+    title: "650_799_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_650_799_UnE_lfw_Tot
+    title: "650_799_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_650_799_T_LF
+    title: "650_799_Total_labour_force"
+    description: "Total labour force"
+  - name: I_650_799_Notin_LF
+    title: "650_799_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_650_799_LF_sta_NS
+    title: "650_799_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_650_799_Tot
+    title: "650_799_Total"
+    description: "Total"
+  - name: I_800_999_Emp_WFT
+    title: "800_999_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_800_999_Emp_WPT
+    title: "800_999_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_800_999_Emp_AW
+    title: "800_999_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_800_999_E_T
+    title: "800_999_Employed_Total"
+    description: "Employed: Total"
+  - name: I_800_999_UnE_lfw_FTW
+    title: "800_999_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_800_999_UnE_lfw_PTW
+    title: "800_999_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_800_999_UnE_lfw_Tot
+    title: "800_999_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_800_999_T_LF
+    title: "800_999_Total_labour_force"
+    description: "Total labour force"
+  - name: I_800_999_Notin_LF
+    title: "800_999_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_800_999_LF_sta_NS
+    title: "800_999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_800_999_Tot
+    title: "800_999_Total"
+    description: "Total"
+  - name: I_1000_1249_Emp_WFT
+    title: "1000_1249_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_1000_1249_Emp_WPT
+    title: "1000_1249_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_1000_1249_Emp_AW
+    title: "1000_1249_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_1000_1249_E_T
+    title: "1000_1249_Employed_Total"
+    description: "Employed: Total"
+  - name: I_1000_1249_UnE_lfw_FTW
+    title: "1000_1249_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_1000_1249_UnE_lfw_PTW
+    title: "1000_1249_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_1000_1249_UnE_lfw_Tot
+    title: "1000_1249_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_1000_1249_T_LF
+    title: "1000_1249_Total_labour_force"
+    description: "Total labour force"
+  - name: I_1000_1249_Notin_LF
+    title: "1000_1249_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_1000_1249_LF_sta_NS
+    title: "1000_1249_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1000_1249_Tot
+    title: "1000_1249_Total"
+    description: "Total"
+  - name: I_1250_1499_Emp_WFT
+    title: "1250_1499_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_1250_1499_Emp_WPT
+    title: "1250_1499_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_1250_1499_Emp_AW
+    title: "1250_1499_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_1250_1499_E_T
+    title: "1250_1499_Employed_Total"
+    description: "Employed: Total"
+  - name: I_1250_1499_UnE_lfw_FTW
+    title: "1250_1499_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_1250_1499_UnE_lfw_PTW
+    title: "1250_1499_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_1250_1499_UnE_lfw_Tot
+    title: "1250_1499_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_1250_1499_T_LF
+    title: "1250_1499_Total_labour_force"
+    description: "Total labour force"
+  - name: I_1250_1499_Notin_LF
+    title: "1250_1499_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_1250_1499_LF_sta_NS
+    title: "1250_1499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1250_1499_Tot
+    title: "1250_1499_Total"
+    description: "Total"
+  - name: I_1500_1749_Emp_WFT
+    title: "1500_1749_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_1500_1749_Emp_WPT
+    title: "1500_1749_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_1500_1749_Emp_AW
+    title: "1500_1749_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_1500_1749_E_T
+    title: "1500_1749_Employed_Total"
+    description: "Employed: Total"
+  - name: I_1500_1749_UnE_lfw_FTW
+    title: "1500_1749_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_1500_1749_UnE_lfw_PTW
+    title: "1500_1749_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_1500_1749_UnE_lfw_Tot
+    title: "1500_1749_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_1500_1749_T_LF
+    title: "1500_1749_Total_labour_force"
+    description: "Total labour force"
+  - name: I_1500_1749_Notin_LF
+    title: "1500_1749_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_1500_1749_LF_sta_NS
+    title: "1500_1749_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1500_1749_Tot
+    title: "1500_1749_Total"
+    description: "Total"
+  - name: I_1750_1999_Emp_WFT
+    title: "1750_1999_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_1750_1999_Emp_WPT
+    title: "1750_1999_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_1750_1999_Emp_AW
+    title: "1750_1999_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_1750_1999_E_T
+    title: "1750_1999_Employed_Total"
+    description: "Employed: Total"
+  - name: I_1750_1999_UnE_lfw_FTW
+    title: "1750_1999_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_1750_1999_UnE_lfw_PTW
+    title: "1750_1999_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_1750_1999_UnE_lfw_Tot
+    title: "1750_1999_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_1750_1999_T_LF
+    title: "1750_1999_Total_labour_force"
+    description: "Total labour force"
+  - name: I_1750_1999_Notin_LF
+    title: "1750_1999_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_1750_1999_LF_sta_NS
+    title: "1750_1999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_1750_1999_Tot
+    title: "1750_1999_Total"
+    description: "Total"
+  - name: I_2000_2499_Emp_WFT
+    title: "2000_2499_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_2000_2499_Emp_WPT
+    title: "2000_2499_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_2000_2499_Emp_AW
+    title: "2000_2499_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_2000_2499_E_T
+    title: "2000_2499_Employed_Total"
+    description: "Employed: Total"
+  - name: I_2000_2499_UnE_lfw_FTW
+    title: "2000_2499_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_2000_2499_UnE_lfw_PTW
+    title: "2000_2499_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_2000_2499_UnE_lfw_Tot
+    title: "2000_2499_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_2000_2499_T_LF
+    title: "2000_2499_Total_labour_force"
+    description: "Total labour force"
+  - name: I_2000_2499_Notin_LF
+    title: "2000_2499_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_2000_2499_LF_sta_NS
+    title: "2000_2499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_2000_2499_Tot
+    title: "2000_2499_Total"
+    description: "Total"
+  - name: I_2500_2999_Emp_WFT
+    title: "2500_2999_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_2500_2999_Emp_WPT
+    title: "2500_2999_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_2500_2999_Emp_AW
+    title: "2500_2999_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_2500_2999_E_T
+    title: "2500_2999_Employed_Total"
+    description: "Employed: Total"
+  - name: I_2500_2999_UnE_lfw_FTW
+    title: "2500_2999_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_2500_2999_UnE_lfw_PTW
+    title: "2500_2999_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_2500_2999_UnE_lfw_Tot
+    title: "2500_2999_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_2500_2999_T_LF
+    title: "2500_2999_Total_labour_force"
+    description: "Total labour force"
+  - name: I_2500_2999_Notin_LF
+    title: "2500_2999_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_2500_2999_LF_sta_NS
+    title: "2500_2999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_2500_2999_Tot
+    title: "2500_2999_Total"
+    description: "Total"
+  - name: I_3000_3499_Emp_WFT
+    title: "3000_3499_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_3000_3499_Emp_WPT
+    title: "3000_3499_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_3000_3499_Emp_AW
+    title: "3000_3499_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_3000_3499_E_T
+    title: "3000_3499_Employed_Total"
+    description: "Employed: Total"
+  - name: I_3000_3499_UnE_lfw_FTW
+    title: "3000_3499_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_3000_3499_UnE_lfw_PTW
+    title: "3000_3499_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_3000_3499_UnE_lfw_Tot
+    title: "3000_3499_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_3000_3499_T_LF
+    title: "3000_3499_Total_labour_force"
+    description: "Total labour force"
+  - name: I_3000_3499_Notin_LF
+    title: "3000_3499_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_3000_3499_LF_sta_NS
+    title: "3000_3499_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_3000_3499_Tot
+    title: "3000_3499_Total"
+    description: "Total"
+  - name: I_3500_3999_Emp_WFT
+    title: "3500_3999_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_3500_3999_Emp_WPT
+    title: "3500_3999_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_3500_3999_Emp_AW
+    title: "3500_3999_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_3500_3999_E_T
+    title: "3500_3999_Employed_Total"
+    description: "Employed: Total"
+  - name: I_3500_3999_UnE_lfw_FTW
+    title: "3500_3999_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_3500_3999_UnE_lfw_PTW
+    title: "3500_3999_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_3500_3999_UnE_lfw_Tot
+    title: "3500_3999_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_3500_3999_T_LF
+    title: "3500_3999_Total_labour_force"
+    description: "Total labour force"
+  - name: I_3500_3999_Notin_LF
+    title: "3500_3999_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_3500_3999_LF_sta_NS
+    title: "3500_3999_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_3500_3999_Tot
+    title: "3500_3999_Total"
+    description: "Total"
+  - name: I_4000more_Emp_WFT
+    title: "4000_or_more_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: I_4000more_Emp_WPT
+    title: "4000_or_more_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: I_4000more_Emp_AW
+    title: "4000_or_more_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: I_4000more_E_T
+    title: "4000_or_more_Employed_Total"
+    description: "Employed: Total"
+  - name: I_4000more_UnE_lfw_FTW
+    title: "4000_or_more_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: I_4000more_UnE_lfw_PTW
+    title: "4000_or_more_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: I_4000more_UnE_lfw_Tot
+    title: "4000_or_more_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: I_4000more_T_LF
+    title: "4000_or_more_Total_labour_force"
+    description: "Total labour force"
+  - name: I_4000more_Notin_LF
+    title: "4000_or_more_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: I_4000more_LF_sta_NS
+    title: "4000_or_more_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: I_4000more_Tot
+    title: "4000_or_more_Total"
+    description: "Total"
+  - name: Part_inc_sta_Emp_WFT
+    title: "Partial_income_stated_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: Part_inc_sta_Emp_WPT
+    title: "Partial_income_stated_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: Part_inc_sta_Emp_AW
+    title: "Partial_income_stated_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: Part_inc_sta_E_T
+    title: "Partial_income_stated_Employed_Total"
+    description: "Employed: Total"
+  - name: Part_inc_sta_UnE_lfw_FTW
+    title: "Partial_income_stated_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: Part_inc_sta_UnE_lfw_PTW
+    title: "Partial_income_stated_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: Part_inc_sta_UnE_lfw_Tot
+    title: "Partial_income_stated_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: Part_inc_sta_T_LF
+    title: "Partial_income_stated_Total_labour_force"
+    description: "Total labour force"
+  - name: Part_inc_sta_Notin_LF
+    title: "Partial_income_stated_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: Part_inc_sta_LF_sta_NS
+    title: "Partial_income_stated_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: Part_inc_sta_Tot
+    title: "Partial_income_stated_Total"
+    description: "Total"
+  - name: All_inc_NS_Emp_WFT
+    title: "All_incomes_not_stated_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: All_inc_NS_Emp_WPT
+    title: "All_incomes_not_stated_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: All_inc_NS_Emp_AW
+    title: "All_incomes_not_stated_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: All_inc_NS_E_T
+    title: "All_incomes_not_stated_Employed_Total"
+    description: "Employed: Total"
+  - name: All_inc_NS_UnE_lfw_FTW
+    title: "All_incomes_not_stated_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: All_inc_NS_UnE_lfw_PTW
+    title: "All_incomes_not_stated_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: All_inc_NS_UnE_lfw_Tot
+    title: "All_incomes_not_stated_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: All_inc_NS_T_LF
+    title: "All_incomes_not_stated_Total_labour_force"
+    description: "Total labour force"
+  - name: All_inc_NS_Notin_LF
+    title: "All_incomes_not_stated_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: All_inc_NS_LF_sta_NS
+    title: "All_incomes_not_stated_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: All_inc_NS_Tot
+    title: "All_incomes_not_stated_Total"
+    description: "Total"
+  - name: Tot_Emp_WFT
+    title: "Total_Employed_Worked_full_time"
+    description: "Employed: Worked full-time"
+  - name: Tot_Emp_WPT
+    title: "Total_Employed_Worked_part_time"
+    description: "Employed: Worked part-time"
+  - name: Tot_Emp_AW
+    title: "Total_Employed_Away_from_work"
+    description: "Employed: Away from work"
+  - name: Tot_E_T
+    title: "Total_Employed_Total"
+    description: "Employed: Total"
+  - name: Tot_UnE_lfw_FTW
+    title: "Total_Unemployed_looking_for_Full_time_work"
+    description: "Unemployed, looking for: Full-time work"
+  - name: Tot_UnE_lfw_PTW
+    title: "Total_Unemployed_looking_for_Part_time_work"
+    description: "Unemployed, looking for: Part-time work"
+  - name: Tot_UnE_lfw_Tot
+    title: "Total_Unemployed_looking_for_Total"
+    description: "Unemployed, looking for: Total"
+  - name: Tot_T_LF
+    title: "Total_Total_labour_force"
+    description: "Total labour force"
+  - name: Tot_Notin_LF
+    title: "Total_Not_in_the_labour_force"
+    description: "Not in the labour force"
+  - name: Tot_LF_sta_NS
+    title: "Total_Labour_force_status_not_stated"
+    description: "Labour force status not stated"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"

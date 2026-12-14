@@ -1,0 +1,1338 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G53 Highest Non-School Qualification: Level of Education by Industry of Employment by Sex"
+description: |-
+  G53 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Employed persons aged 15 years and over with a non-school qualification.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_AgriForestFish_PD
+    title: "MALES_Agriculture_Forestry_and_Fishing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_AgriForestFish_GD_GC
+    title: "MALES_Agriculture_Forestry_and_Fishing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_AgriForestFish_BD
+    title: "MALES_Agriculture_Forestry_and_Fishing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_AgriForestFish_AdD_D
+    title: "MALES_Agriculture_Forestry_and_Fishing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_AgriForestFish_Cert
+    title: "MALES_Agriculture_Forestry_and_Fishing_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_AgriForestFish_ID_NS
+    title: "MALES_Agriculture_Forestry_and_Fishing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_AgriForestFish_ToT
+    title: "MALES_Agriculture_Forestry_and_Fishing_Total"
+    description: "Total|MALES"
+  - name: M_Min_PD
+    title: "MALES_Mining_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_Min_GD_GC
+    title: "MALES_Mining_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_Min_BD
+    title: "MALES_Mining_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_Min_AdD_D
+    title: "MALES_Mining_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_Min_Cert
+    title: "MALES_Mining_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_Min_ID_NS
+    title: "MALES_Mining_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_Min_ToT
+    title: "MALES_Mining_Total"
+    description: "Total|MALES"
+  - name: M_Mnfg_PD
+    title: "MALES_Manufacturing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_Mnfg_GD_GC
+    title: "MALES_Manufacturing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_Mnfg_BD
+    title: "MALES_Manufacturing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_Mnfg_AdD_D
+    title: "MALES_Manufacturing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_Mnfg_Cert
+    title: "MALES_Manufacturing_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_Mnfg_ID_NS
+    title: "MALES_Manufacturing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_Mnfg_ToT
+    title: "MALES_Manufacturing_Total"
+    description: "Total|MALES"
+  - name: M_EGW_WS_PD
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_EGW_WS_GD_GC
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_EGW_WS_BD
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_EGW_WS_AdD_D
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_EGW_WS_Cert
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_EGW_WS_ID_NS
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_EGW_WS_ToT
+    title: "MALES_Electricity_Gas_Water_and_Waste_Services_Total"
+    description: "Total|MALES"
+  - name: M_Cnstn_PD
+    title: "MALES_Construction_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_Cnstn_GD_GC
+    title: "MALES_Construction_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_Cnstn_BD
+    title: "MALES_Construction_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_Cnstn_AdD_D
+    title: "MALES_Construction_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_Cnstn_Cert
+    title: "MALES_Construction_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_Cnstn_ID_NS
+    title: "MALES_Construction_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_Cnstn_ToT
+    title: "MALES_Construction_Total"
+    description: "Total|MALES"
+  - name: M_WTrade_PD
+    title: "MALES_Wholesale_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_WTrade_GD_GC
+    title: "MALES_Wholesale_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_WTrade_BD
+    title: "MALES_Wholesale_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_WTrade_AdD_D
+    title: "MALES_Wholesale_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_WTrade_Cert
+    title: "MALES_Wholesale_Trade_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_WTrade_ID_NS
+    title: "MALES_Wholesale_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_WTrade_ToT
+    title: "MALES_Wholesale_Trade_Total"
+    description: "Total|MALES"
+  - name: M_RTrade_PD
+    title: "MALES_Retail_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_RTrade_GD_GC
+    title: "MALES_Retail_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_RTrade_BD
+    title: "MALES_Retail_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_RTrade_AdD_D
+    title: "MALES_Retail_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_RTrade_Cert
+    title: "MALES_Retail_Trade_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_RTrade_ID_NS
+    title: "MALES_Retail_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_RTrade_ToT
+    title: "MALES_Retail_Trade_Total"
+    description: "Total|MALES"
+  - name: M_AccomFoodS_PD
+    title: "MALES_Accommodation_and_Food_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_AccomFoodS_GD_GC
+    title: "MALES_Accommodation_and_Food_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_AccomFoodS_BD
+    title: "MALES_Accommodation_and_Food_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_AccomFoodS_AdD_D
+    title: "MALES_Accommodation_and_Food_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_AccomFoodS_Cert
+    title: "MALES_Accommodation_and_Food_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_AccomFoodS_ID_NS
+    title: "MALES_Accommodation_and_Food_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_AccomFoodS_ToT
+    title: "MALES_Accommodation_and_Food_Services_Total"
+    description: "Total|MALES"
+  - name: M_TransPostWhse_PD
+    title: "MALES_Transport_Postal_and_Warehousing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_TransPostWhse_GD_GC
+    title: "MALES_Transport_Postal_and_Warehousing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_TransPostWhse_BD
+    title: "MALES_Transport_Postal_and_Warehousing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_TransPostWhse_AdD_D
+    title: "MALES_Transport_Postal_and_Warehousing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_TransPostWhse_Cert
+    title: "MALES_Transport_Postal_and_Warehousing_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_TransPostWhse_ID_NS
+    title: "MALES_Transport_Postal_and_Warehousing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_TransPostWhse_ToT
+    title: "MALES_Transport_Postal_and_Warehousing_Total"
+    description: "Total|MALES"
+  - name: M_InfoMedTelecom_PD
+    title: "MALES_Information_Media_and_Telecommunications_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_InfoMedTelecom_GD_GC
+    title: "MALES_Information_Media_and_Telecommunications_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_InfoMedTelecom_BD
+    title: "MALES_Information_Media_and_Telecommunications_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_InfoMedTelecom_AdD_D
+    title: "MALES_Information_Media_and_Telecommunications_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_InfoMedTelecom_Cert
+    title: "MALES_Information_Media_and_Telecommunications_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_InfoMedTelecom_ID_NS
+    title: "MALES_Information_Media_and_Telecommunications_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_InfoMedTelecom_ToT
+    title: "MALES_Information_Media_and_Telecommunications_Total"
+    description: "Total|MALES"
+  - name: M_FinInsurS_PD
+    title: "MALES_Financial_and_Insurance_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_FinInsurS_GD_GC
+    title: "MALES_Financial_and_Insurance_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_FinInsurS_BD
+    title: "MALES_Financial_and_Insurance_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_FinInsurS_AdD_D
+    title: "MALES_Financial_and_Insurance_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_FinInsurS_Cert
+    title: "MALES_Financial_and_Insurance_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_FinInsurS_ID_NS
+    title: "MALES_Financial_and_Insurance_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_FinInsurS_ToT
+    title: "MALES_Financial_and_Insurance_Services_Total"
+    description: "Total|MALES"
+  - name: M_RentHirREserv_PD
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_RentHirREserv_GD_GC
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_RentHirREserv_BD
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_RentHirREserv_AdD_D
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_RentHirREserv_Cert
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_RentHirREserv_ID_NS
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_RentHirREserv_ToT
+    title: "MALES_Rental_Hiring_and_Real_Estate_Services_Total"
+    description: "Total|MALES"
+  - name: M_ProScieTechServ_PD
+    title: "MALES_Professional_Scientific_and_Technical_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_ProScieTechServ_GD_GC
+    title: "MALES_Professional_Scientific_and_Technical_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_ProScieTechServ_BD
+    title: "MALES_Professional_Scientific_and_Technical_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_ProScieTechServ_AdD_D
+    title: "MALES_Professional_Scientific_and_Technical_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_ProScieTechServ_Cert
+    title: "MALES_Professional_Scientific_and_Technical_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_ProScieTechServ_ID_NS
+    title: "MALES_Professional_Scientific_and_Technical_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_ProScieTechServ_ToT
+    title: "MALES_Professional_Scientific_and_Technical_Services_Total"
+    description: "Total|MALES"
+  - name: M_AdminSupServ_PD
+    title: "MALES_Administrative_and_Support_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_AdminSupServ_GD_GC
+    title: "MALES_Administrative_and_Support_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_AdminSupServ_BD
+    title: "MALES_Administrative_and_Support_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_AdminSupServ_AdD_D
+    title: "MALES_Administrative_and_Support_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_AdminSupServ_Cert
+    title: "MALES_Administrative_and_Support_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_AdminSupServ_ID_NS
+    title: "MALES_Administrative_and_Support_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_AdminSupServ_ToT
+    title: "MALES_Administrative_and_Support_Services_Total"
+    description: "Total|MALES"
+  - name: M_PubAdmiSafety_PD
+    title: "MALES_Public_Administration_and_Safety_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_PubAdmiSafety_GD_GC
+    title: "MALES_Public_Administration_and_Safety_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_PubAdmiSafety_BD
+    title: "MALES_Public_Administration_and_Safety_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_PubAdmiSafety_AdD_D
+    title: "MALES_Public_Administration_and_Safety_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_PubAdmiSafety_Cert
+    title: "MALES_Public_Administration_and_Safety_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_PubAdmiSafety_ID_NS
+    title: "MALES_Public_Administration_and_Safety_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_PubAdmiSafety_ToT
+    title: "MALES_Public_Administration_and_Safety_Total"
+    description: "Total|MALES"
+  - name: M_EducTrain_PD
+    title: "MALES_Education_and_Training_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_EducTrain_GD_GC
+    title: "MALES_Education_and_Training_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_EducTrain_BD
+    title: "MALES_Education_and_Training_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_EducTrain_AdD_D
+    title: "MALES_Education_and_Training_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_EducTrain_Cert
+    title: "MALES_Education_and_Training_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_EducTrain_ID_NS
+    title: "MALES_Education_and_Training_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_EducTrain_ToT
+    title: "MALES_Education_and_Training_Total"
+    description: "Total|MALES"
+  - name: M_HealthCareSocA_PD
+    title: "MALES_Health_Care_and_Social_Assistance_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_HealthCareSocA_GD_GC
+    title: "MALES_Health_Care_and_Social_Assistance_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_HealthCareSocA_BD
+    title: "MALES_Health_Care_and_Social_Assistance_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_HealthCareSocA_AdD_D
+    title: "MALES_Health_Care_and_Social_Assistance_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_HealthCareSocA_Cert
+    title: "MALES_Health_Care_and_Social_Assistance_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_HealthCareSocA_ID_NS
+    title: "MALES_Health_Care_and_Social_Assistance_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_HealthCareSocA_ToT
+    title: "MALES_Health_Care_and_Social_Assistance_Total"
+    description: "Total|MALES"
+  - name: M_ArtRecServ_PD
+    title: "MALES_Arts_and_Recreation_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_ArtRecServ_GD_GC
+    title: "MALES_Arts_and_Recreation_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_ArtRecServ_BD
+    title: "MALES_Arts_and_Recreation_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_ArtRecServ_AdD_D
+    title: "MALES_Arts_and_Recreation_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_ArtRecServ_Cert
+    title: "MALES_Arts_and_Recreation_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_ArtRecServ_ID_NS
+    title: "MALES_Arts_and_Recreation_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_ArtRecServ_ToT
+    title: "MALES_Arts_and_Recreation_Services_Total"
+    description: "Total|MALES"
+  - name: M_OthServ_PD
+    title: "MALES_Other_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_OthServ_GD_GC
+    title: "MALES_Other_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_OthServ_BD
+    title: "MALES_Other_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_OthServ_AdD_D
+    title: "MALES_Other_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_OthServ_Cert
+    title: "MALES_Other_Services_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_OthServ_ID_NS
+    title: "MALES_Other_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_OthServ_ToT
+    title: "MALES_Other_Services_Total"
+    description: "Total|MALES"
+  - name: M_ID_NS_PD
+    title: "MALES_Inadequately_described_Not_stated_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_ID_NS_GD_GC
+    title: "MALES_Inadequately_described_Not_stated_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_ID_NS_BD
+    title: "MALES_Inadequately_described_Not_stated_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_ID_NS_AdD_D
+    title: "MALES_Inadequately_described_Not_stated_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_ID_NS_Cert
+    title: "MALES_Inadequately_described_Not_stated_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_ID_NS_ID_NS
+    title: "MALES_Inadequately_described_Not_stated_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_ID_NS_ToT
+    title: "MALES_Inadequately_described_Not_stated_Total"
+    description: "Total|MALES"
+  - name: M_ToT_PD
+    title: "MALES_Total_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|MALES"
+  - name: M_ToT_GD_GC
+    title: "MALES_Total_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|MALES"
+  - name: M_ToT_BD
+    title: "MALES_Total_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|MALES"
+  - name: M_ToT_AdD_D
+    title: "MALES_Total_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelMALES"
+  - name: M_ToT_Cert
+    title: "MALES_Total_Certificate_Level"
+    description: "Certificate Level|MALES"
+  - name: M_ToT_ID_NS
+    title: "MALES_Total_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|MALES"
+  - name: M_ToT_ToT
+    title: "MALES_Total_Total"
+    description: "Total|MALES"
+  - name: F_AgriForestFish_PD
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_AgriForestFish_GD_GC
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_AgriForestFish_BD
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_AgriForestFish_AdD_D
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_AgriForestFish_Cert
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_AgriForestFish_ID_NS
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_AgriForestFish_ToT
+    title: "FEMALES_Agriculture_Forestry_and_Fishing_Total"
+    description: "Total|FEMALES"
+  - name: F_Min_PD
+    title: "FEMALES_Mining_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_Min_GD_GC
+    title: "FEMALES_Mining_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_Min_BD
+    title: "FEMALES_Mining_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_Min_AdD_D
+    title: "FEMALES_Mining_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_Min_Cert
+    title: "FEMALES_Mining_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_Min_ID_NS
+    title: "FEMALES_Mining_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_Min_ToT
+    title: "FEMALES_Mining_Total"
+    description: "Total|FEMALES"
+  - name: F_Mnfg_PD
+    title: "FEMALES_Manufacturing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_Mnfg_GD_GC
+    title: "FEMALES_Manufacturing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_Mnfg_BD
+    title: "FEMALES_Manufacturing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_Mnfg_AdD_D
+    title: "FEMALES_Manufacturing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_Mnfg_Cert
+    title: "FEMALES_Manufacturing_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_Mnfg_ID_NS
+    title: "FEMALES_Manufacturing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_Mnfg_ToT
+    title: "FEMALES_Manufacturing_Total"
+    description: "Total|FEMALES"
+  - name: F_EGW_WS_PD
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_EGW_WS_GD_GC
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_EGW_WS_BD
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_EGW_WS_AdD_D
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_EGW_WS_Cert
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_EGW_WS_ID_NS
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_EGW_WS_ToT
+    title: "FEMALES_Electricity_Gas_Water_and_Waste_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_Cnstn_PD
+    title: "FEMALES_Construction_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_Cnstn_GD_GC
+    title: "FEMALES_Construction_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_Cnstn_BD
+    title: "FEMALES_Construction_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_Cnstn_AdD_D
+    title: "FEMALES_Construction_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_Cnstn_Cert
+    title: "FEMALES_Construction_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_Cnstn_ID_NS
+    title: "FEMALES_Construction_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_Cnstn_ToT
+    title: "FEMALES_Construction_Total"
+    description: "Total|FEMALES"
+  - name: F_WTrade_PD
+    title: "FEMALES_Wholesale_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_WTrade_GD_GC
+    title: "FEMALES_Wholesale_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_WTrade_BD
+    title: "FEMALES_Wholesale_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_WTrade_AdD_D
+    title: "FEMALES_Wholesale_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_WTrade_Cert
+    title: "FEMALES_Wholesale_Trade_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_WTrade_ID_NS
+    title: "FEMALES_Wholesale_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_WTrade_ToT
+    title: "FEMALES_Wholesale_Trade_Total"
+    description: "Total|FEMALES"
+  - name: F_RTrade_PD
+    title: "FEMALES_Retail_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_RTrade_GD_GC
+    title: "FEMALES_Retail_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_RTrade_BD
+    title: "FEMALES_Retail_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_RTrade_AdD_D
+    title: "FEMALES_Retail_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_RTrade_Cert
+    title: "FEMALES_Retail_Trade_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_RTrade_ID_NS
+    title: "FEMALES_Retail_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_RTrade_ToT
+    title: "FEMALES_Retail_Trade_Total"
+    description: "Total|FEMALES"
+  - name: F_AccomFoodS_PD
+    title: "FEMALES_Accommodation_and_Food_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_AccomFoodS_GD_GC
+    title: "FEMALES_Accommodation_and_Food_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_AccomFoodS_BD
+    title: "FEMALES_Accommodation_and_Food_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_AccomFoodS_AdD_D
+    title: "FEMALES_Accommodation_and_Food_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_AccomFoodS_Cert
+    title: "FEMALES_Accommodation_and_Food_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_AccomFoodS_ID_NS
+    title: "FEMALES_Accommodation_and_Food_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_AccomFoodS_ToT
+    title: "FEMALES_Accommodation_and_Food_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_TransPostWhse_PD
+    title: "FEMALES_Transport_Postal_and_Warehousing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_TransPostWhse_GD_GC
+    title: "FEMALES_Transport_Postal_and_Warehousing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_TransPostWhse_BD
+    title: "FEMALES_Transport_Postal_and_Warehousing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_TransPostWhse_AdD_D
+    title: "FEMALES_Transport_Postal_and_Warehousing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_TransPostWhse_Cert
+    title: "FEMALES_Transport_Postal_and_Warehousing_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_TransPostWhse_ID_NS
+    title: "FEMALES_Transport_Postal_and_Warehousing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_TransPostWhse_ToT
+    title: "FEMALES_Transport_Postal_and_Warehousing_Total"
+    description: "Total|FEMALES"
+  - name: F_InfoMedTelecom_PD
+    title: "FEMALES_Information_Media_and_Telecommunications_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_InfoMedTelecom_GD_GC
+    title: "FEMALES_Information_Media_and_Telecommunications_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_InfoMedTelecom_BD
+    title: "FEMALES_Information_Media_and_Telecommunications_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_InfoMedTelecom_AdD_D
+    title: "FEMALES_Information_Media_and_Telecommunications_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_InfoMedTelecom_Cert
+    title: "FEMALES_Information_Media_and_Telecommunications_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_InfoMedTelecom_ID_NS
+    title: "FEMALES_Information_Media_and_Telecommunications_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_InfoMedTelecom_ToT
+    title: "FEMALES_Information_Media_and_Telecommunications_Total"
+    description: "Total|FEMALES"
+  - name: F_FinInsurS_PD
+    title: "FEMALES_Financial_and_Insurance_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_FinInsurS_GD_GC
+    title: "FEMALES_Financial_and_Insurance_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_FinInsurS_BD
+    title: "FEMALES_Financial_and_Insurance_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_FinInsurS_AdD_D
+    title: "FEMALES_Financial_and_Insurance_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_FinInsurS_Cert
+    title: "FEMALES_Financial_and_Insurance_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_FinInsurS_ID_NS
+    title: "FEMALES_Financial_and_Insurance_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_FinInsurS_ToT
+    title: "FEMALES_Financial_and_Insurance_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_RentHirREserv_PD
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_RentHirREserv_GD_GC
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_RentHirREserv_BD
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_RentHirREserv_AdD_D
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_RentHirREserv_Cert
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_RentHirREserv_ID_NS
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_RentHirREserv_ToT
+    title: "FEMALES_Rental_Hiring_and_Real_Estate_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_ProScieTechServ_PD
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_ProScieTechServ_GD_GC
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_ProScieTechServ_BD
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_ProScieTechServ_AdD_D
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_ProScieTechServ_Cert
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_ProScieTechServ_ID_NS
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_ProScieTechServ_ToT
+    title: "FEMALES_Professional_Scientific_and_Technical_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_AdminSupServ_PD
+    title: "FEMALES_Administrative_and_Support_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_AdminSupServ_GD_GC
+    title: "FEMALES_Administrative_and_Support_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_AdminSupServ_BD
+    title: "FEMALES_Administrative_and_Support_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_AdminSupServ_AdD_D
+    title: "FEMALES_Administrative_and_Support_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_AdminSupServ_Cert
+    title: "FEMALES_Administrative_and_Support_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_AdminSupServ_ID_NS
+    title: "FEMALES_Administrative_and_Support_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_AdminSupServ_ToT
+    title: "FEMALES_Administrative_and_Support_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_PubAdmiSafety_PD
+    title: "FEMALES_Public_Administration_and_Safety_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_PubAdmiSafety_GD_GC
+    title: "FEMALES_Public_Administration_and_Safety_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_PubAdmiSafety_BD
+    title: "FEMALES_Public_Administration_and_Safety_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_PubAdmiSafety_AdD_D
+    title: "FEMALES_Public_Administration_and_Safety_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_PubAdmiSafety_Cert
+    title: "FEMALES_Public_Administration_and_Safety_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_PubAdmiSafety_ID_NS
+    title: "FEMALES_Public_Administration_and_Safety_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_PubAdmiSafety_ToT
+    title: "FEMALES_Public_Administration_and_Safety_Total"
+    description: "Total|FEMALES"
+  - name: F_EducTrain_PD
+    title: "FEMALES_Education_and_Training_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_EducTrain_GD_GC
+    title: "FEMALES_Education_and_Training_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_EducTrain_BD
+    title: "FEMALES_Education_and_Training_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_EducTrain_AdD_D
+    title: "FEMALES_Education_and_Training_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_EducTrain_Cert
+    title: "FEMALES_Education_and_Training_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_EducTrain_ID_NS
+    title: "FEMALES_Education_and_Training_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_EducTrain_ToT
+    title: "FEMALES_Education_and_Training_Total"
+    description: "Total|FEMALES"
+  - name: F_HealthCareSocA_PD
+    title: "FEMALES_Health_Care_and_Social_Assistance_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_HealthCareSocA_GD_GC
+    title: "FEMALES_Health_Care_and_Social_Assistance_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_HealthCareSocA_BD
+    title: "FEMALES_Health_Care_and_Social_Assistance_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_HealthCareSocA_AdD_D
+    title: "FEMALES_Health_Care_and_Social_Assistance_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_HealthCareSocA_Cert
+    title: "FEMALES_Health_Care_and_Social_Assistance_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_HealthCareSocA_ID_NS
+    title: "FEMALES_Health_Care_and_Social_Assistance_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_HealthCareSocA_ToT
+    title: "FEMALES_Health_Care_and_Social_Assistance_Total"
+    description: "Total|FEMALES"
+  - name: F_ArtRecServ_PD
+    title: "FEMALES_Arts_and_Recreation_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_ArtRecServ_GD_GC
+    title: "FEMALES_Arts_and_Recreation_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_ArtRecServ_BD
+    title: "FEMALES_Arts_and_Recreation_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_ArtRecServ_AdD_D
+    title: "FEMALES_Arts_and_Recreation_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_ArtRecServ_Cert
+    title: "FEMALES_Arts_and_Recreation_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_ArtRecServ_ID_NS
+    title: "FEMALES_Arts_and_Recreation_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_ArtRecServ_ToT
+    title: "FEMALES_Arts_and_Recreation_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_OthServ_PD
+    title: "FEMALES_Other_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_OthServ_GD_GC
+    title: "FEMALES_Other_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_OthServ_BD
+    title: "FEMALES_Other_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_OthServ_AdD_D
+    title: "FEMALES_Other_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_OthServ_Cert
+    title: "FEMALES_Other_Services_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_OthServ_ID_NS
+    title: "FEMALES_Other_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_OthServ_ToT
+    title: "FEMALES_Other_Services_Total"
+    description: "Total|FEMALES"
+  - name: F_ID_NS_PD
+    title: "FEMALES_Inadequately_described_Not_stated_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_ID_NS_GD_GC
+    title: "FEMALES_Inadequately_described_Not_stated_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_ID_NS_BD
+    title: "FEMALES_Inadequately_described_Not_stated_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_ID_NS_AdD_D
+    title: "FEMALES_Inadequately_described_Not_stated_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_ID_NS_Cert
+    title: "FEMALES_Inadequately_described_Not_stated_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_ID_NS_ID_NS
+    title: "FEMALES_Inadequately_described_Not_stated_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_ID_NS_ToT
+    title: "FEMALES_Inadequately_described_Not_stated_Total"
+    description: "Total|FEMALES"
+  - name: F_ToT_PD
+    title: "FEMALES_Total_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|FEMALES"
+  - name: F_ToT_GD_GC
+    title: "FEMALES_Total_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|FEMALES"
+  - name: F_ToT_BD
+    title: "FEMALES_Total_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|FEMALES"
+  - name: F_ToT_AdD_D
+    title: "FEMALES_Total_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma| LevelFEMALES"
+  - name: F_ToT_Cert
+    title: "FEMALES_Total_Certificate_Level"
+    description: "Certificate Level|FEMALES"
+  - name: F_ToT_ID_NS
+    title: "FEMALES_Total_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|FEMALES"
+  - name: F_ToT_ToT
+    title: "FEMALES_Total_Total"
+    description: "Total|FEMALES"
+  - name: P_AgriForestFish_PD
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_AgriForestFish_GD_GC
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_AgriForestFish_BD
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_AgriForestFish_AdD_D
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_AgriForestFish_Cert
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_AgriForestFish_ID_NS
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_AgriForestFish_ToT
+    title: "PERSONS_Agriculture_Forestry_and_Fishing_Total"
+    description: "Total|PERSONS"
+  - name: P_Min_PD
+    title: "PERSONS_Mining_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_Min_GD_GC
+    title: "PERSONS_Mining_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_Min_BD
+    title: "PERSONS_Mining_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_Min_AdD_D
+    title: "PERSONS_Mining_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_Min_Cert
+    title: "PERSONS_Mining_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_Min_ID_NS
+    title: "PERSONS_Mining_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_Min_ToT
+    title: "PERSONS_Mining_Total"
+    description: "Total|PERSONS"
+  - name: P_Mnfg_PD
+    title: "PERSONS_Manufacturing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_Mnfg_GD_GC
+    title: "PERSONS_Manufacturing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_Mnfg_BD
+    title: "PERSONS_Manufacturing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_Mnfg_AdD_D
+    title: "PERSONS_Manufacturing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_Mnfg_Cert
+    title: "PERSONS_Manufacturing_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_Mnfg_ID_NS
+    title: "PERSONS_Manufacturing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_Mnfg_ToT
+    title: "PERSONS_Manufacturing_Total"
+    description: "Total|PERSONS"
+  - name: P_EGW_WS_PD
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_EGW_WS_GD_GC
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_EGW_WS_BD
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_EGW_WS_AdD_D
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_EGW_WS_Cert
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_EGW_WS_ID_NS
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_EGW_WS_ToT
+    title: "PERSONS_Electricity_Gas_Water_and_Waste_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_Cnstn_PD
+    title: "PERSONS_Construction_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_Cnstn_GD_GC
+    title: "PERSONS_Construction_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_Cnstn_BD
+    title: "PERSONS_Construction_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_Cnstn_AdD_D
+    title: "PERSONS_Construction_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_Cnstn_Cert
+    title: "PERSONS_Construction_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_Cnstn_ID_NS
+    title: "PERSONS_Construction_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_Cnstn_ToT
+    title: "PERSONS_Construction_Total"
+    description: "Total|PERSONS"
+  - name: P_WTrade_PD
+    title: "PERSONS_Wholesale_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_WTrade_GD_GC
+    title: "PERSONS_Wholesale_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_WTrade_BD
+    title: "PERSONS_Wholesale_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_WTrade_AdD_D
+    title: "PERSONS_Wholesale_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_WTrade_Cert
+    title: "PERSONS_Wholesale_Trade_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_WTrade_ID_NS
+    title: "PERSONS_Wholesale_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_WTrade_ToT
+    title: "PERSONS_Wholesale_Trade_Total"
+    description: "Total|PERSONS"
+  - name: P_RTrade_PD
+    title: "PERSONS_Retail_Trade_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_RTrade_GD_GC
+    title: "PERSONS_Retail_Trade_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_RTrade_BD
+    title: "PERSONS_Retail_Trade_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_RTrade_AdD_D
+    title: "PERSONS_Retail_Trade_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_RTrade_Cert
+    title: "PERSONS_Retail_Trade_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_RTrade_ID_NS
+    title: "PERSONS_Retail_Trade_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_RTrade_ToT
+    title: "PERSONS_Retail_Trade_Total"
+    description: "Total|PERSONS"
+  - name: P_AccomFoodS_PD
+    title: "PERSONS_Accommodation_and_Food_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_AccomFoodS_GD_GC
+    title: "PERSONS_Accommodation_and_Food_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_AccomFoodS_BD
+    title: "PERSONS_Accommodation_and_Food_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_AccomFoodS_AdD_D
+    title: "PERSONS_Accommodation_and_Food_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_AccomFoodS_Cert
+    title: "PERSONS_Accommodation_and_Food_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_AccomFoodS_ID_NS
+    title: "PERSONS_Accommodation_and_Food_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_AccomFoodS_ToT
+    title: "PERSONS_Accommodation_and_Food_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_TransPostWhse_PD
+    title: "PERSONS_Transport_Postal_and_Warehousing_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_TransPostWhse_GD_GC
+    title: "PERSONS_Transport_Postal_and_Warehousing_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_TransPostWhse_BD
+    title: "PERSONS_Transport_Postal_and_Warehousing_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_TransPostWhse_AdD_D
+    title: "PERSONS_Transport_Postal_and_Warehousing_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_TransPostWhse_Cert
+    title: "PERSONS_Transport_Postal_and_Warehousing_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_TransPostWhse_ID_NS
+    title: "PERSONS_Transport_Postal_and_Warehousing_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_TransPostWhse_ToT
+    title: "PERSONS_Transport_Postal_and_Warehousing_Total"
+    description: "Total|PERSONS"
+  - name: P_InfoMedTelecom_PD
+    title: "PERSONS_Information_Media_and_Telecommunications_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_InfoMedTelecom_GD_GC
+    title: "PERSONS_Information_Media_and_Telecommunications_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_InfoMedTelecom_BD
+    title: "PERSONS_Information_Media_and_Telecommunications_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_InfoMedTelecom_AdD_D
+    title: "PERSONS_Information_Media_and_Telecommunications_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_InfoMedTelecom_Cert
+    title: "PERSONS_Information_Media_and_Telecommunications_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_InfoMedTelecom_ID_NS
+    title: "PERSONS_Information_Media_and_Telecommunications_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_InfoMedTelecom_ToT
+    title: "PERSONS_Information_Media_and_Telecommunications_Total"
+    description: "Total|PERSONS"
+  - name: P_FinInsurS_PD
+    title: "PERSONS_Financial_and_Insurance_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_FinInsurS_GD_GC
+    title: "PERSONS_Financial_and_Insurance_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_FinInsurS_BD
+    title: "PERSONS_Financial_and_Insurance_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_FinInsurS_AdD_D
+    title: "PERSONS_Financial_and_Insurance_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_FinInsurS_Cert
+    title: "PERSONS_Financial_and_Insurance_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_FinInsurS_ID_NS
+    title: "PERSONS_Financial_and_Insurance_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_FinInsurS_ToT
+    title: "PERSONS_Financial_and_Insurance_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_RentHirREserv_PD
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_RentHirREserv_GD_GC
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_RentHirREserv_BD
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_RentHirREserv_AdD_D
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_RentHirREserv_Cert
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_RentHirREserv_ID_NS
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_RentHirREserv_ToT
+    title: "PERSONS_Rental_Hiring_and_Real_Estate_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_ProScieTechServ_PD
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_ProScieTechServ_GD_GC
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_ProScieTechServ_BD
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_ProScieTechServ_AdD_D
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_ProScieTechServ_Cert
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_ProScieTechServ_ID_NS
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_ProScieTechServ_ToT
+    title: "PERSONS_Professional_Scientific_and_Technical_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_AdminSupServ_PD
+    title: "PERSONS_Administrative_and_Support_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_AdminSupServ_GD_GC
+    title: "PERSONS_Administrative_and_Support_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_AdminSupServ_BD
+    title: "PERSONS_Administrative_and_Support_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_AdminSupServ_AdD_D
+    title: "PERSONS_Administrative_and_Support_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_AdminSupServ_Cert
+    title: "PERSONS_Administrative_and_Support_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_AdminSupServ_ID_NS
+    title: "PERSONS_Administrative_and_Support_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_AdminSupServ_ToT
+    title: "PERSONS_Administrative_and_Support_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_PubAdmiSafety_PD
+    title: "PERSONS_Public_Administration_and_Safety_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_PubAdmiSafety_GD_GC
+    title: "PERSONS_Public_Administration_and_Safety_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_PubAdmiSafety_BD
+    title: "PERSONS_Public_Administration_and_Safety_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_PubAdmiSafety_AdD_D
+    title: "PERSONS_Public_Administration_and_Safety_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_PubAdmiSafety_Cert
+    title: "PERSONS_Public_Administration_and_Safety_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_PubAdmiSafety_ID_NS
+    title: "PERSONS_Public_Administration_and_Safety_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_PubAdmiSafety_ToT
+    title: "PERSONS_Public_Administration_and_Safety_Total"
+    description: "Total|PERSONS"
+  - name: P_EducTrain_PD
+    title: "PERSONS_Education_and_Training_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_EducTrain_GD_GC
+    title: "PERSONS_Education_and_Training_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_EducTrain_BD
+    title: "PERSONS_Education_and_Training_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_EducTrain_AdD_D
+    title: "PERSONS_Education_and_Training_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_EducTrain_Cert
+    title: "PERSONS_Education_and_Training_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_EducTrain_ID_NS
+    title: "PERSONS_Education_and_Training_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_EducTrain_ToT
+    title: "PERSONS_Education_and_Training_Total"
+    description: "Total|PERSONS"
+  - name: P_HealthCareSocA_PD
+    title: "PERSONS_Health_Care_and_Social_Assistance_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_HealthCareSocA_GD_GC
+    title: "PERSONS_Health_Care_and_Social_Assistance_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_HealthCareSocA_BD
+    title: "PERSONS_Health_Care_and_Social_Assistance_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_HealthCareSocA_AdD_D
+    title: "PERSONS_Health_Care_and_Social_Assistance_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_HealthCareSocA_Cert
+    title: "PERSONS_Health_Care_and_Social_Assistance_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_HealthCareSocA_ID_NS
+    title: "PERSONS_Health_Care_and_Social_Assistance_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_HealthCareSocA_ToT
+    title: "PERSONS_Health_Care_and_Social_Assistance_Total"
+    description: "Total|PERSONS"
+  - name: P_ArtRecServ_PD
+    title: "PERSONS_Arts_and_Recreation_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_ArtRecServ_GD_GC
+    title: "PERSONS_Arts_and_Recreation_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_ArtRecServ_BD
+    title: "PERSONS_Arts_and_Recreation_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_ArtRecServ_AdD_D
+    title: "PERSONS_Arts_and_Recreation_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_ArtRecServ_Cert
+    title: "PERSONS_Arts_and_Recreation_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_ArtRecServ_ID_NS
+    title: "PERSONS_Arts_and_Recreation_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_ArtRecServ_ToT
+    title: "PERSONS_Arts_and_Recreation_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_OthServ_PD
+    title: "PERSONS_Other_Services_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_OthServ_GD_GC
+    title: "PERSONS_Other_Services_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_OthServ_BD
+    title: "PERSONS_Other_Services_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_OthServ_AdD_D
+    title: "PERSONS_Other_Services_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_OthServ_Cert
+    title: "PERSONS_Other_Services_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_OthServ_ID_NS
+    title: "PERSONS_Other_Services_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_OthServ_ToT
+    title: "PERSONS_Other_Services_Total"
+    description: "Total|PERSONS"
+  - name: P_ID_NS_PD
+    title: "PERSONS_Inadequately_described_Not_stated_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_ID_NS_GD_GC
+    title: "PERSONS_Inadequately_described_Not_stated_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_ID_NS_BD
+    title: "PERSONS_Inadequately_described_Not_stated_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_ID_NS_AdD_D
+    title: "PERSONS_Inadequately_described_Not_stated_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_ID_NS_Cert
+    title: "PERSONS_Inadequately_described_Not_stated_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_ID_NS_ID_NS
+    title: "PERSONS_Inadequately_described_Not_stated_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_ID_NS_ToT
+    title: "PERSONS_Inadequately_described_Not_stated_Total"
+    description: "Total|PERSONS"
+  - name: P_ToT_PD
+    title: "PERSONS_Total_Postgraduate_Degree_Level"
+    description: "Postgraduate Degree Level|PERSONS"
+  - name: P_ToT_GD_GC
+    title: "PERSONS_Total_Graduate_Diploma_and_Graduate_Certificate_Level"
+    description: "Graduate Diploma & Graduate Certificate Level|PERSONS"
+  - name: P_ToT_BD
+    title: "PERSONS_Total_Bachelor_Degree_Level"
+    description: "Bachelor Degree Level|PERSONS"
+  - name: P_ToT_AdD_D
+    title: "PERSONS_Total_Advanced_Diploma_and_Diploma_Level"
+    description: "Advanced Diploma & Diploma Level|PERSONS"
+  - name: P_ToT_Cert
+    title: "PERSONS_Total_Certificate_Level"
+    description: "Certificate Level|PERSONS"
+  - name: P_ToT_ID_NS
+    title: "PERSONS_Total_Inadequately_described_Not_stated"
+    description: "Inadequately described/ Not stated|PERSONS"
+  - name: P_ToT_ToT
+    title: "PERSONS_Total_Total"
+    description: "Total|PERSONS"

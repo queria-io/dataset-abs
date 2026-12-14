@@ -1,0 +1,879 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G48 Labour Force Status by Sex of Parent by Age of Dependent Children for One Parent Families"
+description: |-
+  G48 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Dependent children in one parent families.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: M_LPLFS_EFT_DC_0_4
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_EFT_DC_5_9
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_EFT_DC_10_12
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_EFT_DC_13_14
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_EFT_DC_15_17
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_EFT_DC_18_20
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_EFT_DC_21_24
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_EFT_T
+    title: "MALE_LONE_PARENT_Employed_worked_Full_time_Total"
+    description: "Total"
+  - name: M_LPLFS_EPT_DC_0_4
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_EPT_DC_5_9
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_EPT_DC_10_12
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_EPT_DC_13_14
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_EPT_DC_15_17
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_EPT_DC_18_20
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_EPT_DC_21_24
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_EPT_T
+    title: "MALE_LONE_PARENT_Employed_worked_Part_time_Total"
+    description: "Total"
+  - name: M_LPLFS_EAW_DC_0_4
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_EAW_DC_5_9
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_EAW_DC_10_12
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_EAW_DC_13_14
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_EAW_DC_15_17
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_EAW_DC_18_20
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_EAW_DC_21_24
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_EAW_T
+    title: "MALE_LONE_PARENT_Employed_away_from_work_Total"
+    description: "Total"
+  - name: M_LPLFS_HNS_DC_0_4
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_HNS_DC_5_9
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_HNS_DC_10_12
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_HNS_DC_13_14
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_HNS_DC_15_17
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_HNS_DC_18_20
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_HNS_DC_21_24
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_HNS_T
+    title: "MALE_LONE_PARENT_Hours_worked_not_stated_Total"
+    description: "Total"
+  - name: M_LPLFS_EW_T_DC_0_4
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_EW_T_DC_5_9
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_EW_T_DC_10_12
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_EW_T_DC_13_14
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_EW_T_DC_15_17
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_EW_T_DC_18_20
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_EW_T_DC_21_24
+    title: "MALE_LONE_PARENT_Total_employed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_EW_T_T
+    title: "MALE_LONE_PARENT_Total_employed_Total"
+    description: "Total"
+  - name: M_LPLFS_ULFTW_DC_0_4
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_ULFTW_DC_5_9
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_ULFTW_DC_10_12
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_ULFTW_DC_13_14
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_ULFTW_DC_15_17
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_ULFTW_DC_18_20
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_ULFTW_DC_21_24
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_ULFTW_T
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Total"
+    description: "Total"
+  - name: M_LPLFS_ULPTW_DC_0_4
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_ULPTW_DC_5_9
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_ULPTW_DC_10_12
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_ULPTW_DC_13_14
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_ULPTW_DC_15_17
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_ULPTW_DC_18_20
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_ULPTW_DC_21_24
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_ULPTW_T
+    title: "MALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Total"
+    description: "Total"
+  - name: M_LPLFS_U_T_DC_0_4
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_U_T_DC_5_9
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_U_T_DC_10_12
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_U_T_DC_13_14
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_U_T_DC_15_17
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_U_T_DC_18_20
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_U_T_DC_21_24
+    title: "MALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_U_T_T
+    title: "MALE_LONE_PARENT_Total_unemployed_Total"
+    description: "Total"
+  - name: M_LPLFS_T_LF_DC_0_4
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_T_LF_DC_5_9
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_T_LF_DC_10_12
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_T_LF_DC_13_14
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_T_LF_DC_15_17
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_T_LF_DC_18_20
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_T_LF_DC_21_24
+    title: "MALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_T_LF_T
+    title: "MALE_LONE_PARENT_Total_labour_force_Total"
+    description: "Total"
+  - name: M_LPLFS_NLF_DC_0_4
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_NLF_DC_5_9
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_NLF_DC_10_12
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_NLF_DC_13_14
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_NLF_DC_15_17
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_NLF_DC_18_20
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_NLF_DC_21_24
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_NLF_T
+    title: "MALE_LONE_PARENT_Not_in_the_labour_force_Total"
+    description: "Total"
+  - name: M_LPLFS_LFSNS_DC_0_4
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_LFSNS_DC_5_9
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_LFSNS_DC_10_12
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_LFSNS_DC_13_14
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_LFSNS_DC_15_17
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_LFSNS_DC_18_20
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_LFSNS_DC_21_24
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_LFSNS_T
+    title: "MALE_LONE_PARENT_Labour_force_status_not_stated_Total"
+    description: "Total"
+  - name: M_LPLFS_T_DC_0_4
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: M_LPLFS_T_DC_5_9
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: M_LPLFS_T_DC_10_12
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: M_LPLFS_T_DC_13_14
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: M_LPLFS_T_DC_15_17
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: M_LPLFS_T_DC_18_20
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: M_LPLFS_T_DC_21_24
+    title: "MALE_LONE_PARENT_Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: M_LPLFS_T_T
+    title: "MALE_LONE_PARENT_Total_Total"
+    description: "Total"
+  - name: F_LPLFS_EFT_DC_0_4
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_EFT_DC_5_9
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_EFT_DC_10_12
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_EFT_DC_13_14
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_EFT_DC_15_17
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_EFT_DC_18_20
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_EFT_DC_21_24
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_EFT_T
+    title: "FEMALE_LONE_PARENT_Employed_worked_Full_time_Total"
+    description: "Total"
+  - name: F_LPLFS_EPT_DC_0_4
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_EPT_DC_5_9
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_EPT_DC_10_12
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_EPT_DC_13_14
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_EPT_DC_15_17
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_EPT_DC_18_20
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_EPT_DC_21_24
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_EPT_T
+    title: "FEMALE_LONE_PARENT_Employed_worked_Part_time_Total"
+    description: "Total"
+  - name: F_LPLFS_EAW_DC_0_4
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_EAW_DC_5_9
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_EAW_DC_10_12
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_EAW_DC_13_14
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_EAW_DC_15_17
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_EAW_DC_18_20
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_EAW_DC_21_24
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_EAW_T
+    title: "FEMALE_LONE_PARENT_Employed_away_from_work_Total"
+    description: "Total"
+  - name: F_LPLFS_HNS_DC_0_4
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_HNS_DC_5_9
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_HNS_DC_10_12
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_HNS_DC_13_14
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_HNS_DC_15_17
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_HNS_DC_18_20
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_HNS_DC_21_24
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_HNS_T
+    title: "FEMALE_LONE_PARENT_Hours_worked_not_stated_Total"
+    description: "Total"
+  - name: F_LPLFS_EW_T_DC_0_4
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_EW_T_DC_5_9
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_EW_T_DC_10_12
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_EW_T_DC_13_14
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_EW_T_DC_15_17
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_EW_T_DC_18_20
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_EW_T_DC_21_24
+    title: "FEMALE_LONE_PARENT_Total_employed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_EW_T_T
+    title: "FEMALE_LONE_PARENT_Total_employed_Total"
+    description: "Total"
+  - name: F_LPLFS_ULFTW_DC_0_4
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_ULFTW_DC_5_9
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_ULFTW_DC_10_12
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_ULFTW_DC_13_14
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_ULFTW_DC_15_17
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_ULFTW_DC_18_20
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_ULFTW_DC_21_24
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_ULFTW_T
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Full_time_Work_Total"
+    description: "Total"
+  - name: F_LPLFS_ULPTW_DC_0_4
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_ULPTW_DC_5_9
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_ULPTW_DC_10_12
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_ULPTW_DC_13_14
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_ULPTW_DC_15_17
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_ULPTW_DC_18_20
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_ULPTW_DC_21_24
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_ULPTW_T
+    title: "FEMALE_LONE_PARENT_Unemployed_looking_for_Part_time_Work_Total"
+    description: "Total"
+  - name: F_LPLFS_U_T_DC_0_4
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_U_T_DC_5_9
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_U_T_DC_10_12
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_U_T_DC_13_14
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_U_T_DC_15_17
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_U_T_DC_18_20
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_U_T_DC_21_24
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_U_T_T
+    title: "FEMALE_LONE_PARENT_Total_unemployed_Total"
+    description: "Total"
+  - name: F_LPLFS_T_LF_DC_0_4
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_T_LF_DC_5_9
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_T_LF_DC_10_12
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_T_LF_DC_13_14
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_T_LF_DC_15_17
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_T_LF_DC_18_20
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_T_LF_DC_21_24
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_T_LF_T
+    title: "FEMALE_LONE_PARENT_Total_labour_force_Total"
+    description: "Total"
+  - name: F_LPLFS_NLF_DC_0_4
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_NLF_DC_5_9
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_NLF_DC_10_12
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_NLF_DC_13_14
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_NLF_DC_15_17
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_NLF_DC_18_20
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_NLF_DC_21_24
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_NLF_T
+    title: "FEMALE_LONE_PARENT_Not_in_the_labour_force_Total"
+    description: "Total"
+  - name: F_LPLFS_LFSNS_DC_0_4
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_LFSNS_DC_5_9
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_LFSNS_DC_10_12
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_LFSNS_DC_13_14
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_LFSNS_DC_15_17
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_LFSNS_DC_18_20
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_LFSNS_DC_21_24
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_LFSNS_T
+    title: "FEMALE_LONE_PARENT_Labour_force_status_not_stated_Total"
+    description: "Total"
+  - name: F_LPLFS_T_DC_0_4
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: F_LPLFS_T_DC_5_9
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: F_LPLFS_T_DC_10_12
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: F_LPLFS_T_DC_13_14
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: F_LPLFS_T_DC_15_17
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: F_LPLFS_T_DC_18_20
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: F_LPLFS_T_DC_21_24
+    title: "FEMALE_LONE_PARENT_Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: F_LPLFS_T_T
+    title: "FEMALE_LONE_PARENT_Total_Total"
+    description: "Total"
+  - name: T_LPLFS_EFT_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_EFT_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_EFT_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_EFT_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_EFT_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_EFT_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_EFT_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_EFT_T
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Full_time_Total"
+    description: "Total"
+  - name: T_LPLFS_EPT_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_EPT_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_EPT_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_EPT_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_EPT_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_EPT_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_EPT_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_EPT_Tot
+    title: "TOTAL_LONE_PARENTS_Employed_worked_Part_time_Total"
+    description: "Total"
+  - name: T_LPLFS_EAW_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_EAW_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_EAW_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_EAW_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_EAW_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_EAW_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_EAW_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_EAW_Tot
+    title: "TOTAL_LONE_PARENTS_Employed_away_from_work_Total"
+    description: "Total"
+  - name: T_LPLFS_HNS_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_HNS_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_HNS_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_HNS_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_HNS_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_HNS_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_HNS_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_HNS_Tot
+    title: "TOTAL_LONE_PARENTS_Hours_worked_not_stated_Total"
+    description: "Total"
+  - name: T_LPLFS_EW_Tot_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_EW_Tot_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_EW_Tot_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_EW_Tot_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_EW_Tot_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_EW_Tot_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_EW_Tot_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Total_employed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_EW_Tot_Tot
+    title: "TOTAL_LONE_PARENTS_Total_employed_Total"
+    description: "Total"
+  - name: T_LPLFS_ULFTW_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_ULFTW_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_ULFTW_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_ULFTW_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_ULFTW_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_ULFTW_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_ULFTW_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_ULFTW_Tot
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Full_time_Work_Total"
+    description: "Total"
+  - name: T_LPLFS_ULPTW_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_ULPTW_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_ULPTW_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_ULPTW_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_ULPTW_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_ULPTW_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_ULPTW_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_ULPTW_Tot
+    title: "TOTAL_LONE_PARENTS_Unemployed_looking_for_Part_time_Work_Total"
+    description: "Total"
+  - name: T_LPLFS_U_T_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_U_T_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_U_T_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_U_T_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_U_T_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_U_T_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_U_T_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_U_T_Tot
+    title: "TOTAL_LONE_PARENTS_Total_unemployed_Total"
+    description: "Total"
+  - name: T_LPLFS_T_LF_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_T_LF_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_T_LF_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_T_LF_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_T_LF_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_T_LF_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_T_LF_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_T_LF_Tot
+    title: "TOTAL_LONE_PARENTS_Total_labour_force_Total"
+    description: "Total"
+  - name: T_LPLFS_NLF_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_NLF_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_NLF_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_NLF_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_NLF_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_NLF_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_NLF_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_NLF_Tot
+    title: "TOTAL_LONE_PARENTS_Not_in_the_labour_force_Total"
+    description: "Total"
+  - name: T_LPLFS_LFSNS_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_LFSNS_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_LFSNS_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_LFSNS_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_LFSNS_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_LFSNS_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_LFSNS_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_LFSNS_Tot
+    title: "TOTAL_LONE_PARENTS_Labour_force_status_not_stated_Total"
+    description: "Total"
+  - name: T_LPLFS_Tot_DC_0_4
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_0_4_years"
+    description: "Age of dependent children: 0-4 years"
+  - name: T_LPLFS_Tot_DC_5_9
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_5_9_years"
+    description: "Age of dependent children: 5-9 years"
+  - name: T_LPLFS_Tot_DC_10_12
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_10_12_years"
+    description: "Age of dependent children: 10-12 years"
+  - name: T_LPLFS_Tot_DC_13_14
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_13_14_years"
+    description: "Age of dependent children: 13-14 years"
+  - name: T_LPLFS_Tot_DC_15_17
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_15_17_years"
+    description: "Age of dependent children: 15-17 years"
+  - name: T_LPLFS_Tot_DC_18_20
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_18_20_years"
+    description: "Age of dependent children: 18-20 years"
+  - name: T_LPLFS_Tot_DC_21_24
+    title: "TOTAL_LONE_PARENTS_Total_Age_of_dependent_children_21_24_years"
+    description: "Age of dependent children: 21-24 years"
+  - name: T_LPLFS_Tot_Tot
+    title: "TOTAL_LONE_PARENTS_Total_Total"
+    description: "Total"

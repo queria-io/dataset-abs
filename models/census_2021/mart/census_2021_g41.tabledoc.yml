@@ -1,0 +1,366 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G41 Dwelling Structure by Number of Bedrooms"
+description: |-
+  G41 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Occupied private dwellings.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Separate_house_NofB_0_i_b
+    title: "Separate_house_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Separate_house_NofB_1
+    title: "Separate_house_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Separate_house_NofB_2
+    title: "Separate_house_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Separate_house_NofB_3
+    title: "Separate_house_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Separate_house_NofB_4
+    title: "Separate_house_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Separate_house_NofB_5
+    title: "Separate_house_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Separate_house_NofB_6_or_m
+    title: "Separate_house_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Separate_house_NofB_NS
+    title: "Separate_house_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Separate_house_Total
+    title: "Separate_house_Total"
+    description: "Total"
+  - name: Se_d_r_or_t_h_t_1_s_NofB_0_ib
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_1
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_2
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_3
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_4
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_5
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_6_m
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Se_d_r_or_t_h_t_1_st_NofB_NS
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Se_d_r_or_t_h_t_1_st_Total
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_One_storey_Total"
+    description: "Total"
+  - name: Se_d_r_or_t_h_t_2_s_NofB_0_ib
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_1
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_2
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_3
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_4
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_5
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Se_d_r_or_t_h_t_2_st_NofB_6_m
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Se_d_r_or_t_h_t_2_sts_NofB_NS
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Se_d_r_or_t_h_t_2_sts_Total
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Two_or_more_storeys_Total"
+    description: "Total"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_0_ib
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_1
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_2
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_3
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_4
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_5
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_6_m
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Se_d_r_or_t_h_t_Tot_NofB_NS
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Se_d_r_or_t_h_t_Tot_Total
+    title: "Semi_detached_row_or_terrace_house_townhouse_etc_with_Total_Total"
+    description: "Total"
+  - name: Flt_at_1or2_st_bl_NofB_0_ib
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_at_In_1or2_s_b_NofB_1
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_at_In_1or2_s_b_NofB_2
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_at_In_1or2_s_b_NofB_3
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_at_In_1or2_s_b_NofB_4
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_at_In_1or2_s_b_NofB_5
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_at_In_1or2_s_b_NoB_6_m
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_at_In_1or2_s_b_NoB_NS
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_at_In_1or2_s_b_Total
+    title: "Flat_or_apartment_In_a_one_or_two_storey_block_Total"
+    description: "Total"
+  - name: Flt_apt_3_st_bl_NoB_0_ib
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_apt_In_3_st_bl_NofB_1
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_apt_In_3_st_bl_NofB_2
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_apt_In_3_st_bl_NofB_3
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_apt_In_3_st_bl_NofB_4
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_apt_In_3_st_bl_NofB_5
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_apt_In_3_s_bl_NofB_6_m
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_apt_In_3_st_bl_NofB_NS
+    title: "Flat_or_apartment_In_a_three_storey_block_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_apt_In_3_st_bl_Total
+    title: "Flat_or_apartment_In_a_three_storey_block_Total"
+    description: "Total"
+  - name: Flt_apt_4to8_s_b_NofB_0_ib
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_apt_4to8_s_b_NofB_1
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_apt_4to8_s_b_NofB_2
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_apt_4to8_s_b_NofB_3
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_apt_4to8_s_b_NofB_4
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_apt_4to8_s_b_NofB_5
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_apt_4to8_s_b_NofB_6_m
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_apt_4to8_s_b_NofB_NS
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_apt_4to8_s_b_Total
+    title: "Flat_or_apartment_In_a_four_to_eight_storey_block_Total"
+    description: "Total"
+  - name: Flt_apt_9_or_m_s_b_NofB_0_ib
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_apt_9_or_m_s_b_NofB_1
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_apt_9_or_m_s_b_NofB_2
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_apt_9_or_m_s_b_NofB_3
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_apt_9_or_m_s_b_NofB_4
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_apt_9_or_m_s_b_NofB_5
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_apt_9_or_m_s_b_NofB_6_m
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_apt_9_or_m_s_b_NofB_NS
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_apt_9_or_m_s_b_Total
+    title: "Flat_or_apartment_In_a_nine_or_more_storey_block_Total"
+    description: "Total"
+  - name: Flt_apt_At_to_a_h_NofB_0_ib
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_apt_At_to_a_hse_NofB_1
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_apt_At_to_a_hse_NofB_2
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_apt_At_to_a_hse_NofB_3
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_apt_At_to_a_hse_NofB_4
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_apt_At_to_a_hse_NofB_5
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_apt_At_to_a_hs_NofB_6_m
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_apt_At_to_a_hs_NofB_NS
+    title: "Flat_or_apartment_Attached_to_a_house_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_apt_At_to_a_hse_Total
+    title: "Flat_or_apartment_Attached_to_a_house_Total"
+    description: "Total"
+  - name: Flt_apart_Tot_NofB_0_i_b
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Flt_apart_Tot_NofB_1
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Flt_apart_Tot_NofB_2
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Flt_apart_Tot_NofB_3
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Flt_apart_Tot_NofB_4
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Flt_apart_Tot_NofB_5
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Flt_apart_Tot_NofB_6_or_m
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Flt_apart_Tot_NofB_NS
+    title: "Flat_or_apartment_Total_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Flt_apart_Tot_Total
+    title: "Flat_or_apartment_Total_Total"
+    description: "Total"
+  - name: Other_dwelling_NofB_0_i_b
+    title: "Other_dwelling_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Other_dwelling_NofB_1
+    title: "Other_dwelling_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Other_dwelling_NofB_2
+    title: "Other_dwelling_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Other_dwelling_NofB_3
+    title: "Other_dwelling_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Other_dwelling_NofB_4
+    title: "Other_dwelling_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Other_dwelling_NofB_5
+    title: "Other_dwelling_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Other_dwelling_NofB_6_or_m
+    title: "Other_dwelling_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Other_dwelling_NofB_NS
+    title: "Other_dwelling_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Other_dwelling_Total
+    title: "Other_dwelling_Total"
+    description: "Total"
+  - name: Dweling_structu_NS_NofB_0_i_b
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Dweling_structur_NS_NofB_1
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Dweling_structur_NS_NofB_2
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Dweling_structur_NS_NofB_3
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Dweling_structur_NS_NofB_4
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Dweling_structur_NS_NofB_5
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Dwelig_struct_NS_NofB_6_or_m
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Dweling_structur_NS_NofB_NS
+    title: "Dwelling_structure_not_stated_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Dweling_structur_NS_Total
+    title: "Dwelling_structure_not_stated_Total"
+    description: "Total"
+  - name: Total_NofB_0_i_b
+    title: "Total_Number_of_bedrooms_None_includes_studio_apartments_or_bedsitters"
+    description: "Number of bedrooms: None (includes studio apartments or bedsitters)"
+  - name: Total_NofB_1
+    title: "Total_Number_of_bedrooms_One_bedroom"
+    description: "Number of bedrooms: One bedroom"
+  - name: Total_NofB_2
+    title: "Total_Number_of_bedrooms_Two_bedrooms"
+    description: "Number of bedrooms: Two bedrooms"
+  - name: Total_NofB_3
+    title: "Total_Number_of_bedrooms_Three_bedrooms"
+    description: "Number of bedrooms: Three bedrooms"
+  - name: Total_NofB_4
+    title: "Total_Number_of_bedrooms_Four_bedrooms"
+    description: "Number of bedrooms: Four bedrooms"
+  - name: Total_NofB_5
+    title: "Total_Number_of_bedrooms_Five_bedrooms"
+    description: "Number of bedrooms: Five bedrooms"
+  - name: Total_NofB_6_or_m
+    title: "Total_Number_of_bedrooms_Six_bedrooms_or_more"
+    description: "Number of bedrooms: Six bedrooms or more"
+  - name: Total_NofB_NS
+    title: "Total_Number_of_bedrooms_Not_stated"
+    description: "Number of bedrooms: not stated"
+  - name: Total_Total
+    title: "Total_Total"
+    description: "Total"

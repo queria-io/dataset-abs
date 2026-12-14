@@ -1,0 +1,1791 @@
+$schema: https://tabledoc.queria.io/schemas/table/v1.json
+title: "G10 Country of Birth of Person by Year of Arrival in Australia"
+description: |-
+  G10 of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.
+  The table counts Persons born overseas.
+
+  - Column names are the DataPack's short headers. census_2021.cells gives the long name of each
+  - Join sa1_code to asgs.sa1_areas for the boundary, or to gnaf.address.addresses for the addresses
+  - Small counts are randomly adjusted by the ABS to protect privacy, so cells do not always add up to the totals
+primary_key: [sa1_code]
+sources: [census]
+columns:
+  - name: sa1_code
+    title: SA1 code (2021)
+    entity: au.sa1
+  - name: Afghanistan_Before_1951
+    title: "Afghanistan_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Afghanistan_1951_1960
+    title: "Afghanistan_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Afghanistan_1961_1970
+    title: "Afghanistan_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Afghanistan_1971_1980
+    title: "Afghanistan_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Afghanistan_1981_1990
+    title: "Afghanistan_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Afghanistan_1991_2000
+    title: "Afghanistan_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Afghanistan_2001_2010
+    title: "Afghanistan_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Afghanistan_2011_2015
+    title: "Afghanistan_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Afghanistan_2016
+    title: "Afghanistan_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Afghanistan_2017
+    title: "Afghanistan_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Afghanistan_2018
+    title: "Afghanistan_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Afghanistan_2019
+    title: "Afghanistan_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Afghanistan_2020
+    title: "Afghanistan_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Afghanistan_2021
+    title: "Afghanistan_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Afghanistan_Yr_arrival_NS
+    title: "Afghanistan_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Afghanistan_Tot
+    title: "Afghanistan_Total"
+    description: "Total"
+  - name: Bangladesh_Before_1951
+    title: "Bangladesh_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Bangladesh_1951_1960
+    title: "Bangladesh_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Bangladesh_1961_1970
+    title: "Bangladesh_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Bangladesh_1971_1980
+    title: "Bangladesh_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Bangladesh_1981_1990
+    title: "Bangladesh_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Bangladesh_1991_2000
+    title: "Bangladesh_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Bangladesh_2001_2010
+    title: "Bangladesh_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Bangladesh_2011_2015
+    title: "Bangladesh_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Bangladesh_2016
+    title: "Bangladesh_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Bangladesh_2017
+    title: "Bangladesh_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Bangladesh_2018
+    title: "Bangladesh_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Bangladesh_2019
+    title: "Bangladesh_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Bangladesh_2020
+    title: "Bangladesh_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Bangladesh_2021
+    title: "Bangladesh_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Bangladesh_Yr_arrival_NS
+    title: "Bangladesh_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Bangladesh_Tot
+    title: "Bangladesh_Total"
+    description: "Total"
+  - name: Canada_Before_1951
+    title: "Canada_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Canada_1951_1960
+    title: "Canada_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Canada_1961_1970
+    title: "Canada_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Canada_1971_1980
+    title: "Canada_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Canada_1981_1990
+    title: "Canada_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Canada_1991_2000
+    title: "Canada_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Canada_2001_2010
+    title: "Canada_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Canada_2011_2015
+    title: "Canada_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Canada_2016
+    title: "Canada_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Canada_2017
+    title: "Canada_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Canada_2018
+    title: "Canada_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Canada_2019
+    title: "Canada_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Canada_2020
+    title: "Canada_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Canada_2021
+    title: "Canada_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Canada_Yr_arrival_NS
+    title: "Canada_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Canada_Tot
+    title: "Canada_Total"
+    description: "Total"
+  - name: China_exc_SARs_Taiw_Bef_1951
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: China_exc_SARs_Taiwan_51_60
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: China_exc_SARs_Taiwan_61_70
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: China_exc_SARs_Taiwan_71_80
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: China_exc_SARs_Taiwan_81_90
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: China_exc_SARs_Taiwan_91_00
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: China_exc_SARs_Taiwan_01_10
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: China_exc_SARs_Taiwan_11_15
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: China_exc_SARs_Taiwan_2016
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: China_exc_SARs_Taiwan_2017
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: China_exc_SARs_Taiwan_2018
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: China_exc_SARs_Taiwan_2019
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: China_exc_SARs_Taiwan_2020
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: China_exc_SARs_Taiwan_2021
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: China_exc_SARs_Tawan_arr_ns
+    title: "China_excl_SARs_and_Taiwan_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: China_exc_SARs_Taiwan_Tot
+    title: "China_excl_SARs_and_Taiwan_Total"
+    description: "Total"
+  - name: Croatia_Before_1951
+    title: "Croatia_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Croatia_1951_1960
+    title: "Croatia_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Croatia_1961_1970
+    title: "Croatia_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Croatia_1971_1980
+    title: "Croatia_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Croatia_1981_1990
+    title: "Croatia_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Croatia_1991_2000
+    title: "Croatia_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Croatia_2001_2010
+    title: "Croatia_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Croatia_2011_2015
+    title: "Croatia_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Croatia_2016
+    title: "Croatia_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Croatia_2017
+    title: "Croatia_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Croatia_2018
+    title: "Croatia_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Croatia_2019
+    title: "Croatia_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Croatia_2020
+    title: "Croatia_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Croatia_2021
+    title: "Croatia_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Croatia_Yr_arrival_NS
+    title: "Croatia_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Croatia_Tot
+    title: "Croatia_Total"
+    description: "Total"
+  - name: Egypt_Before_1951
+    title: "Egypt_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Egypt_1951_1960
+    title: "Egypt_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Egypt_1961_1970
+    title: "Egypt_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Egypt_1971_1980
+    title: "Egypt_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Egypt_1981_1990
+    title: "Egypt_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Egypt_1991_2000
+    title: "Egypt_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Egypt_2001_2010
+    title: "Egypt_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Egypt_2011_2015
+    title: "Egypt_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Egypt_2016
+    title: "Egypt_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Egypt_2017
+    title: "Egypt_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Egypt_2018
+    title: "Egypt_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Egypt_2019
+    title: "Egypt_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Egypt_2020
+    title: "Egypt_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Egypt_2021
+    title: "Egypt_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Egypt_Yr_arrival_NS
+    title: "Egypt_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Egypt_Tot
+    title: "Egypt_Total"
+    description: "Total"
+  - name: Fiji_Before_1951
+    title: "Fiji_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Fiji_1951_1960
+    title: "Fiji_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Fiji_1961_1970
+    title: "Fiji_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Fiji_1971_1980
+    title: "Fiji_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Fiji_1981_1990
+    title: "Fiji_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Fiji_1991_2000
+    title: "Fiji_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Fiji_2001_2010
+    title: "Fiji_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Fiji_2011_2015
+    title: "Fiji_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Fiji_2016
+    title: "Fiji_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Fiji_2017
+    title: "Fiji_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Fiji_2018
+    title: "Fiji_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Fiji_2019
+    title: "Fiji_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Fiji_2020
+    title: "Fiji_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Fiji_2021
+    title: "Fiji_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Fiji_Yr_arrival_NS
+    title: "Fiji_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Fiji_Tot
+    title: "Fiji_Total"
+    description: "Total"
+  - name: Germany_Before_1951
+    title: "Germany_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Germany_1951_1960
+    title: "Germany_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Germany_1961_1970
+    title: "Germany_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Germany_1971_1980
+    title: "Germany_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Germany_1981_1990
+    title: "Germany_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Germany_1991_2000
+    title: "Germany_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Germany_2001_2010
+    title: "Germany_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Germany_2011_2015
+    title: "Germany_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Germany_2016
+    title: "Germany_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Germany_2017
+    title: "Germany_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Germany_2018
+    title: "Germany_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Germany_2019
+    title: "Germany_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Germany_2020
+    title: "Germany_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Germany_2021
+    title: "Germany_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Germany_Yr_arrival_NS
+    title: "Germany_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Germany_Tot
+    title: "Germany_Total"
+    description: "Total"
+  - name: Greece_Before_1951
+    title: "Greece_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Greece_1951_1960
+    title: "Greece_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Greece_1961_1970
+    title: "Greece_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Greece_1971_1980
+    title: "Greece_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Greece_1981_1990
+    title: "Greece_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Greece_1991_2000
+    title: "Greece_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Greece_2001_2010
+    title: "Greece_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Greece_2011_2015
+    title: "Greece_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Greece_2016
+    title: "Greece_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Greece_2017
+    title: "Greece_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Greece_2018
+    title: "Greece_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Greece_2019
+    title: "Greece_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Greece_2020
+    title: "Greece_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Greece_2021
+    title: "Greece_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Greece_Yr_arrival_NS
+    title: "Greece_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Greece_Tot
+    title: "Greece_Total"
+    description: "Total"
+  - name: Hng_Kng_SAR_China_Bfre_1951
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Hng_Kng_SAR_China_1951_1960
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Hng_Kng_SAR_China_1961_1970
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Hng_Kng_SAR_China_1971_1980
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Hng_Kng_SAR_China_1981_1990
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Hng_Kng_SAR_China_1991_2000
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Hng_Kng_SAR_China_2001_2010
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Hng_Kng_SAR_China_2011_2015
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Hong_Kong_SAR_China_2016
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Hong_Kong_SAR_China_2017
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Hong_Kong_SAR_China_2018
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Hong_Kong_SAR_China_2019
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Hong_Kong_SAR_China_2020
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Hong_Kong_SAR_China_2021
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Hng_Kng_SAR_Chna_arrival_ns
+    title: "Hong_Kong_SAR_of_China_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Hong_Kong_SAR_China_Tot
+    title: "Hong_Kong_SAR_of_China_Total"
+    description: "Total"
+  - name: India_Before_1951
+    title: "India_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: India_1951_1960
+    title: "India_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: India_1961_1970
+    title: "India_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: India_1971_1980
+    title: "India_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: India_1981_1990
+    title: "India_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: India_1991_2000
+    title: "India_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: India_2001_2010
+    title: "India_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: India_2011_2015
+    title: "India_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: India_2016
+    title: "India_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: India_2017
+    title: "India_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: India_2018
+    title: "India_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: India_2019
+    title: "India_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: India_2020
+    title: "India_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: India_2021
+    title: "India_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: India_Yr_arrival_NS
+    title: "India_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: India_Tot
+    title: "India_Total"
+    description: "Total"
+  - name: Indonesia_Before_1951
+    title: "Indonesia_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Indonesia_1951_1960
+    title: "Indonesia_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Indonesia_1961_1970
+    title: "Indonesia_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Indonesia_1971_1980
+    title: "Indonesia_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Indonesia_1981_1990
+    title: "Indonesia_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Indonesia_1991_2000
+    title: "Indonesia_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Indonesia_2001_2010
+    title: "Indonesia_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Indonesia_2011_2015
+    title: "Indonesia_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Indonesia_2016
+    title: "Indonesia_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Indonesia_2017
+    title: "Indonesia_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Indonesia_2018
+    title: "Indonesia_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Indonesia_2019
+    title: "Indonesia_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Indonesia_2020
+    title: "Indonesia_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Indonesia_2021
+    title: "Indonesia_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Indonesia_Yr_arrival_ns
+    title: "Indonesia_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Indonesia_Tot
+    title: "Indonesia_Total"
+    description: "Total"
+  - name: Iran_Before_1951
+    title: "Iran_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Iran_1951_1960
+    title: "Iran_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Iran_1961_1970
+    title: "Iran_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Iran_1971_1980
+    title: "Iran_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Iran_1981_1990
+    title: "Iran_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Iran_1991_2000
+    title: "Iran_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Iran_2001_2010
+    title: "Iran_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Iran_2011_2015
+    title: "Iran_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Iran_2016
+    title: "Iran_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Iran_2017
+    title: "Iran_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Iran_2018
+    title: "Iran_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Iran_2019
+    title: "Iran_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Iran_2020
+    title: "Iran_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Iran_2021
+    title: "Iran_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Iran_Yr_arrival_NS
+    title: "Iran_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Iran_Tot
+    title: "Iran_Total"
+    description: "Total"
+  - name: Iraq_Before_1951
+    title: "Iraq_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Iraq_1951_1960
+    title: "Iraq_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Iraq_1961_1970
+    title: "Iraq_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Iraq_1971_1980
+    title: "Iraq_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Iraq_1981_1990
+    title: "Iraq_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Iraq_1991_2000
+    title: "Iraq_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Iraq_2001_2010
+    title: "Iraq_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Iraq_2011_2015
+    title: "Iraq_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Iraq_2016
+    title: "Iraq_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Iraq_2017
+    title: "Iraq_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Iraq_2018
+    title: "Iraq_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Iraq_2019
+    title: "Iraq_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Iraq_2020
+    title: "Iraq_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Iraq_2021
+    title: "Iraq_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Iraq_Yr_arrival_NS
+    title: "Iraq_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Iraq_Tot
+    title: "Iraq_Total"
+    description: "Total"
+  - name: Ireland_Before_1951
+    title: "Ireland_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Ireland_1951_1960
+    title: "Ireland_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Ireland_1961_1970
+    title: "Ireland_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Ireland_1971_1980
+    title: "Ireland_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Ireland_1981_1990
+    title: "Ireland_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Ireland_1991_2000
+    title: "Ireland_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Ireland_2001_2010
+    title: "Ireland_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Ireland_2011_2015
+    title: "Ireland_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Ireland_2016
+    title: "Ireland_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Ireland_2017
+    title: "Ireland_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Ireland_2018
+    title: "Ireland_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Ireland_2019
+    title: "Ireland_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Ireland_2020
+    title: "Ireland_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Ireland_2021
+    title: "Ireland_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Ireland_Yr_arrival_NS
+    title: "Ireland_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Ireland_Tot
+    title: "Ireland_Total"
+    description: "Total"
+  - name: Italy_Before_1951
+    title: "Italy_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Italy_1951_1960
+    title: "Italy_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Italy_1961_1970
+    title: "Italy_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Italy_1971_1980
+    title: "Italy_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Italy_1981_1990
+    title: "Italy_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Italy_1991_2000
+    title: "Italy_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Italy_2001_2010
+    title: "Italy_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Italy_2011_2015
+    title: "Italy_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Italy_2016
+    title: "Italy_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Italy_2017
+    title: "Italy_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Italy_2018
+    title: "Italy_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Italy_2019
+    title: "Italy_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Italy_2020
+    title: "Italy_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Italy_2021
+    title: "Italy_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Italy_Yr_arrival_NS
+    title: "Italy_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Italy_Tot
+    title: "Italy_Total"
+    description: "Total"
+  - name: Japan_Before_1951
+    title: "Japan_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Japan_1951_1960
+    title: "Japan_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Japan_1961_1970
+    title: "Japan_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Japan_1971_1980
+    title: "Japan_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Japan_1981_1990
+    title: "Japan_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Japan_1991_2000
+    title: "Japan_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Japan_2001_2010
+    title: "Japan_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Japan_2011_2015
+    title: "Japan_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Japan_2016
+    title: "Japan_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Japan_2017
+    title: "Japan_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Japan_2018
+    title: "Japan_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Japan_2019
+    title: "Japan_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Japan_2020
+    title: "Japan_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Japan_2021
+    title: "Japan_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Japan_Yr_arrival_NS
+    title: "Japan_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Japan_Tot
+    title: "Japan_Total"
+    description: "Total"
+  - name: Korea_Rep_Sth_Before_1951
+    title: "Korea_Republic_of_South_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Korea_Rep_Sth_1951_1960
+    title: "Korea_Republic_of_South_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Korea_Rep_Sth_1961_1970
+    title: "Korea_Republic_of_South_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Korea_Rep_Sth_1971_1980
+    title: "Korea_Republic_of_South_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Korea_Rep_Sth_1981_1990
+    title: "Korea_Republic_of_South_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Korea_Rep_Sth_1991_2000
+    title: "Korea_Republic_of_South_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Korea_Rep_Sth_2001_2010
+    title: "Korea_Republic_of_South_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Korea_Rep_Sth_2011_2015
+    title: "Korea_Republic_of_South_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Korea_Republic_South_2016
+    title: "Korea_Republic_of_South_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Korea_Republic_South_2017
+    title: "Korea_Republic_of_South_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Korea_Republic_South_2018
+    title: "Korea_Republic_of_South_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Korea_Republic_South_2019
+    title: "Korea_Republic_of_South_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Korea_Republic_South_2020
+    title: "Korea_Republic_of_South_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Korea_Republic_South_2021
+    title: "Korea_Republic_of_South_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Korea_Repub_Sth_arrival_ns
+    title: "Korea_Republic_of_South_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Korea_Republic_South_Tot
+    title: "Korea_Republic_of_South_Total"
+    description: "Total"
+  - name: Lebanon_Before_1951
+    title: "Lebanon_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Lebanon_1951_1960
+    title: "Lebanon_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Lebanon_1961_1970
+    title: "Lebanon_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Lebanon_1971_1980
+    title: "Lebanon_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Lebanon_1981_1990
+    title: "Lebanon_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Lebanon_1991_2000
+    title: "Lebanon_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Lebanon_2001_2010
+    title: "Lebanon_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Lebanon_2011_2015
+    title: "Lebanon_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Lebanon_2016
+    title: "Lebanon_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Lebanon_2017
+    title: "Lebanon_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Lebanon_2018
+    title: "Lebanon_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Lebanon_2019
+    title: "Lebanon_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Lebanon_2020
+    title: "Lebanon_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Lebanon_2021
+    title: "Lebanon_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Lebanon_Yr_arrival_NS
+    title: "Lebanon_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Lebanon_Tot
+    title: "Lebanon_Total"
+    description: "Total"
+  - name: Malaysia_Before_1951
+    title: "Malaysia_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Malaysia_1951_1960
+    title: "Malaysia_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Malaysia_1961_1970
+    title: "Malaysia_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Malaysia_1971_1980
+    title: "Malaysia_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Malaysia_1981_1990
+    title: "Malaysia_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Malaysia_1991_2000
+    title: "Malaysia_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Malaysia_2001_2010
+    title: "Malaysia_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Malaysia_2011_2015
+    title: "Malaysia_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Malaysia_2016
+    title: "Malaysia_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Malaysia_2017
+    title: "Malaysia_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Malaysia_2018
+    title: "Malaysia_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Malaysia_2019
+    title: "Malaysia_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Malaysia_2020
+    title: "Malaysia_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Malaysia_2021
+    title: "Malaysia_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Malaysia_Yr_arrival_ns
+    title: "Malaysia_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Malaysia_Tot
+    title: "Malaysia_Total"
+    description: "Total"
+  - name: Nepal_Before_1951
+    title: "Nepal_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Nepal_1951_1960
+    title: "Nepal_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Nepal_1961_1970
+    title: "Nepal_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Nepal_1971_1980
+    title: "Nepal_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Nepal_1981_1990
+    title: "Nepal_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Nepal_1991_2000
+    title: "Nepal_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Nepal_2001_2010
+    title: "Nepal_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Nepal_2011_2015
+    title: "Nepal_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Nepal_2016
+    title: "Nepal_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Nepal_2017
+    title: "Nepal_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Nepal_2018
+    title: "Nepal_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Nepal_2019
+    title: "Nepal_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Nepal_2020
+    title: "Nepal_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Nepal_2021
+    title: "Nepal_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Nepal_Yr_arrival_NS
+    title: "Nepal_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Nepal_Tot
+    title: "Nepal_Total"
+    description: "Total"
+  - name: Netherlands_Before_1951
+    title: "Netherlands_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Netherlands_1951_1960
+    title: "Netherlands_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Netherlands_1961_1970
+    title: "Netherlands_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Netherlands_1971_1980
+    title: "Netherlands_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Netherlands_1981_1990
+    title: "Netherlands_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Netherlands_1991_2000
+    title: "Netherlands_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Netherlands_2001_2010
+    title: "Netherlands_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Netherlands_2011_2015
+    title: "Netherlands_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Netherlands_2016
+    title: "Netherlands_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Netherlands_2017
+    title: "Netherlands_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Netherlands_2018
+    title: "Netherlands_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Netherlands_2019
+    title: "Netherlands_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Netherlands_2020
+    title: "Netherlands_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Netherlands_2021
+    title: "Netherlands_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Netherlands_Yr_arrival_ns
+    title: "Netherlands_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Netherlands_Tot
+    title: "Netherlands_Total"
+    description: "Total"
+  - name: New_Zealand_Before_1951
+    title: "New_Zealand_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: New_Zealand_1951_1960
+    title: "New_Zealand_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: New_Zealand_1961_1970
+    title: "New_Zealand_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: New_Zealand_1971_1980
+    title: "New_Zealand_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: New_Zealand_1981_1990
+    title: "New_Zealand_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: New_Zealand_1991_2000
+    title: "New_Zealand_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: New_Zealand_2001_2010
+    title: "New_Zealand_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: New_Zealand_2011_2015
+    title: "New_Zealand_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: New_Zealand_2016
+    title: "New_Zealand_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: New_Zealand_2017
+    title: "New_Zealand_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: New_Zealand_2018
+    title: "New_Zealand_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: New_Zealand_2019
+    title: "New_Zealand_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: New_Zealand_2020
+    title: "New_Zealand_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: New_Zealand_2021
+    title: "New_Zealand_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: New_Zealand_Yr_arrival_ns
+    title: "New_Zealand_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: New_Zealand_Tot
+    title: "New_Zealand_Total"
+    description: "Total"
+  - name: North_Macedonia_Before_1951
+    title: "North_Macedonia_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: North_Macedonia_1951_1960
+    title: "North_Macedonia_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: North_Macedonia_1961_1970
+    title: "North_Macedonia_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: North_Macedonia_1971_1980
+    title: "North_Macedonia_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: North_Macedonia_1981_1990
+    title: "North_Macedonia_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: North_Macedonia_1991_2000
+    title: "North_Macedonia_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: North_Macedonia_2001_2010
+    title: "North_Macedonia_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: North_Macedonia_2011_2015
+    title: "North_Macedonia_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: North_Macedonia_2016
+    title: "North_Macedonia_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: North_Macedonia_2017
+    title: "North_Macedonia_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: North_Macedonia_2018
+    title: "North_Macedonia_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: North_Macedonia_2019
+    title: "North_Macedonia_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: North_Macedonia_2020
+    title: "North_Macedonia_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: North_Macedonia_2021
+    title: "North_Macedonia_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: North_Macedonia_Yr_arrival_NS
+    title: "North_Macedonia_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: North_Macedonia_Tot
+    title: "North_Macedonia_Total"
+    description: "Total"
+  - name: Pakistan_Before_1951
+    title: "Pakistan_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Pakistan_1951_1960
+    title: "Pakistan_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Pakistan_1961_1970
+    title: "Pakistan_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Pakistan_1971_1980
+    title: "Pakistan_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Pakistan_1981_1990
+    title: "Pakistan_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Pakistan_1991_2000
+    title: "Pakistan_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Pakistan_2001_2010
+    title: "Pakistan_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Pakistan_2011_2015
+    title: "Pakistan_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Pakistan_2016
+    title: "Pakistan_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Pakistan_2017
+    title: "Pakistan_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Pakistan_2018
+    title: "Pakistan_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Pakistan_2019
+    title: "Pakistan_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Pakistan_2020
+    title: "Pakistan_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Pakistan_2021
+    title: "Pakistan_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Pakistan_Yr_arrival_NS
+    title: "Pakistan_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Pakistan_Tot
+    title: "Pakistan_Total"
+    description: "Total"
+  - name: Philippines_Before_1951
+    title: "Philippines_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Philippines_1951_1960
+    title: "Philippines_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Philippines_1961_1970
+    title: "Philippines_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Philippines_1971_1980
+    title: "Philippines_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Philippines_1981_1990
+    title: "Philippines_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Philippines_1991_2000
+    title: "Philippines_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Philippines_2001_2010
+    title: "Philippines_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Philippines_2011_2015
+    title: "Philippines_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Philippines_2016
+    title: "Philippines_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Philippines_2017
+    title: "Philippines_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Philippines_2018
+    title: "Philippines_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Philippines_2019
+    title: "Philippines_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Philippines_2020
+    title: "Philippines_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Philippines_2021
+    title: "Philippines_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Philippines_Yr_arrival_ns
+    title: "Philippines_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Philippines_Tot
+    title: "Philippines_Total"
+    description: "Total"
+  - name: Poland_Before_1951
+    title: "Poland_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Poland_1951_1960
+    title: "Poland_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Poland_1961_1970
+    title: "Poland_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Poland_1971_1980
+    title: "Poland_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Poland_1981_1990
+    title: "Poland_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Poland_1991_2000
+    title: "Poland_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Poland_2001_2010
+    title: "Poland_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Poland_2011_2015
+    title: "Poland_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Poland_2016
+    title: "Poland_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Poland_2017
+    title: "Poland_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Poland_2018
+    title: "Poland_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Poland_2019
+    title: "Poland_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Poland_2020
+    title: "Poland_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Poland_2021
+    title: "Poland_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Poland_Yr_arrival_NS
+    title: "Poland_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Poland_Tot
+    title: "Poland_Total"
+    description: "Total"
+  - name: Singapore_Before_1951
+    title: "Singapore_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Singapore_1951_1960
+    title: "Singapore_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Singapore_1961_1970
+    title: "Singapore_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Singapore_1971_1980
+    title: "Singapore_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Singapore_1981_1990
+    title: "Singapore_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Singapore_1991_2000
+    title: "Singapore_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Singapore_2001_2010
+    title: "Singapore_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Singapore_2011_2015
+    title: "Singapore_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Singapore_2016
+    title: "Singapore_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Singapore_2017
+    title: "Singapore_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Singapore_2018
+    title: "Singapore_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Singapore_2019
+    title: "Singapore_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Singapore_2020
+    title: "Singapore_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Singapore_2021
+    title: "Singapore_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Singapore_Yr_arrival_ns
+    title: "Singapore_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Singapore_Tot
+    title: "Singapore_Total"
+    description: "Total"
+  - name: South_Africa_Before_1951
+    title: "South_Africa_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: South_Africa_1951_1960
+    title: "South_Africa_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: South_Africa_1961_1970
+    title: "South_Africa_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: South_Africa_1971_1980
+    title: "South_Africa_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: South_Africa_1981_1990
+    title: "South_Africa_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: South_Africa_1991_2000
+    title: "South_Africa_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: South_Africa_2001_2010
+    title: "South_Africa_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: South_Africa_2011_2015
+    title: "South_Africa_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: South_Africa_2016
+    title: "South_Africa_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: South_Africa_2017
+    title: "South_Africa_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: South_Africa_2018
+    title: "South_Africa_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: South_Africa_2019
+    title: "South_Africa_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: South_Africa_2020
+    title: "South_Africa_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: South_Africa_2021
+    title: "South_Africa_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: South_Africa_Yr_arrival_ns
+    title: "South_Africa_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: South_Africa_Tot
+    title: "South_Africa_Total"
+    description: "Total"
+  - name: Sri_Lanka_Before_1951
+    title: "Sri_Lanka_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Sri_Lanka_1951_1960
+    title: "Sri_Lanka_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Sri_Lanka_1961_1970
+    title: "Sri_Lanka_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Sri_Lanka_1971_1980
+    title: "Sri_Lanka_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Sri_Lanka_1981_1990
+    title: "Sri_Lanka_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Sri_Lanka_1991_2000
+    title: "Sri_Lanka_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Sri_Lanka_2001_2010
+    title: "Sri_Lanka_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Sri_Lanka_2011_2015
+    title: "Sri_Lanka_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Sri_Lanka_2016
+    title: "Sri_Lanka_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Sri_Lanka_2017
+    title: "Sri_Lanka_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Sri_Lanka_2018
+    title: "Sri_Lanka_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Sri_Lanka_2019
+    title: "Sri_Lanka_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Sri_Lanka_2020
+    title: "Sri_Lanka_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Sri_Lanka_2021
+    title: "Sri_Lanka_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Sri_Lanka_Yr_arrival_ns
+    title: "Sri_Lanka_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Sri_Lanka_Tot
+    title: "Sri_Lanka_Total"
+    description: "Total"
+  - name: Taiwan_Before_1951
+    title: "Taiwan_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Taiwan_1951_1960
+    title: "Taiwan_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Taiwan_1961_1970
+    title: "Taiwan_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Taiwan_1971_1980
+    title: "Taiwan_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Taiwan_1981_1990
+    title: "Taiwan_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Taiwan_1991_2000
+    title: "Taiwan_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Taiwan_2001_2010
+    title: "Taiwan_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Taiwan_2011_2015
+    title: "Taiwan_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Taiwan_2016
+    title: "Taiwan_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Taiwan_2017
+    title: "Taiwan_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Taiwan_2018
+    title: "Taiwan_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Taiwan_2019
+    title: "Taiwan_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Taiwan_2020
+    title: "Taiwan_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Taiwan_2021
+    title: "Taiwan_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Taiwan_Yr_arrival_ns
+    title: "Taiwan_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Taiwan_Tot
+    title: "Taiwan_Total"
+    description: "Total"
+  - name: Thailand_Before_1951
+    title: "Thailand_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Thailand_1951_1960
+    title: "Thailand_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Thailand_1961_1970
+    title: "Thailand_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Thailand_1971_1980
+    title: "Thailand_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Thailand_1981_1990
+    title: "Thailand_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Thailand_1991_2000
+    title: "Thailand_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Thailand_2001_2010
+    title: "Thailand_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Thailand_2011_2015
+    title: "Thailand_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Thailand_2016
+    title: "Thailand_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Thailand_2017
+    title: "Thailand_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Thailand_2018
+    title: "Thailand_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Thailand_2019
+    title: "Thailand_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Thailand_2020
+    title: "Thailand_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Thailand_2021
+    title: "Thailand_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Thailand_Yr_arrival_ns
+    title: "Thailand_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Thailand_Tot
+    title: "Thailand_Total"
+    description: "Total"
+  - name: United_Kingdom_Before_1951
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: United_Kingdom_1951_1960
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: United_Kingdom_1961_1970
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: United_Kingdom_1971_1980
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: United_Kingdom_1981_1990
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: United_Kingdom_1991_2000
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: United_Kingdom_2001_2010
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: United_Kingdom_2011_2015
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: United_Kingdom_2016
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: United_Kingdom_2017
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: United_Kingdom_2018
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: United_Kingdom_2019
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: United_Kingdom_2020
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: United_Kingdom_2021
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: United_Kingdom_Yr_arrival_ns
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: United_Kingdom_Tot
+    title: "United_Kingdom_Channel_Islands_and_Isle_of_Man_Total"
+    description: "Total"
+  - name: USA_Before_1951
+    title: "United_States_of_America_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: USA_1951_1960
+    title: "United_States_of_America_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: USA_1961_1970
+    title: "United_States_of_America_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: USA_1971_1980
+    title: "United_States_of_America_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: USA_1981_1990
+    title: "United_States_of_America_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: USA_1991_2000
+    title: "United_States_of_America_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: USA_2001_2010
+    title: "United_States_of_America_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: USA_2011_2015
+    title: "United_States_of_America_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: United_States_America_2016
+    title: "United_States_of_America_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: United_States_America_2017
+    title: "United_States_of_America_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: United_States_America_2018
+    title: "United_States_of_America_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: United_States_America_2019
+    title: "United_States_of_America_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: United_States_America_2020
+    title: "United_States_of_America_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: United_States_America_2021
+    title: "United_States_of_America_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: USA_year_of_arrival_ns
+    title: "United_States_of_America_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: USA_Total
+    title: "United_States_of_America_Total"
+    description: "Total"
+  - name: Vietnam_Before_1951
+    title: "Vietnam_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Vietnam_1951_1960
+    title: "Vietnam_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Vietnam_1961_1970
+    title: "Vietnam_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Vietnam_1971_1980
+    title: "Vietnam_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Vietnam_1981_1990
+    title: "Vietnam_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Vietnam_1991_2000
+    title: "Vietnam_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Vietnam_2001_2010
+    title: "Vietnam_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Vietnam_2011_2015
+    title: "Vietnam_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Vietnam_2016
+    title: "Vietnam_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Vietnam_2017
+    title: "Vietnam_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Vietnam_2018
+    title: "Vietnam_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Vietnam_2019
+    title: "Vietnam_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Vietnam_2020
+    title: "Vietnam_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Vietnam_2021
+    title: "Vietnam_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Vietnam_Yr_arrival_NS
+    title: "Vietnam_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Vietnam_Tot
+    title: "Vietnam_Total"
+    description: "Total"
+  - name: Born_elsewhere_Before_1951
+    title: "Born_elsewhere_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Born_elsewhere_1951_1960
+    title: "Born_elsewhere_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Born_elsewhere_1961_1970
+    title: "Born_elsewhere_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Born_elsewhere_1971_1980
+    title: "Born_elsewhere_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Born_elsewhere_1981_1990
+    title: "Born_elsewhere_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Born_elsewhere_1991_2000
+    title: "Born_elsewhere_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Born_elsewhere_2001_2010
+    title: "Born_elsewhere_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Born_elsewhere_2011_2015
+    title: "Born_elsewhere_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Born_elsewhere_2016
+    title: "Born_elsewhere_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Born_elsewhere_2017
+    title: "Born_elsewhere_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Born_elsewhere_2018
+    title: "Born_elsewhere_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Born_elsewhere_2019
+    title: "Born_elsewhere_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Born_elsewhere_2020
+    title: "Born_elsewhere_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Born_elsewhere_2021
+    title: "Born_elsewhere_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Born_elsewhere_Yr_arrival_ns
+    title: "Born_elsewhere_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Born_elsewhere_Tot
+    title: "Born_elsewhere_Total"
+    description: "Total"
+  - name: Tot_Before_1951
+    title: "Total_Year_of_arrival_Before_1951"
+    description: "Year of arrival: Before 1951"
+  - name: Tot_1951_1960
+    title: "Total_Year_of_arrival_1951_1960"
+    description: "Year of arrival: 1951-1960"
+  - name: Tot_1961_1970
+    title: "Total_Year_of_arrival_1961_1970"
+    description: "Year of arrival: 1961-1970"
+  - name: Tot_1971_1980
+    title: "Total_Year_of_arrival_1971_1980"
+    description: "Year of arrival: 1971-1980"
+  - name: Tot_1981_1990
+    title: "Total_Year_of_arrival_1981_1990"
+    description: "Year of arrival: 1981-1990"
+  - name: Tot_1991_2000
+    title: "Total_Year_of_arrival_1991_2000"
+    description: "Year of arrival: 1991-2000"
+  - name: Tot_2001_2010
+    title: "Total_Year_of_arrival_2001_2010"
+    description: "Year of arrival: 2001-2010"
+  - name: Tot_2011_2015
+    title: "Total_Year_of_arrival_2011_2015"
+    description: "Year of arrival: 2011-2015"
+  - name: Tot_2016
+    title: "Total_Year_of_arrival_2016"
+    description: "Year of arrival: 2016"
+  - name: Tot_2017
+    title: "Total_Year_of_arrival_2017"
+    description: "Year of arrival: 2017"
+  - name: Tot_2018
+    title: "Total_Year_of_arrival_2018"
+    description: "Year of arrival: 2018"
+  - name: Tot_2019
+    title: "Total_Year_of_arrival_2019"
+    description: "Year of arrival: 2019"
+  - name: Tot_2020
+    title: "Total_Year_of_arrival_2020"
+    description: "Year of arrival: 2020"
+  - name: Tot_2021
+    title: "Total_Year_of_arrival_2021"
+    description: "Year of arrival: 2021"
+  - name: Tot_Yr_arrival_NS
+    title: "Total_Year_of_arrival_Not_stated"
+    description: "Year of arrival: Not stated"
+  - name: Tot_Tot
+    title: "Total_Total"
+    description: "Total"
