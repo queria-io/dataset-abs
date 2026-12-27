@@ -21,3 +21,7 @@ The data was processed by Queria: boundary layers were converted to tables, the 
 
 - The ABS adjusts small census counts at random to protect privacy, so cells do not always add up to the totals
 - ASGS Edition 4 (from July 2026) uses different codes. Join areas within one edition
+
+## License
+
+The code in this repository is licensed under [MIT](LICENSE.md). The license does not cover the data. See the source notes for the terms that apply to the data.
