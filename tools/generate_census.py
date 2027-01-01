@@ -1,7 +1,7 @@
 """国勢調査の表ごとのモデルと説明を作る。
 
 pipelines/abs.py が書いた data/abs/census/<表>.parquet・tables.ndjson・cells.ndjson を読み、
-表ごとに models/census_2021/ の raw・stg・mart の SQL と <表>.tabledoc.yml を書き直す。
+表ごとに models/census_2021/ の raw・stg・mart の SQL と <表>.fdl.yml を書き直す。
 表や列が変わったとき（DataPack が改版されたとき）に実行して、出来たファイルをコミットする。
 
     uv run python -c "import main; main.fetch()"
@@ -61,7 +61,8 @@ def tabledoc(table: str, info: dict, names: list[str], cells: dict[str, dict]) -
     title = info.get("table_name") or table_id
     population = info.get("population")
     lines = [
-        "$schema: https://tabledoc.queria.io/schemas/table/v1.json",
+        "$schema: https://fdl.queria.io/schemas/table/v1.json",
+        f"table: census_2021.{table}",
         f"title: {quote(f'{table_id} {title}')}",
         "description: |-",
         f"  {table_id} of the 2021 Census General Community Profile, by Statistical Area Level 1 (SA1). One row is one SA1.",
@@ -101,7 +102,7 @@ def main() -> None:
         sys.exit(f"{CENSUS} に表の Parquet が無い。先に main.fetch() を実行する")
     tables = {t["table_id"].lower(): t for t in read_ndjson(CENSUS / "tables.ndjson")}
     cells = read_ndjson(CENSUS / "cells.ndjson")
-    for stale in [*MODELS.glob("*/*_g[0-9]*.sql"), *MODELS.glob("mart/*_g[0-9]*.tabledoc.yml")]:
+    for stale in [*MODELS.glob("*/*_g[0-9]*.sql"), *MODELS.glob("mart/*_g[0-9]*.fdl.yml")]:
         stale.unlink()
     for parquet in parquets:
         table = parquet.stem
@@ -110,7 +111,7 @@ def main() -> None:
         write(MODELS / "stg" / f"stg_census_{table}.sql", stg_sql(table))
         write(MODELS / "mart" / f"census_2021_{table}.sql", mart_sql(table))
         write(
-            MODELS / "mart" / f"census_2021_{table}.tabledoc.yml",
+            MODELS / "mart" / f"census_2021_{table}.fdl.yml",
             tabledoc(table, tables.get(table, {}), columns(parquet), by_name),
         )
     print(f"{len(parquets)} 個の表のモデルを書いた")
